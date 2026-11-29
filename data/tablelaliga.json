@@ -19731,12 +19731,12 @@
     "season": "2026/27",
     "position": "3",
     "club": "Real Madrid",
-    "matches": "13",
+    "matches": "14",
     "wins": "11",
     "draws": "0",
-    "losses": "2",
-    "goals": "33:11",
-    "difference": "22",
+    "losses": "3",
+    "goals": "34:13",
+    "difference": "21",
     "points": "33"
   },
   {
@@ -19790,6 +19790,18 @@
   {
     "season": "2026/27",
     "position": "8",
+    "club": "Deportivo Alavés",
+    "matches": "14",
+    "wins": "5",
+    "draws": "4",
+    "losses": "5",
+    "goals": "20:19",
+    "difference": "1",
+    "points": "19"
+  },
+  {
+    "season": "2026/27",
+    "position": "9",
     "club": "Sevilla",
     "matches": "13",
     "wins": "5",
@@ -19798,18 +19810,6 @@
     "goals": "18:20",
     "difference": "-2",
     "points": "19"
-  },
-  {
-    "season": "2026/27",
-    "position": "9",
-    "club": "Deportivo Alavés",
-    "matches": "13",
-    "wins": "4",
-    "draws": "4",
-    "losses": "5",
-    "goals": "18:18",
-    "difference": "0",
-    "points": "16"
   },
   {
     "season": "2026/27",
