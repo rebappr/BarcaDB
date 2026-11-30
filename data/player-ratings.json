@@ -1,10 +1,10 @@
 {
   "Raphinha": {
-    "overall": 8,
-    "form": 7.08,
-    "matches": 16,
-    "minutes": 1110,
-    "goals": 19,
+    "overall": 8.12,
+    "form": 7.38,
+    "matches": 17,
+    "minutes": 1200,
+    "goals": 22,
     "assists": 3,
     "yellowCards": 2,
     "redCards": 0,
@@ -12,10 +12,10 @@
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 8,
-        "matches": 16,
-        "minutes": 1110,
-        "goals": 19,
+        "rating": 8.12,
+        "matches": 17,
+        "minutes": 1200,
+        "goals": 22,
         "assists": 3
       }
     },
@@ -109,25 +109,30 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 6.01
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 10
       }
     ]
   },
   "Joao Cancelo": {
-    "overall": 6.67,
-    "form": 6.51,
-    "matches": 15,
-    "minutes": 896,
+    "overall": 6.62,
+    "form": 6.41,
+    "matches": 16,
+    "minutes": 952,
     "goals": 2,
     "assists": 3,
-    "yellowCards": 3,
+    "yellowCards": 4,
     "redCards": 0,
     "cleanSheets": 0,
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.67,
-        "matches": 15,
-        "minutes": 896,
+        "rating": 6.62,
+        "matches": 16,
+        "minutes": 952,
         "goals": 2,
         "assists": 3
       }
@@ -138,9 +143,9 @@
       "rating": 8.08
     },
     "worstMatch": {
-      "matchId": 4457,
+      "matchId": 4475,
       "season": "2026/27",
-      "rating": 6
+      "rating": 5.96
     },
     "history": [
       {
@@ -217,14 +222,19 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 6.08
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 5.96
       }
     ]
   },
   "Karim Adeyemi": {
-    "overall": 6.53,
+    "overall": 6.5,
     "form": 6.61,
-    "matches": 17,
-    "minutes": 710,
+    "matches": 18,
+    "minutes": 717,
     "goals": 5,
     "assists": 2,
     "yellowCards": 2,
@@ -233,9 +243,9 @@
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.53,
-        "matches": 17,
-        "minutes": 710,
+        "rating": 6.5,
+        "matches": 18,
+        "minutes": 717,
         "goals": 5,
         "assists": 2
       }
@@ -335,15 +345,20 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 8.38
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 6
       }
     ]
   },
   "Dani Olmo": {
-    "overall": 6.36,
-    "form": 6.37,
-    "matches": 14,
-    "minutes": 586,
-    "goals": 1,
+    "overall": 6.42,
+    "form": 6.45,
+    "matches": 15,
+    "minutes": 642,
+    "goals": 2,
     "assists": 4,
     "yellowCards": 2,
     "redCards": 0,
@@ -351,10 +366,10 @@
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.36,
-        "matches": 14,
-        "minutes": 586,
-        "goals": 1,
+        "rating": 6.42,
+        "matches": 15,
+        "minutes": 642,
+        "goals": 2,
         "assists": 4
       }
     },
@@ -438,6 +453,11 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 6.08
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 7.33
       }
     ]
   },
@@ -560,23 +580,23 @@
     ]
   },
   "Lamine Yamal": {
-    "overall": 8.5,
-    "form": 8.2,
-    "matches": 17,
-    "minutes": 1441,
-    "goals": 13,
-    "assists": 13,
-    "yellowCards": 2,
+    "overall": 8.58,
+    "form": 8.92,
+    "matches": 18,
+    "minutes": 1531,
+    "goals": 14,
+    "assists": 15,
+    "yellowCards": 3,
     "redCards": 0,
     "cleanSheets": 0,
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 8.5,
-        "matches": 17,
-        "minutes": 1441,
-        "goals": 13,
-        "assists": 13
+        "rating": 8.58,
+        "matches": 18,
+        "minutes": 1531,
+        "goals": 14,
+        "assists": 15
       }
     },
     "bestMatch": {
@@ -674,27 +694,32 @@
         "matchId": 4473,
         "season": "2026/27",
         "rating": 8.04
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 10
       }
     ]
   },
   "Anthony Gordon": {
-    "overall": 6.79,
-    "form": 7.04,
-    "matches": 17,
-    "minutes": 1042,
+    "overall": 6.84,
+    "form": 7.3,
+    "matches": 18,
+    "minutes": 1125,
     "goals": 5,
-    "assists": 4,
+    "assists": 5,
     "yellowCards": 1,
     "redCards": 0,
     "cleanSheets": 0,
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.79,
-        "matches": 17,
-        "minutes": 1042,
+        "rating": 6.84,
+        "matches": 18,
+        "minutes": 1125,
         "goals": 5,
-        "assists": 4
+        "assists": 5
       }
     },
     "bestMatch": {
@@ -792,14 +817,19 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 9.46
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 7.61
       }
     ]
   },
   "Gavi": {
     "overall": 6.05,
-    "form": 6.03,
-    "matches": 11,
-    "minutes": 318,
+    "form": 6.01,
+    "matches": 12,
+    "minutes": 352,
     "goals": 0,
     "assists": 0,
     "yellowCards": 0,
@@ -809,8 +839,8 @@
     "seasons": {
       "2026/27": {
         "rating": 6.05,
-        "matches": 11,
-        "minutes": 318,
+        "matches": 12,
+        "minutes": 352,
         "goals": 0,
         "assists": 0
       }
@@ -880,27 +910,32 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 6.05
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 6
       }
     ]
   },
   "Pedri": {
-    "overall": 6.53,
-    "form": 6.45,
-    "matches": 18,
-    "minutes": 1238,
+    "overall": 6.57,
+    "form": 6.72,
+    "matches": 19,
+    "minutes": 1328,
     "goals": 1,
-    "assists": 4,
+    "assists": 5,
     "yellowCards": 1,
     "redCards": 0,
     "cleanSheets": 0,
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.53,
-        "matches": 18,
-        "minutes": 1238,
+        "rating": 6.57,
+        "matches": 19,
+        "minutes": 1328,
         "goals": 1,
-        "assists": 4
+        "assists": 5
       }
     },
     "bestMatch": {
@@ -1003,6 +1038,11 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 6.21
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 7.3
       }
     ]
   },
@@ -1115,10 +1155,10 @@
     ]
   },
   "Jules Kounde": {
-    "overall": 6.47,
-    "form": 6.87,
-    "matches": 10,
-    "minutes": 559,
+    "overall": 6.42,
+    "form": 6.39,
+    "matches": 11,
+    "minutes": 585,
     "goals": 1,
     "assists": 1,
     "yellowCards": 0,
@@ -1127,9 +1167,9 @@
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.47,
-        "matches": 10,
-        "minutes": 559,
+        "rating": 6.42,
+        "matches": 11,
+        "minutes": 585,
         "goals": 1,
         "assists": 1
       }
@@ -1194,6 +1234,11 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 6.83
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 6
       }
     ]
   },
@@ -1276,10 +1321,10 @@
     ]
   },
   "Gerard Martin": {
-    "overall": 6.34,
-    "form": 6.64,
-    "matches": 16,
-    "minutes": 1211,
+    "overall": 6.33,
+    "form": 6.67,
+    "matches": 17,
+    "minutes": 1301,
     "goals": 1,
     "assists": 0,
     "yellowCards": 1,
@@ -1288,9 +1333,9 @@
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.34,
-        "matches": 16,
-        "minutes": 1211,
+        "rating": 6.33,
+        "matches": 17,
+        "minutes": 1301,
         "goals": 1,
         "assists": 0
       }
@@ -1385,14 +1430,19 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 6
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 6.15
       }
     ]
   },
   "Andreas Christensen": {
-    "overall": 6.23,
-    "form": 6.24,
-    "matches": 8,
-    "minutes": 523,
+    "overall": 6.21,
+    "form": 6.25,
+    "matches": 9,
+    "minutes": 549,
     "goals": 0,
     "assists": 1,
     "yellowCards": 0,
@@ -1401,9 +1451,9 @@
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.23,
-        "matches": 8,
-        "minutes": 523,
+        "rating": 6.21,
+        "matches": 9,
+        "minutes": 549,
         "goals": 0,
         "assists": 1
       }
@@ -1458,14 +1508,19 @@
         "matchId": 4472,
         "season": "2026/27",
         "rating": 6.05
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 6.04
       }
     ]
   },
   "Eric Garcia": {
     "overall": 6.43,
-    "form": 6.5,
-    "matches": 11,
-    "minutes": 774,
+    "form": 6.49,
+    "matches": 12,
+    "minutes": 838,
     "goals": 1,
     "assists": 0,
     "yellowCards": 0,
@@ -1475,8 +1530,8 @@
     "seasons": {
       "2026/27": {
         "rating": 6.43,
-        "matches": 11,
-        "minutes": 774,
+        "matches": 12,
+        "minutes": 838,
         "goals": 1,
         "assists": 0
       }
@@ -1546,25 +1601,30 @@
         "matchId": 4473,
         "season": "2026/27",
         "rating": 6.7
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 6.45
       }
     ]
   },
   "Joan Garcia": {
-    "overall": 6.56,
-    "form": 6.43,
-    "matches": 17,
-    "minutes": 1485,
+    "overall": 6.58,
+    "form": 6.6,
+    "matches": 18,
+    "minutes": 1575,
     "goals": 0,
     "assists": 0,
     "yellowCards": 0,
     "redCards": 0,
     "cleanSheets": 5,
-    "savePct": 65.2,
+    "savePct": 66.1,
     "seasons": {
       "2026/27": {
-        "rating": 6.56,
-        "matches": 17,
-        "minutes": 1485,
+        "rating": 6.58,
+        "matches": 18,
+        "minutes": 1575,
         "goals": 0,
         "assists": 0
       }
@@ -1664,14 +1724,19 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 6.23
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 7.07
       }
     ]
   },
   "Rodri": {
-    "overall": 6.47,
-    "form": 6.74,
-    "matches": 14,
-    "minutes": 944,
+    "overall": 6.44,
+    "form": 6.35,
+    "matches": 15,
+    "minutes": 978,
     "goals": 1,
     "assists": 1,
     "yellowCards": 1,
@@ -1680,9 +1745,9 @@
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.47,
-        "matches": 14,
-        "minutes": 944,
+        "rating": 6.44,
+        "matches": 15,
+        "minutes": 978,
         "goals": 1,
         "assists": 1
       }
@@ -1767,14 +1832,19 @@
         "matchId": 4471,
         "season": "2026/27",
         "rating": 6.08
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 6.02
       }
     ]
   },
   "Pau Cubarsi": {
-    "overall": 6.43,
-    "form": 6.23,
-    "matches": 13,
-    "minutes": 1141,
+    "overall": 6.45,
+    "form": 6.37,
+    "matches": 14,
+    "minutes": 1231,
     "goals": 0,
     "assists": 2,
     "yellowCards": 1,
@@ -1783,9 +1853,9 @@
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.43,
-        "matches": 13,
-        "minutes": 1141,
+        "rating": 6.45,
+        "matches": 14,
+        "minutes": 1231,
         "goals": 0,
         "assists": 2
       }
@@ -1865,6 +1935,11 @@
         "matchId": 4472,
         "season": "2026/27",
         "rating": 6.3
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 6.7
       }
     ]
   },
@@ -2187,10 +2262,10 @@
     ]
   },
   "Frenkie de Jong": {
-    "overall": 6.09,
-    "form": 6.11,
-    "matches": 6,
-    "minutes": 317,
+    "overall": 6.1,
+    "form": 6.12,
+    "matches": 7,
+    "minutes": 381,
     "goals": 0,
     "assists": 0,
     "yellowCards": 0,
@@ -2199,9 +2274,9 @@
     "savePct": null,
     "seasons": {
       "2026/27": {
-        "rating": 6.09,
-        "matches": 6,
-        "minutes": 317,
+        "rating": 6.1,
+        "matches": 7,
+        "minutes": 381,
         "goals": 0,
         "assists": 0
       }
@@ -2246,6 +2321,11 @@
         "matchId": 4474,
         "season": "2026/27",
         "rating": 6.21
+      },
+      {
+        "matchId": 4475,
+        "season": "2026/27",
+        "rating": 6.14
       }
     ]
   },
