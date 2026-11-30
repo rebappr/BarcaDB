@@ -993,34 +993,29 @@ function renderTopAgainstOpponent(){
 
     opponentMatches.forEach(match => {
 
-        // základná zostava
-        for(let i=1;i<=11;i++){
-
-            const player = match[`Player name ${i}`];
-
-            if(player){
-
-                addPlayer(player);
-                stats[player].appearances++;
-
-            }
-
-        }
-
-        // striedajúci
-        for(let i=1;i<=12;i++){
-
-            const player =
-                  match[`Sub on ${i}`]
-
-            if(player){
-
-                addPlayer(player);
-                stats[player].appearances++;
-
-            }
-
-        }
+		for (let i = 1; i <= 11; i++) {
+		    const player = match[`Player name ${i}`];
+		
+		    if (!player) continue;
+		
+		    addPlayer(player);
+		
+		    if (stats[player]) {
+		        stats[player].appearances++;
+		    }
+		}
+		
+		for (let i = 1; i <= 12; i++) {
+		    const player = match[`Sub on ${i}`];
+		
+		    if (!player) continue;
+		
+		    addPlayer(player);
+		
+		    if (stats[player]) {
+		        stats[player].appearances++;
+		    }
+		}
 
         // góly
         for(let i=1;i<=12;i++){
