@@ -19826,6 +19826,18 @@
   {
     "season": "2026/27",
     "position": "11",
+    "club": "Espanyol",
+    "matches": "14",
+    "wins": "4",
+    "draws": "4",
+    "losses": "6",
+    "goals": "14:14",
+    "difference": "0",
+    "points": "16"
+  },
+  {
+    "season": "2026/27",
+    "position": "12",
     "club": "Osasuna",
     "matches": "14",
     "wins": "4",
@@ -19834,18 +19846,6 @@
     "goals": "14:24",
     "difference": "-10",
     "points": "16"
-  },
-  {
-    "season": "2026/27",
-    "position": "12",
-    "club": "Espanyol",
-    "matches": "13",
-    "wins": "4",
-    "draws": "3",
-    "losses": "6",
-    "goals": "14:14",
-    "difference": "0",
-    "points": "15"
   },
   {
     "season": "2026/27",
@@ -19898,6 +19898,18 @@
   {
     "season": "2026/27",
     "position": "17",
+    "club": "Getafe",
+    "matches": "14",
+    "wins": "3",
+    "draws": "4",
+    "losses": "7",
+    "goals": "8:21",
+    "difference": "-13",
+    "points": "13"
+  },
+  {
+    "season": "2026/27",
+    "position": "18",
     "club": "Levante",
     "matches": "14",
     "wins": "2",
@@ -19905,18 +19917,6 @@
     "losses": "6",
     "goals": "18:25",
     "difference": "-7",
-    "points": "12"
-  },
-  {
-    "season": "2026/27",
-    "position": "18",
-    "club": "Getafe",
-    "matches": "13",
-    "wins": "3",
-    "draws": "3",
-    "losses": "7",
-    "goals": "8:21",
-    "difference": "-13",
     "points": "12"
   },
   {
