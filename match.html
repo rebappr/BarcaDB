@@ -2290,13 +2290,13 @@ const currentIndex = allMatches.findIndex(
 );
 
 const prevMatch =
- currentIndex < allMatches.length - 1
- ? allMatches[currentIndex + 1]
+ currentIndex > 0
+ ? allMatches[currentIndex - 1]
  : null;
 
 const nextMatch =
- currentIndex > 0
- ? allMatches[currentIndex - 1]
+ currentIndex < allMatches.length - 1
+ ? allMatches[currentIndex + 1]
  : null;
 
 const scoreText =
