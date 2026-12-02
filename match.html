@@ -1610,27 +1610,32 @@ function getTimeline(match){
 
 function playerLink(name, isBarcaPlayer = true){
 
-    if(!name){
-        return "";
-    }
+	if(!name){
+		return "";
+	}
 
-    if(!isBarcaPlayer){
-    return `
-        <span class="player-link player-link-disabled">
-            ${escapeHtml(name)}
-        </span>
-    `;
-}
+	const isOwnGoal =
+		String(name).includes("(OG)");
 
-    return `
-        <a
-           class="player-link"
-           href="player.html?name=${encodeURIComponent(name)}">
+	// súper alebo vlastný gól = bez odkazu
+	if(!isBarcaPlayer || isOwnGoal){
 
-           ${escapeHtml(name)}
+		return `
+		<span class="player-link player-link-disabled">
+		${escapeHtml(name)}
+		</span>
+		`;
+	}
 
-        </a>
-    `;
+	return `
+	<a
+	class="player-link"
+	href="player.html?name=${encodeURIComponent(name)}">
+
+	${escapeHtml(name)}
+
+	</a>
+	`;
 }
 
 const events = [];
