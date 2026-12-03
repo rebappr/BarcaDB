@@ -19713,7 +19713,9 @@
     "losses": "1",
     "goals": "58:17",
     "difference": "41",
-    "points": "42"
+    "points": "42",
+    "form": "W,W,W,W,W",
+    "nextOpponent": "Celta Vigo"
   },
   {
     "season": "2026/27",
@@ -19725,7 +19727,9 @@
     "losses": "3",
     "goals": "38:13",
     "difference": "25",
-    "points": "36"
+    "points": "36",
+    "form": "W,L,W,W,W",
+    "nextOpponent": "Athletic Club"
   },
   {
     "season": "2026/27",
@@ -19737,7 +19741,9 @@
     "losses": "3",
     "goals": "30:14",
     "difference": "16",
-    "points": "34"
+    "points": "34",
+    "form": "L,W,W,L,W",
+    "nextOpponent": "Real Betis"
   },
   {
     "season": "2026/27",
@@ -19749,7 +19755,9 @@
     "losses": "3",
     "goals": "21:17",
     "difference": "4",
-    "points": "27"
+    "points": "27",
+    "form": "L,D,W,W,D",
+    "nextOpponent": "Atlético Madrid"
   },
   {
     "season": "2026/27",
@@ -19761,7 +19769,9 @@
     "losses": "4",
     "goals": "22:22",
     "difference": "0",
-    "points": "22"
+    "points": "22",
+    "form": "W,D,D,L,W",
+    "nextOpponent": "Málaga"
   },
   {
     "season": "2026/27",
@@ -19773,7 +19783,9 @@
     "losses": "7",
     "goals": "25:31",
     "difference": "-6",
-    "points": "22"
+    "points": "22",
+    "form": "L,L,L,W,L",
+    "nextOpponent": "Villarreal"
   },
   {
     "season": "2026/27",
@@ -19785,7 +19797,9 @@
     "losses": "6",
     "goals": "23:33",
     "difference": "-10",
-    "points": "20"
+    "points": "20",
+    "form": "W,W,W,L,W",
+    "nextOpponent": "Deportivo La Coruña"
   },
   {
     "season": "2026/27",
@@ -19797,7 +19811,9 @@
     "losses": "4",
     "goals": "19:15",
     "difference": "4",
-    "points": "19"
+    "points": "19",
+    "form": "W,L,D,W,W",
+    "nextOpponent": "Real Madrid"
   },
   {
     "season": "2026/27",
@@ -19809,7 +19825,9 @@
     "losses": "5",
     "goals": "20:19",
     "difference": "1",
-    "points": "19"
+    "points": "19",
+    "form": "W,W,D,L,D",
+    "nextOpponent": "Espanyol"
   },
   {
     "season": "2026/27",
@@ -19821,7 +19839,9 @@
     "losses": "6",
     "goals": "21:19",
     "difference": "2",
-    "points": "18"
+    "points": "18",
+    "form": "W,L,W,L,W",
+    "nextOpponent": "Real Sociedad"
   },
   {
     "season": "2026/27",
@@ -19833,7 +19853,9 @@
     "losses": "6",
     "goals": "14:14",
     "difference": "0",
-    "points": "16"
+    "points": "16",
+    "form": "D,W,D,W,L",
+    "nextOpponent": "Deportivo Alavés"
   },
   {
     "season": "2026/27",
@@ -19845,7 +19867,9 @@
     "losses": "6",
     "goals": "14:24",
     "difference": "-10",
-    "points": "16"
+    "points": "16",
+    "form": "D,W,D,L,L",
+    "nextOpponent": "Elche"
   },
   {
     "season": "2026/27",
@@ -19857,7 +19881,9 @@
     "losses": "5",
     "goals": "17:22",
     "difference": "-5",
-    "points": "15"
+    "points": "15",
+    "form": "L,L,D,W,L",
+    "nextOpponent": "Racing Santander"
   },
   {
     "season": "2026/27",
@@ -19869,7 +19895,9 @@
     "losses": "6",
     "goals": "16:22",
     "difference": "-6",
-    "points": "15"
+    "points": "15",
+    "form": "W,L,L,W,L",
+    "nextOpponent": "Levante"
   },
   {
     "season": "2026/27",
@@ -19881,7 +19909,9 @@
     "losses": "5",
     "goals": "12:14",
     "difference": "-2",
-    "points": "13"
+    "points": "13",
+    "form": "L,L,D,L,D",
+    "nextOpponent": "FC Barcelona"
   },
   {
     "season": "2026/27",
@@ -19893,7 +19923,9 @@
     "losses": "7",
     "goals": "10:21",
     "difference": "-11",
-    "points": "13"
+    "points": "13",
+    "form": "D,W,L,W,L",
+    "nextOpponent": "Getafe"
   },
   {
     "season": "2026/27",
@@ -19905,7 +19937,9 @@
     "losses": "7",
     "goals": "8:21",
     "difference": "-13",
-    "points": "13"
+    "points": "13",
+    "form": "D,L,L,W,L",
+    "nextOpponent": "Valencia"
   },
   {
     "season": "2026/27",
@@ -19917,7 +19951,9 @@
     "losses": "6",
     "goals": "18:25",
     "difference": "-7",
-    "points": "12"
+    "points": "12",
+    "form": "L,D,D,L,L",
+    "nextOpponent": "Rayo Vallecano"
   },
   {
     "season": "2026/27",
@@ -19929,7 +19965,9 @@
     "losses": "7",
     "goals": "17:24",
     "difference": "-7",
-    "points": "11"
+    "points": "11",
+    "form": "L,D,L,L,W",
+    "nextOpponent": "Osasuna"
   },
   {
     "season": "2026/27",
@@ -19941,6 +19979,8 @@
     "losses": "9",
     "goals": "12:28",
     "difference": "-16",
-    "points": "5"
+    "points": "5",
+    "form": "L,L,L,L,D",
+    "nextOpponent": "Sevilla"
   }
 ]
