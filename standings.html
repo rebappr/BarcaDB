@@ -788,28 +788,37 @@ if(window.innerWidth <= 820){
 
 function renderForm(form){
 
- if(!form){
+ if(
+  !form ||
+  !Array.isArray(form) ||
+  !form.length
+ ){
   return "-";
  }
 
  return `
  <div class="form-cell">
  ${
- form.split(",").map(result => {
+  form.map(match => {
 
-  let cls = "form-loss";
+   let cls = "form-loss";
 
-  if(result === "W"){
-   cls = "form-win";
-  }
+   if(match.result === "W"){
+    cls = "form-win";
+   }
 
-  if(result === "D"){
-   cls = "form-draw";
-  }
+   if(match.result === "D"){
+    cls = "form-draw";
+   }
 
-  return `<span class="form-dot ${cls}"></span>`;
+   return `
+   <span
+    class="form-dot ${cls}"
+    title="${match.opponent} • ${match.score}">
+   </span>
+   `;
 
- }).join("")
+  }).join("")
  }
  </div>
  `;
