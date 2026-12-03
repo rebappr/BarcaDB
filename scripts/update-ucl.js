@@ -150,23 +150,25 @@ finishedData.matches
   formMap[away] = [];
  }
 
-if(formMap[home].length < 5){
+ if(formMap[home].length < 5){
 
- formMap[home].push({
-  result: homeResult,
-  opponent: away,
-  score: `${homeGoals}:${awayGoals}`
- });
+  formMap[home].push({
+   result: homeResult,
+   opponent: away,
+   score: `${homeGoals}:${awayGoals}`
+  });
 
-}
+ }
 
-if(formMap[away].length < 5){
+ if(formMap[away].length < 5){
 
- formMap[away].push({
-  result: awayResult,
-  opponent: home,
-  score: `${awayGoals}:${homeGoals}`
- });
+  formMap[away].push({
+   result: awayResult,
+   opponent: home,
+   score: `${awayGoals}:${homeGoals}`
+  });
+
+ }
 
 });
 
