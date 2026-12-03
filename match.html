@@ -1384,13 +1384,7 @@ function renderPlayerName(name, isBarcaPlayer = true){
 }
 
     return `
-        <a
-            class="player-link"
-            href="player.html?name=${encodeURIComponent(name)}">
-
-            ${escapeHtml(name)}
-
-        </a>
+        <a class="player-link" href="player.html?name=${encodeURIComponent(name)}">${escapeHtml(name)}</a>
     `;
 }
 
@@ -1628,13 +1622,7 @@ function playerLink(name, isBarcaPlayer = true){
 	}
 
 	return `
-	<a
-	class="player-link"
-	href="player.html?name=${encodeURIComponent(name)}">
-
-	${escapeHtml(name)}
-
-	</a>
+	<a class="player-link" href="player.html?name=${encodeURIComponent(name)}">${escapeHtml(name)}</a>
 	`;
 }
 
@@ -1916,6 +1904,10 @@ let timelineHtml = `
 
 events.forEach(event => {
 
+const penaltyBadge = event.penalty
+ ? ' <span class="event-icon" title="Penalty">🥅</span>'
+ : '';
+
 if(event.halftime){
 
     timelineHtml += `
@@ -1942,7 +1934,10 @@ if(event.side === "right"){
 content = `
            <span class="event-icon">⚽</span>
 
-           <strong>${playerLink(event.player, event.isBarcaPlayer)}</strong>
+           	<strong>
+			 ${playerLink(event.player, event.isBarcaPlayer)}
+			 ${penaltyBadge}
+			</strong>
 
            <span class="timeline-score">
                ${event.score}
@@ -1959,7 +1954,10 @@ content = `
 }else{
 
 content = `
-	   <strong>${playerLink(event.player, event.isBarcaPlayer)}</strong>
+	   	<strong>
+		 ${playerLink(event.player, event.isBarcaPlayer)}
+		 ${penaltyBadge}
+		</strong>
 	
 	   <span class="timeline-score">
 	       ${event.score}
@@ -1976,7 +1974,35 @@ content = `
 
 }
 
-}else if(event.on){
+}
+
+if(event.assist !== undefined){
+
+   // góly
+
+}else if(event.missedPenalty){
+
+   if(event.side === "right"){
+
+      content = `
+      <span class="event-icon">❌</span>
+      <strong>${playerLink(event.player, event.isBarcaPlayer)}</strong>
+      <span class="assist-text">Missed penalty</span>
+      `;
+
+   }else{
+
+      content = `
+      <strong>${playerLink(event.player, event.isBarcaPlayer)}</strong>
+      <span class="assist-text">Missed penalty</span>
+      <span class="event-icon">❌</span>
+      `;
+
+   }
+
+}
+
+else if(event.on){
 
 if(event.side === "right"){
 
