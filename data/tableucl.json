@@ -9,7 +9,9 @@
     "losses": "0",
     "goals": "18:8",
     "difference": "10",
-    "points": "15"
+    "points": "15",
+    "form": "W,W,W,W,W",
+    "nextOpponent": "Arsenal"
   },
   {
     "season": "2026/27",
@@ -21,7 +23,9 @@
     "losses": "0",
     "goals": "22:7",
     "difference": "15",
-    "points": "13"
+    "points": "13",
+    "form": "D,W,W,W,W",
+    "nextOpponent": "Aston Villa"
   },
   {
     "season": "2026/27",
@@ -33,7 +37,9 @@
     "losses": "1",
     "goals": "20:6",
     "difference": "14",
-    "points": "12"
+    "points": "12",
+    "form": "W,W,W,L,W",
+    "nextOpponent": "Real Betis"
   },
   {
     "season": "2026/27",
@@ -45,7 +51,9 @@
     "losses": "1",
     "goals": "18:7",
     "difference": "11",
-    "points": "12"
+    "points": "12",
+    "form": "W,W,L,W,W",
+    "nextOpponent": "Manchester City"
   },
   {
     "season": "2026/27",
@@ -57,7 +65,9 @@
     "losses": "1",
     "goals": "17:10",
     "difference": "7",
-    "points": "12"
+    "points": "12",
+    "form": "W,L,W,W,W",
+    "nextOpponent": "Porto"
   },
   {
     "season": "2026/27",
@@ -69,7 +79,9 @@
     "losses": "1",
     "goals": "10:6",
     "difference": "4",
-    "points": "12"
+    "points": "12",
+    "form": "W,L,W,W,W",
+    "nextOpponent": "Como"
   },
   {
     "season": "2026/27",
@@ -81,7 +93,9 @@
     "losses": "0",
     "goals": "9:4",
     "difference": "5",
-    "points": "11"
+    "points": "11",
+    "form": "D,W,D,W,W",
+    "nextOpponent": "Real Madrid"
   },
   {
     "season": "2026/27",
@@ -93,7 +107,9 @@
     "losses": "1",
     "goals": "14:9",
     "difference": "5",
-    "points": "10"
+    "points": "10",
+    "form": "D,W,W,L,W",
+    "nextOpponent": "FC Barcelona"
   },
   {
     "season": "2026/27",
@@ -105,7 +121,9 @@
     "losses": "1",
     "goals": "10:6",
     "difference": "4",
-    "points": "10"
+    "points": "10",
+    "form": "D,W,L,W,W",
+    "nextOpponent": "Roma"
   },
   {
     "season": "2026/27",
@@ -117,7 +135,9 @@
     "losses": "1",
     "goals": "8:6",
     "difference": "2",
-    "points": "10"
+    "points": "10",
+    "form": "D,W,W,L,W",
+    "nextOpponent": "Inter Milan"
   },
   {
     "season": "2026/27",
@@ -129,7 +149,9 @@
     "losses": "2",
     "goals": "12:7",
     "difference": "5",
-    "points": "9"
+    "points": "9",
+    "form": "L,L,W,W,W",
+    "nextOpponent": "PSG"
   },
   {
     "season": "2026/27",
@@ -141,7 +163,9 @@
     "losses": "2",
     "goals": "10:6",
     "difference": "4",
-    "points": "9"
+    "points": "9",
+    "form": "W,W,W,L,L",
+    "nextOpponent": "Borussia Dortmund"
   },
   {
     "season": "2026/27",
@@ -153,7 +177,9 @@
     "losses": "2",
     "goals": "11:10",
     "difference": "1",
-    "points": "9"
+    "points": "9",
+    "form": "L,W,W,W,L",
+    "nextOpponent": "Napoli"
   },
   {
     "season": "2026/27",
@@ -165,7 +191,9 @@
     "losses": "2",
     "goals": "9:9",
     "difference": "0",
-    "points": "9"
+    "points": "9",
+    "form": "W,W,W,L,L",
+    "nextOpponent": "AEK Athens"
   },
   {
     "season": "2026/27",
@@ -177,7 +205,9 @@
     "losses": "1",
     "goals": "13:7",
     "difference": "6",
-    "points": "8"
+    "points": "8",
+    "form": "L,W,D,D,W",
+    "nextOpponent": "Slávia Praha"
   },
   {
     "season": "2026/27",
@@ -189,7 +219,9 @@
     "losses": "1",
     "goals": "7:11",
     "difference": "-4",
-    "points": "8"
+    "points": "8",
+    "form": "W,W,D,L,D",
+    "nextOpponent": "Linz"
   },
   {
     "season": "2026/27",
@@ -201,7 +233,9 @@
     "losses": "2",
     "goals": "7:6",
     "difference": "1",
-    "points": "7"
+    "points": "7",
+    "form": "L,L,D,W,W",
+    "nextOpponent": "Lille"
   },
   {
     "season": "2026/27",
@@ -213,7 +247,9 @@
     "losses": "2",
     "goals": "6:5",
     "difference": "1",
-    "points": "7"
+    "points": "7",
+    "form": "W,L,D,W,L",
+    "nextOpponent": "PSV Eindhoven"
   },
   {
     "season": "2026/27",
@@ -225,7 +261,9 @@
     "losses": "2",
     "goals": "10:10",
     "difference": "0",
-    "points": "7"
+    "points": "7",
+    "form": "D,W,L,L,W",
+    "nextOpponent": "Leipzig"
   },
   {
     "season": "2026/27",
@@ -237,7 +275,9 @@
     "losses": "2",
     "goals": "5:9",
     "difference": "-4",
-    "points": "7"
+    "points": "7",
+    "form": "W,D,L,W,L",
+    "nextOpponent": "Lens"
   },
   {
     "season": "2026/27",
@@ -249,7 +289,9 @@
     "losses": "3",
     "goals": "10:10",
     "difference": "0",
-    "points": "6"
+    "points": "6",
+    "form": "L,W,W,L,L",
+    "nextOpponent": "Fenerbahce"
   },
   {
     "season": "2026/27",
@@ -261,7 +303,9 @@
     "losses": "3",
     "goals": "7:7",
     "difference": "0",
-    "points": "6"
+    "points": "6",
+    "form": "W,W,L,L,L",
+    "nextOpponent": "Liverpool"
   },
   {
     "season": "2026/27",
@@ -273,7 +317,9 @@
     "losses": "3",
     "goals": "8:12",
     "difference": "-4",
-    "points": "6"
+    "points": "6",
+    "form": "W,L,L,W,L",
+    "nextOpponent": "Manchester United"
   },
   {
     "season": "2026/27",
@@ -285,7 +331,9 @@
     "losses": "3",
     "goals": "9:14",
     "difference": "-5",
-    "points": "6"
+    "points": "6",
+    "form": "W,L,L,W,L",
+    "nextOpponent": "Sabah"
   },
   {
     "season": "2026/27",
@@ -297,7 +345,9 @@
     "losses": "2",
     "goals": "12:10",
     "difference": "2",
-    "points": "5"
+    "points": "5",
+    "form": "D,L,W,L,D",
+    "nextOpponent": "Sporting CP"
   },
   {
     "season": "2026/27",
@@ -309,7 +359,9 @@
     "losses": "3",
     "goals": "4:5",
     "difference": "-1",
-    "points": "4"
+    "points": "4",
+    "form": "L,L,L,W,D",
+    "nextOpponent": "Slovan Bratislava"
   },
   {
     "season": "2026/27",
@@ -321,7 +373,9 @@
     "losses": "3",
     "goals": "9:12",
     "difference": "-3",
-    "points": "4"
+    "points": "4",
+    "form": "L,W,L,D,L",
+    "nextOpponent": "Feyenoord"
   },
   {
     "season": "2026/27",
@@ -333,7 +387,9 @@
     "losses": "3",
     "goals": "8:13",
     "difference": "-5",
-    "points": "4"
+    "points": "4",
+    "form": "D,L,W,L,L",
+    "nextOpponent": "Club Brugge"
   },
   {
     "season": "2026/27",
@@ -345,7 +401,9 @@
     "losses": "3",
     "goals": "6:11",
     "difference": "-5",
-    "points": "4"
+    "points": "4",
+    "form": "W,D,L,L,L",
+    "nextOpponent": "Stuttgart"
   },
   {
     "season": "2026/27",
@@ -357,7 +415,9 @@
     "losses": "3",
     "goals": "4:9",
     "difference": "-5",
-    "points": "4"
+    "points": "4",
+    "form": "L,L,W,L,D",
+    "nextOpponent": "Atlético Madrid"
   },
   {
     "season": "2026/27",
@@ -369,7 +429,9 @@
     "losses": "4",
     "goals": "5:12",
     "difference": "-7",
-    "points": "3"
+    "points": "3",
+    "form": "L,L,L,L,W",
+    "nextOpponent": "Galatasaray"
   },
   {
     "season": "2026/27",
@@ -381,7 +443,9 @@
     "losses": "4",
     "goals": "4:12",
     "difference": "-8",
-    "points": "3"
+    "points": "3",
+    "form": "L,L,L,W,L",
+    "nextOpponent": "Viking"
   },
   {
     "season": "2026/27",
@@ -393,7 +457,9 @@
     "losses": "4",
     "goals": "5:14",
     "difference": "-9",
-    "points": "3"
+    "points": "3",
+    "form": "L,L,L,W,L",
+    "nextOpponent": "Villarreal"
   },
   {
     "season": "2026/27",
@@ -405,7 +471,9 @@
     "losses": "4",
     "goals": "5:19",
     "difference": "-14",
-    "points": "3"
+    "points": "3",
+    "form": "L,L,L,L,W",
+    "nextOpponent": "Bodø/Glimt"
   },
   {
     "season": "2026/27",
@@ -417,7 +485,9 @@
     "losses": "4",
     "goals": "5:10",
     "difference": "-5",
-    "points": "1"
+    "points": "1",
+    "form": "L,L,D,L,L",
+    "nextOpponent": "Bayern München"
   },
   {
     "season": "2026/27",
@@ -429,6 +499,8 @@
     "losses": "5",
     "goals": "1:19",
     "difference": "-18",
-    "points": "0"
+    "points": "0",
+    "form": "L,L,L,L,L",
+    "nextOpponent": "Shakhtar"
   }
 ]
