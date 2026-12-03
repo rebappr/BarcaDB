@@ -1079,6 +1079,30 @@ function getFilteredMatches(){
     return seasonMatches;
 }
 
+function updateMatchesNavigation(){
+
+ const matches = getFilteredMatches();
+
+ const prevBtn =
+ document.getElementById("matchesPrevBtn");
+
+ const nextBtn =
+ document.getElementById("matchesNextBtn");
+
+ const hasPrev =
+ matchesWindowStart > 0;
+
+ const hasNext =
+ matchesWindowStart + 10 < matches.length;
+
+ prevBtn.style.visibility =
+ hasPrev ? "visible" : "hidden";
+
+ nextBtn.style.visibility =
+ hasNext ? "visible" : "hidden";
+
+}
+
 function renderMatches(){
 
  const seasonMatches =
@@ -1090,6 +1114,8 @@ function renderMatches(){
  buildCurrentSeasonMatches(
   seasonMatches
  );
+
+ updateMatchesNavigation();
 
 }
 
