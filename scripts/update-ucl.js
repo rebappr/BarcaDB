@@ -102,63 +102,63 @@ async function run() {
 
  });
 
- // FORM (last 5 matches)
+// FORM (last 5 matches)
 
- const formMap = {};
+const formMap = {};
 
- finishedData.matches
- .sort((a,b) =>
-  new Date(b.utcDate) -
-  new Date(a.utcDate)
- )
- .forEach(match => {
+finishedData.matches
+.sort((a,b) =>
+ new Date(b.utcDate) -
+ new Date(a.utcDate)
+)
+.forEach(match => {
 
-  const home =
-   CLUB_MAP[match.homeTeam.name] ||
-   match.homeTeam.name;
+ const home =
+  CLUB_MAP[match.homeTeam.name] ||
+  match.homeTeam.name;
 
-  const away =
-   CLUB_MAP[match.awayTeam.name] ||
-   match.awayTeam.name;
+ const away =
+  CLUB_MAP[match.awayTeam.name] ||
+  match.awayTeam.name;
 
-  const homeGoals =
-   match.score.fullTime.home;
+ const homeGoals =
+  match.score.fullTime.home;
 
-  const awayGoals =
-   match.score.fullTime.away;
+ const awayGoals =
+  match.score.fullTime.away;
 
-  let homeResult = "D";
-  let awayResult = "D";
+ let homeResult = "D";
+ let awayResult = "D";
 
-  if(homeGoals > awayGoals){
+ if(homeGoals > awayGoals){
 
-   homeResult = "W";
-   awayResult = "L";
+  homeResult = "W";
+  awayResult = "L";
 
-  }else if(homeGoals < awayGoals){
+ }else if(homeGoals < awayGoals){
 
-   homeResult = "L";
-   awayResult = "W";
+  homeResult = "L";
+  awayResult = "W";
 
-  }
+ }
 
-  if(!formMap[home]){
-   formMap[home] = [];
-  }
+ if(!formMap[home]){
+  formMap[home] = [];
+ }
 
-  if(!formMap[away]){
-   formMap[away] = [];
-  }
+ if(!formMap[away]){
+  formMap[away] = [];
+ }
 
-  if(formMap[home].length < 5){
-   formMap[home].push(homeResult);
-  }
+ if(formMap[home].length < 5){
+  formMap[home].push(homeResult);
+ }
 
-  if(formMap[away].length < 5){
-   formMap[away].push(awayResult);
-  }
+ if(formMap[away].length < 5){
+  formMap[away].push(awayResult);
+ }
 
- });
+});
 
  const currentRows =
  standings.table.map(team => {
@@ -210,7 +210,7 @@ async function run() {
     String(team.points),
 
    form:
-    (formMap[club] || []).join(","),
+    formMap[club] || [],
 
    nextOpponent:
     nextOpponentMap[club] || ""
