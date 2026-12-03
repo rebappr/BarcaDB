@@ -11,11 +11,31 @@
     "difference": "10",
     "points": "15",
     "form": [
-      "W",
-      "W",
-      "W",
-      "W",
-      "W"
+      {
+        "result": "W",
+        "opponent": "PSV Eindhoven",
+        "score": "5:1"
+      },
+      {
+        "result": "W",
+        "opponent": "AEK Athens",
+        "score": "3:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Leipzig",
+        "score": "4:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Roma",
+        "score": "4:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Inter Milan",
+        "score": "2:1"
+      }
     ],
     "nextOpponent": "Arsenal"
   },
@@ -31,11 +51,31 @@
     "difference": "15",
     "points": "13",
     "form": [
-      "D",
-      "W",
-      "W",
-      "W",
-      "W"
+      {
+        "result": "D",
+        "opponent": "Roma",
+        "score": "2:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Villarreal",
+        "score": "6:0"
+      },
+      {
+        "result": "W",
+        "opponent": "FC Barcelona",
+        "score": "4:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Manchester City",
+        "score": "4:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Slovan Bratislava",
+        "score": "6:1"
+      }
     ],
     "nextOpponent": "Aston Villa"
   },
@@ -51,11 +91,31 @@
     "difference": "14",
     "points": "12",
     "form": [
-      "W",
-      "W",
-      "W",
-      "L",
-      "W"
+      {
+        "result": "W",
+        "opponent": "AEK Athens",
+        "score": "1:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Lens",
+        "score": "9:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Manchester United",
+        "score": "4:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Feyenoord",
+        "score": "2:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Leipzig",
+        "score": "4:1"
+      }
     ],
     "nextOpponent": "Real Betis"
   },
@@ -71,11 +131,31 @@
     "difference": "11",
     "points": "12",
     "form": [
-      "W",
-      "W",
-      "L",
-      "W",
-      "W"
+      {
+        "result": "W",
+        "opponent": "Sabah",
+        "score": "4:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Aston Villa",
+        "score": "3:0"
+      },
+      {
+        "result": "L",
+        "opponent": "PSG",
+        "score": "2:4"
+      },
+      {
+        "result": "W",
+        "opponent": "Galatasaray",
+        "score": "4:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Feyenoord",
+        "score": "5:1"
+      }
     ],
     "nextOpponent": "Manchester City"
   },
@@ -91,11 +171,31 @@
     "difference": "7",
     "points": "12",
     "form": [
-      "W",
-      "L",
-      "W",
-      "W",
-      "W"
+      {
+        "result": "W",
+        "opponent": "Club Brugge",
+        "score": "3:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Fenerbahce",
+        "score": "2:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Villarreal",
+        "score": "4:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Linz",
+        "score": "6:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Atlético Madrid",
+        "score": "2:1"
+      }
     ],
     "nextOpponent": "Porto"
   },
@@ -111,11 +211,31 @@
     "difference": "4",
     "points": "12",
     "form": [
-      "W",
-      "L",
-      "W",
-      "W",
-      "W"
+      {
+        "result": "W",
+        "opponent": "Slovan Bratislava",
+        "score": "2:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Borussia Dortmund",
+        "score": "1:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Feyenoord",
+        "score": "1:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Porto",
+        "score": "3:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Lille",
+        "score": "3:2"
+      }
     ],
     "nextOpponent": "Como"
   },
@@ -131,11 +251,31 @@
     "difference": "5",
     "points": "11",
     "form": [
-      "D",
-      "W",
-      "D",
-      "W",
-      "W"
+      {
+        "result": "D",
+        "opponent": "Borussia Dortmund",
+        "score": "1:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Slávia Praha",
+        "score": "2:1"
+      },
+      {
+        "result": "D",
+        "opponent": "Bayern München",
+        "score": "2:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Lille",
+        "score": "3:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Napoli",
+        "score": "1:0"
+      }
     ],
     "nextOpponent": "Real Madrid"
   },
@@ -151,11 +291,31 @@
     "difference": "5",
     "points": "10",
     "form": [
-      "D",
-      "W",
-      "W",
-      "L",
-      "W"
+      {
+        "result": "D",
+        "opponent": "Napoli",
+        "score": "2:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Leipzig",
+        "score": "3:2"
+      },
+      {
+        "result": "W",
+        "opponent": "AEK Athens",
+        "score": "5:1"
+      },
+      {
+        "result": "L",
+        "opponent": "PSG",
+        "score": "2:4"
+      },
+      {
+        "result": "W",
+        "opponent": "Porto",
+        "score": "2:0"
+      }
     ],
     "nextOpponent": "FC Barcelona"
   },
@@ -171,11 +331,31 @@
     "difference": "4",
     "points": "10",
     "form": [
-      "D",
-      "W",
-      "L",
-      "W",
-      "W"
+      {
+        "result": "D",
+        "opponent": "Manchester United",
+        "score": "2:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Shakhtar",
+        "score": "1:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Linz",
+        "score": "2:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Lens",
+        "score": "2:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Galatasaray",
+        "score": "3:1"
+      }
     ],
     "nextOpponent": "Roma"
   },
@@ -191,11 +371,31 @@
     "difference": "2",
     "points": "10",
     "form": [
-      "D",
-      "W",
-      "W",
-      "L",
-      "W"
+      {
+        "result": "D",
+        "opponent": "Arsenal",
+        "score": "1:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Real Betis",
+        "score": "2:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Sabah",
+        "score": "2:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Bodø/Glimt",
+        "score": "0:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Villarreal",
+        "score": "3:2"
+      }
     ],
     "nextOpponent": "Inter Milan"
   },
@@ -211,11 +411,31 @@
     "difference": "5",
     "points": "9",
     "form": [
-      "L",
-      "L",
-      "W",
-      "W",
-      "W"
+      {
+        "result": "L",
+        "opponent": "Galatasaray",
+        "score": "0:1"
+      },
+      {
+        "result": "L",
+        "opponent": "FC Barcelona",
+        "score": "0:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Viking",
+        "score": "3:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Fenerbahce",
+        "score": "6:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Club Brugge",
+        "score": "3:2"
+      }
     ],
     "nextOpponent": "PSG"
   },
@@ -231,11 +451,31 @@
     "difference": "4",
     "points": "9",
     "form": [
-      "W",
-      "W",
-      "W",
-      "L",
-      "L"
+      {
+        "result": "W",
+        "opponent": "Stuttgart",
+        "score": "2:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Feyenoord",
+        "score": "3:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Shakhtar",
+        "score": "1:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Club Brugge",
+        "score": "3:4"
+      },
+      {
+        "result": "L",
+        "opponent": "Real Madrid",
+        "score": "1:2"
+      }
     ],
     "nextOpponent": "Borussia Dortmund"
   },
@@ -251,11 +491,31 @@
     "difference": "1",
     "points": "9",
     "form": [
-      "L",
-      "W",
-      "W",
-      "W",
-      "L"
+      {
+        "result": "L",
+        "opponent": "Liverpool",
+        "score": "0:3"
+      },
+      {
+        "result": "W",
+        "opponent": "PSV Eindhoven",
+        "score": "2:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Lens",
+        "score": "3:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Inter Milan",
+        "score": "4:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Aston Villa",
+        "score": "2:3"
+      }
     ],
     "nextOpponent": "Napoli"
   },
@@ -271,11 +531,31 @@
     "difference": "0",
     "points": "9",
     "form": [
-      "W",
-      "W",
-      "W",
-      "L",
-      "L"
+      {
+        "result": "W",
+        "opponent": "Aston Villa",
+        "score": "1:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Stuttgart",
+        "score": "2:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Lille",
+        "score": "4:2"
+      },
+      {
+        "result": "L",
+        "opponent": "FC Barcelona",
+        "score": "1:4"
+      },
+      {
+        "result": "L",
+        "opponent": "Sporting CP",
+        "score": "1:3"
+      }
     ],
     "nextOpponent": "AEK Athens"
   },
@@ -291,11 +571,31 @@
     "difference": "6",
     "points": "8",
     "form": [
-      "L",
-      "W",
-      "D",
-      "D",
-      "W"
+      {
+        "result": "L",
+        "opponent": "Lille",
+        "score": "1:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Atlético Madrid",
+        "score": "2:0"
+      },
+      {
+        "result": "D",
+        "opponent": "Arsenal",
+        "score": "2:2"
+      },
+      {
+        "result": "D",
+        "opponent": "Viking",
+        "score": "3:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Bodø/Glimt",
+        "score": "5:0"
+      }
     ],
     "nextOpponent": "Slávia Praha"
   },
@@ -311,11 +611,31 @@
     "difference": "-4",
     "points": "8",
     "form": [
-      "W",
-      "W",
-      "D",
-      "L",
-      "D"
+      {
+        "result": "W",
+        "opponent": "Shakhtar",
+        "score": "1:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Liverpool",
+        "score": "3:2"
+      },
+      {
+        "result": "D",
+        "opponent": "Slávia Praha",
+        "score": "2:2"
+      },
+      {
+        "result": "L",
+        "opponent": "Aston Villa",
+        "score": "0:6"
+      },
+      {
+        "result": "D",
+        "opponent": "Roma",
+        "score": "1:1"
+      }
     ],
     "nextOpponent": "Linz"
   },
@@ -331,11 +651,31 @@
     "difference": "1",
     "points": "7",
     "form": [
-      "L",
-      "L",
-      "D",
-      "W",
-      "W"
+      {
+        "result": "L",
+        "opponent": "Inter Milan",
+        "score": "0:2"
+      },
+      {
+        "result": "L",
+        "opponent": "Galatasaray",
+        "score": "0:2"
+      },
+      {
+        "result": "D",
+        "opponent": "Atlético Madrid",
+        "score": "1:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Slovan Bratislava",
+        "score": "3:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Viking",
+        "score": "3:1"
+      }
     ],
     "nextOpponent": "Lille"
   },
@@ -351,11 +691,31 @@
     "difference": "1",
     "points": "7",
     "form": [
-      "W",
-      "L",
-      "D",
-      "W",
-      "L"
+      {
+        "result": "W",
+        "opponent": "Viking",
+        "score": "2:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Bayern München",
+        "score": "0:2"
+      },
+      {
+        "result": "D",
+        "opponent": "Stuttgart",
+        "score": "1:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Manchester United",
+        "score": "2:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Liverpool",
+        "score": "1:2"
+      }
     ],
     "nextOpponent": "PSV Eindhoven"
   },
@@ -371,11 +731,31 @@
     "difference": "0",
     "points": "7",
     "form": [
-      "D",
-      "W",
-      "L",
-      "L",
-      "W"
+      {
+        "result": "D",
+        "opponent": "Sporting CP",
+        "score": "2:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Roma",
+        "score": "3:2"
+      },
+      {
+        "result": "L",
+        "opponent": "Como",
+        "score": "1:4"
+      },
+      {
+        "result": "L",
+        "opponent": "Atlético Madrid",
+        "score": "0:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Sabah",
+        "score": "4:0"
+      }
     ],
     "nextOpponent": "Leipzig"
   },
@@ -391,11 +771,31 @@
     "difference": "-4",
     "points": "7",
     "form": [
-      "W",
-      "D",
-      "L",
-      "W",
-      "L"
+      {
+        "result": "W",
+        "opponent": "Linz",
+        "score": "1:0"
+      },
+      {
+        "result": "D",
+        "opponent": "Lille",
+        "score": "0:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Napoli",
+        "score": "3:4"
+      },
+      {
+        "result": "W",
+        "opponent": "Borussia Dortmund",
+        "score": "1:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Bayern München",
+        "score": "0:5"
+      }
     ],
     "nextOpponent": "Lens"
   },
@@ -411,11 +811,31 @@
     "difference": "0",
     "points": "6",
     "form": [
-      "L",
-      "W",
-      "W",
-      "L",
-      "L"
+      {
+        "result": "L",
+        "opponent": "Bodø/Glimt",
+        "score": "0:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Slovan Bratislava",
+        "score": "4:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Sporting CP",
+        "score": "3:2"
+      },
+      {
+        "result": "L",
+        "opponent": "Liverpool",
+        "score": "3:6"
+      },
+      {
+        "result": "L",
+        "opponent": "AEK Athens",
+        "score": "0:1"
+      }
     ],
     "nextOpponent": "Fenerbahce"
   },
@@ -431,11 +851,31 @@
     "difference": "0",
     "points": "6",
     "form": [
-      "W",
-      "W",
-      "L",
-      "L",
-      "L"
+      {
+        "result": "W",
+        "opponent": "Feyenoord",
+        "score": "1:0"
+      },
+      {
+        "result": "W",
+        "opponent": "Napoli",
+        "score": "4:1"
+      },
+      {
+        "result": "L",
+        "opponent": "PSV Eindhoven",
+        "score": "0:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Real Betis",
+        "score": "2:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Manchester City",
+        "score": "0:2"
+      }
     ],
     "nextOpponent": "Liverpool"
   },
@@ -451,11 +891,31 @@
     "difference": "-4",
     "points": "6",
     "form": [
-      "W",
-      "L",
-      "L",
-      "W",
-      "L"
+      {
+        "result": "W",
+        "opponent": "Lens",
+        "score": "3:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Manchester City",
+        "score": "2:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Real Madrid",
+        "score": "1:4"
+      },
+      {
+        "result": "W",
+        "opponent": "PSV Eindhoven",
+        "score": "1:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Como",
+        "score": "1:4"
+      }
     ],
     "nextOpponent": "Manchester United"
   },
@@ -471,11 +931,31 @@
     "difference": "-5",
     "points": "6",
     "form": [
-      "W",
-      "L",
-      "L",
-      "W",
-      "L"
+      {
+        "result": "W",
+        "opponent": "Slávia Praha",
+        "score": "1:0"
+      },
+      {
+        "result": "L",
+        "opponent": "PSG",
+        "score": "0:6"
+      },
+      {
+        "result": "L",
+        "opponent": "Liverpool",
+        "score": "3:4"
+      },
+      {
+        "result": "W",
+        "opponent": "Napoli",
+        "score": "3:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Borussia Dortmund",
+        "score": "2:3"
+      }
     ],
     "nextOpponent": "Sabah"
   },
@@ -491,11 +971,31 @@
     "difference": "2",
     "points": "5",
     "form": [
-      "D",
-      "L",
-      "W",
-      "L",
-      "D"
+      {
+        "result": "D",
+        "opponent": "PSG",
+        "score": "2:2"
+      },
+      {
+        "result": "L",
+        "opponent": "Manchester United",
+        "score": "2:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Slovan Bratislava",
+        "score": "4:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Real Madrid",
+        "score": "3:4"
+      },
+      {
+        "result": "D",
+        "opponent": "Fenerbahce",
+        "score": "1:1"
+      }
     ],
     "nextOpponent": "Sporting CP"
   },
@@ -511,11 +1011,31 @@
     "difference": "-1",
     "points": "4",
     "form": [
-      "L",
-      "L",
-      "L",
-      "W",
-      "D"
+      {
+        "result": "L",
+        "opponent": "Fenerbahce",
+        "score": "0:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Sporting CP",
+        "score": "0:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Inter Milan",
+        "score": "0:1"
+      },
+      {
+        "result": "W",
+        "opponent": "AEK Athens",
+        "score": "3:1"
+      },
+      {
+        "result": "D",
+        "opponent": "PSV Eindhoven",
+        "score": "1:1"
+      }
     ],
     "nextOpponent": "Slovan Bratislava"
   },
@@ -531,11 +1051,31 @@
     "difference": "-3",
     "points": "4",
     "form": [
-      "L",
-      "W",
-      "L",
-      "D",
-      "L"
+      {
+        "result": "L",
+        "opponent": "Atlético Madrid",
+        "score": "0:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Sabah",
+        "score": "4:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Aston Villa",
+        "score": "1:3"
+      },
+      {
+        "result": "D",
+        "opponent": "Bayern München",
+        "score": "3:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Stuttgart",
+        "score": "1:3"
+      }
     ],
     "nextOpponent": "Feyenoord"
   },
@@ -551,11 +1091,31 @@
     "difference": "-5",
     "points": "4",
     "form": [
-      "D",
-      "L",
-      "W",
-      "L",
-      "L"
+      {
+        "result": "D",
+        "opponent": "Manchester City",
+        "score": "2:2"
+      },
+      {
+        "result": "L",
+        "opponent": "Porto",
+        "score": "1:4"
+      },
+      {
+        "result": "W",
+        "opponent": "Bodø/Glimt",
+        "score": "4:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Villarreal",
+        "score": "1:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Arsenal",
+        "score": "0:1"
+      }
     ],
     "nextOpponent": "Club Brugge"
   },
@@ -571,11 +1131,31 @@
     "difference": "-5",
     "points": "4",
     "form": [
-      "W",
-      "D",
-      "L",
-      "L",
-      "L"
+      {
+        "result": "W",
+        "opponent": "Bayern München",
+        "score": "2:1"
+      },
+      {
+        "result": "D",
+        "opponent": "Bodø/Glimt",
+        "score": "0:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Galatasaray",
+        "score": "2:4"
+      },
+      {
+        "result": "L",
+        "opponent": "Arsenal",
+        "score": "0:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Real Betis",
+        "score": "2:3"
+      }
     ],
     "nextOpponent": "Stuttgart"
   },
@@ -591,11 +1171,31 @@
     "difference": "-5",
     "points": "4",
     "form": [
-      "L",
-      "L",
-      "W",
-      "L",
-      "D"
+      {
+        "result": "L",
+        "opponent": "Real Madrid",
+        "score": "1:5"
+      },
+      {
+        "result": "L",
+        "opponent": "Club Brugge",
+        "score": "1:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Porto",
+        "score": "1:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Leipzig",
+        "score": "0:1"
+      },
+      {
+        "result": "D",
+        "opponent": "Shakhtar",
+        "score": "1:1"
+      }
     ],
     "nextOpponent": "Atlético Madrid"
   },
@@ -611,11 +1211,31 @@
     "difference": "-7",
     "points": "3",
     "form": [
-      "L",
-      "L",
-      "L",
-      "L",
-      "W"
+      {
+        "result": "L",
+        "opponent": "Como",
+        "score": "0:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Real Madrid",
+        "score": "2:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Manchester City",
+        "score": "1:5"
+      },
+      {
+        "result": "L",
+        "opponent": "Shakhtar",
+        "score": "1:3"
+      },
+      {
+        "result": "W",
+        "opponent": "Linz",
+        "score": "1:0"
+      }
     ],
     "nextOpponent": "Galatasaray"
   },
@@ -631,11 +1251,31 @@
     "difference": "-8",
     "points": "3",
     "form": [
-      "L",
-      "L",
-      "L",
-      "W",
-      "L"
+      {
+        "result": "L",
+        "opponent": "Porto",
+        "score": "0:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Inter Milan",
+        "score": "0:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Real Betis",
+        "score": "0:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Como",
+        "score": "3:2"
+      },
+      {
+        "result": "L",
+        "opponent": "FC Barcelona",
+        "score": "1:5"
+      }
     ],
     "nextOpponent": "Viking"
   },
@@ -651,11 +1291,31 @@
     "difference": "-9",
     "points": "3",
     "form": [
-      "L",
-      "L",
-      "L",
-      "W",
-      "L"
+      {
+        "result": "L",
+        "opponent": "FC Barcelona",
+        "score": "1:4"
+      },
+      {
+        "result": "L",
+        "opponent": "Viking",
+        "score": "1:4"
+      },
+      {
+        "result": "L",
+        "opponent": "Borussia Dortmund",
+        "score": "1:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Slávia Praha",
+        "score": "2:0"
+      },
+      {
+        "result": "L",
+        "opponent": "Manchester United",
+        "score": "0:4"
+      }
     ],
     "nextOpponent": "Villarreal"
   },
@@ -671,11 +1331,31 @@
     "difference": "-14",
     "points": "3",
     "form": [
-      "L",
-      "L",
-      "L",
-      "L",
-      "W"
+      {
+        "result": "L",
+        "opponent": "Leipzig",
+        "score": "1:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Como",
+        "score": "1:9"
+      },
+      {
+        "result": "L",
+        "opponent": "Club Brugge",
+        "score": "0:3"
+      },
+      {
+        "result": "L",
+        "opponent": "Sporting CP",
+        "score": "0:2"
+      },
+      {
+        "result": "W",
+        "opponent": "Slávia Praha",
+        "score": "3:2"
+      }
     ],
     "nextOpponent": "Bodø/Glimt"
   },
@@ -691,11 +1371,31 @@
     "difference": "-5",
     "points": "1",
     "form": [
-      "L",
-      "L",
-      "D",
-      "L",
-      "L"
+      {
+        "result": "L",
+        "opponent": "Villarreal",
+        "score": "0:1"
+      },
+      {
+        "result": "L",
+        "opponent": "Arsenal",
+        "score": "1:2"
+      },
+      {
+        "result": "D",
+        "opponent": "Fenerbahce",
+        "score": "2:2"
+      },
+      {
+        "result": "L",
+        "opponent": "Sabah",
+        "score": "0:2"
+      },
+      {
+        "result": "L",
+        "opponent": "Lens",
+        "score": "2:3"
+      }
     ],
     "nextOpponent": "Bayern München"
   },
@@ -711,11 +1411,31 @@
     "difference": "-18",
     "points": "0",
     "form": [
-      "L",
-      "L",
-      "L",
-      "L",
-      "L"
+      {
+        "result": "L",
+        "opponent": "Real Betis",
+        "score": "0:2"
+      },
+      {
+        "result": "L",
+        "opponent": "Linz",
+        "score": "0:4"
+      },
+      {
+        "result": "L",
+        "opponent": "Roma",
+        "score": "0:4"
+      },
+      {
+        "result": "L",
+        "opponent": "Stuttgart",
+        "score": "0:3"
+      },
+      {
+        "result": "L",
+        "opponent": "PSG",
+        "score": "1:6"
+      }
     ],
     "nextOpponent": "Shakhtar"
   }
