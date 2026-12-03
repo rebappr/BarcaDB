@@ -214,27 +214,26 @@ display:none;
 
 .table-header-full,
 .table-line-full{
-    display:grid;
+ display:grid;
 
-    grid-template-columns:
-    45px
-    minmax(260px,1fr)
-    60px
-    60px
-    60px
-    60px
-    110px
-    80px
-    70px;
+ grid-template-columns:
+ 45px
+ minmax(220px,1fr)
+ 50px
+ 50px
+ 50px
+ 50px
+ 95px
+ 60px
+ 60px
+ 90px
+ 50px;
 
-    gap:6px;
-    align-items:center;
-
-    padding:8px;
-
-    border-bottom:1px solid var(--meta-border);
-
-    font-size:12px;
+ gap:6px;
+ align-items:center;
+ padding:8px;
+ border-bottom:1px solid var(--meta-border);
+ font-size:12px;
 }
 
 .table-header > div,
@@ -369,6 +368,49 @@ display:none;
     color:#004D98;
 }
 
+.form-cell{
+ display:flex;
+ gap:3px;
+ justify-content:center;
+ align-items:center;
+}
+
+.form-dot{
+ width:10px;
+ height:10px;
+ border-radius:50%;
+ flex-shrink:0;
+}
+
+.form-win{
+ background:#16a34a;
+}
+
+.form-draw{
+ background:#f59e0b;
+}
+
+.form-loss{
+ background:#dc2626;
+}
+
+.next-opponent{
+ display:flex;
+ justify-content:center;
+ align-items:center;
+}
+
+.next-opponent img{
+ width:24px;
+ height:24px;
+ object-fit:contain;
+ transition:.2s;
+}
+
+.next-opponent img:hover{
+ transform:scale(1.15);
+}
+
 @media(max-width:820px){
 
     .standings-toolbar{
@@ -395,6 +437,16 @@ display:none;
 
     .table-header-full > div:nth-child(8),
     .table-line-full > div:nth-child(8){
+        display:none;
+    }
+
+    .table-header-full > div:nth-child(10),
+    .table-line-full > div:nth-child(10){
+        display:none;
+    }
+
+    .table-header-full > div:nth-child(11),
+    .table-line-full > div:nth-child(11){
         display:none;
     }
 
@@ -734,6 +786,36 @@ if(window.innerWidth <= 820){
     tableView = "short";
 }
 
+function renderForm(form){
+
+ if(!form){
+  return "-";
+ }
+
+ return `
+ <div class="form-cell">
+ ${
+ form.split(",").map(result => {
+
+  let cls = "form-loss";
+
+  if(result === "W"){
+   cls = "form-win";
+  }
+
+  if(result === "D"){
+   cls = "form-draw";
+  }
+
+  return `<span class="form-dot ${cls}"></span>`;
+
+ }).join("")
+ }
+ </div>
+ `;
+
+}
+
 function renderStandings(){
 
     const file =
@@ -774,18 +856,20 @@ function renderStandings(){
         }else{
 
             html += `
-                <div class="table-header-full">
-                    <div>#</div>
-                    <div>Club</div>
-                    <div>P</div>
-                    <div>W</div>
-                    <div>D</div>
-                    <div>L</div>
-                    <div>Goals</div>
-                    <div>Diff</div>
-                    <div>Pts</div>
-                </div>
-            `;
+			 <div class="table-header-full">
+				 <div>#</div>
+				 <div>Club</div>
+				 <div>P</div>
+				 <div>W</div>
+				 <div>D</div>
+				 <div>L</div>
+				 <div>Goals</div>
+				 <div>Diff</div>
+				 <div>Pts</div>
+				 <div>Form</div>
+				 <div>Next</div>
+			 </div>
+			`;
 
         }
 
@@ -868,6 +952,17 @@ function renderStandings(){
 
             const points =
                 row.points;
+
+			const form =
+			 	row.form || "";
+			
+			const nextOpponent =
+			 	row.nextOpponent || "-";
+			
+			const nextOpponentLogo =
+				 nextOpponent !== "-"
+				 ? getClubLogo(nextOpponent)
+				 : "";
 
             if(tableView === "short"){
 
@@ -955,12 +1050,31 @@ function renderStandings(){
                     <div>${losses}</div>
                     <div>${goals}</div>
 
-                    <div>
-                        ${Number(difference) > 0 ? "+" : ""}
-                        ${difference}
-                    </div>
-
-                    <div>${points}</div>
+					<div>${Number(difference) > 0 ? "+" : ""}${difference}</div>
+					
+					<div>${points}</div>
+					
+					<div>${renderForm(form)}</div>
+					
+					<div class="next-opponent">
+						 ${
+						 nextOpponent !== "-"
+						 ? `
+						 <a
+						 href="opponent.html?name=${encodeURIComponent(nextOpponent)}"
+						 onclick="event.stopPropagation();">
+						
+						 <img
+						 src="logos/clubs/${nextOpponentLogo}"
+						 alt="${nextOpponent}"
+						 title="${nextOpponent}"
+						 onerror="this.src='logos/clubs/default.png'">
+						
+						 </a>
+						 `
+						 : "-"
+						 }
+					</div>
 
                 </div>
                 `;
