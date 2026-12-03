@@ -3,87 +3,263 @@ const CLUB_MAP = require("../data/clubMap");
 
 async function run() {
 
-  console.log("Starting updater...");
+ console.log("Starting updater...");
 
-  const response = await fetch(
-    "https://api.football-data.org/v4/competitions/PD/standings",
-    {
-      headers: {
-        "X-Auth-Token": process.env.API_KEY
-      }
-    }
+ const headers = {
+  "X-Auth-Token": process.env.API_KEY
+ };
+
+ // Standings
+ const standingsResponse = await fetch(
+  "https://api.football-data.org/v4/competitions/PD/standings",
+  { headers }
+ );
+
+ if (!standingsResponse.ok) {
+  throw new Error(
+   `Standings API returned ${standingsResponse.status}`
+  );
+ }
+
+ const standingsData =
+  await standingsResponse.json();
+
+ // Scheduled matches
+ const upcomingResponse = await fetch(
+  "https://api.football-data.org/v4/competitions/PD/matches?status=SCHEDULED",
+  { headers }
+ );
+
+ if (!upcomingResponse.ok) {
+  throw new Error(
+   `Upcoming API returned ${upcomingResponse.status}`
+  );
+ }
+
+ const upcomingData =
+  await upcomingResponse.json();
+
+ // Finished matches
+ const finishedResponse = await fetch(
+  "https://api.football-data.org/v4/competitions/PD/matches?status=FINISHED",
+  { headers }
+ );
+
+ if (!finishedResponse.ok) {
+  throw new Error(
+   `Finished API returned ${finishedResponse.status}`
+  );
+ }
+
+ const finishedData =
+  await finishedResponse.json();
+
+ const season =
+  standingsData.season.startDate.slice(0, 4) +
+  "/" +
+  standingsData.season.endDate.slice(2, 4);
+
+ const standings =
+  standingsData.standings.find(
+   x => x.type === "TOTAL"
   );
 
-  console.log("API status: " + response.status);
+ if (!standings) {
+  throw new Error(
+   "TOTAL standings not found"
+  );
+ }
 
-  if (!response.ok) {
-    throw new Error("API returned " + response.status);
+ // NEXT OPPONENT
+
+ const nextOpponentMap = {};
+
+ upcomingData.matches
+ .sort((a,b) =>
+  new Date(a.utcDate) -
+  new Date(b.utcDate)
+ )
+ .forEach(match => {
+
+  const home =
+   CLUB_MAP[match.homeTeam.name] ||
+   match.homeTeam.name;
+
+  const away =
+   CLUB_MAP[match.awayTeam.name] ||
+   match.awayTeam.name;
+
+  if(!nextOpponentMap[home]){
+   nextOpponentMap[home] = away;
   }
 
-  const apiData = await response.json();
-
-  const season =
-    apiData.season.startDate.slice(0, 4) +
-    "/" +
-    apiData.season.endDate.slice(2, 4);
-
-  const standings = apiData.standings.find(
-    function(x) {
-      return x.type === "TOTAL";
-    }
-  );
-
-  if (!standings) {
-    throw new Error("TOTAL standings not found");
+  if(!nextOpponentMap[away]){
+   nextOpponentMap[away] = home;
   }
 
-  const currentRows = standings.table.map(function(team) {
+ });
 
-    const apiName = team.team.name;
+ // LAST 5 FORM
 
-    if (!CLUB_MAP[apiName]) {
-      console.log("UNKNOWN CLUB: " + apiName);
-    }
+ const formMap = {};
 
-    return {
-      season: season,
-      position: String(team.position),
-      club: CLUB_MAP[apiName] || apiName,
-      matches: String(team.playedGames),
-      wins: String(team.won),
-      draws: String(team.draw),
-      losses: String(team.lost),
-      goals: String(team.goalsFor) + ":" + String(team.goalsAgainst),
-      difference: String(team.goalDifference),
-      points: String(team.points)
-    };
-  });
+ finishedData.matches
+ .sort((a,b) =>
+  new Date(b.utcDate) -
+  new Date(a.utcDate)
+ )
+ .forEach(match => {
 
-  const existing = JSON.parse(
-    fs.readFileSync(
-      "data/tablelaliga.json",
-      "utf8"
-    )
-  );
+  const home =
+   CLUB_MAP[match.homeTeam.name] ||
+   match.homeTeam.name;
 
-  const historical = existing.filter(
-    function(row) {
-      return row.season !== season;
-    }
-  );
+  const away =
+   CLUB_MAP[match.awayTeam.name] ||
+   match.awayTeam.name;
 
-  const finalData = historical.concat(currentRows);
+  const homeGoals =
+   match.score.fullTime.home;
 
-  fs.writeFileSync(
+  const awayGoals =
+   match.score.fullTime.away;
+
+  let homeResult = "D";
+  let awayResult = "D";
+
+  if(homeGoals > awayGoals){
+
+   homeResult = "W";
+   awayResult = "L";
+
+  }else if(homeGoals < awayGoals){
+
+   homeResult = "L";
+   awayResult = "W";
+
+  }
+
+  if(!formMap[home]){
+   formMap[home] = [];
+  }
+
+  if(!formMap[away]){
+   formMap[away] = [];
+  }
+
+  if(formMap[home].length < 5){
+   formMap[home].push(homeResult);
+  }
+
+  if(formMap[away].length < 5){
+   formMap[away].push(awayResult);
+  }
+
+ });
+
+ const currentRows =
+ standings.table.map(team => {
+
+  const apiName =
+   team.team.name;
+
+  if (!CLUB_MAP[apiName]) {
+
+   console.log(
+    "UNKNOWN CLUB: " +
+    apiName
+   );
+
+  }
+
+  const club =
+   CLUB_MAP[apiName] ||
+   apiName;
+
+  return {
+
+   season,
+
+   position:
+    String(team.position),
+
+   club,
+
+   matches:
+    String(team.playedGames),
+
+   wins:
+    String(team.won),
+
+   draws:
+    String(team.draw),
+
+   losses:
+    String(team.lost),
+
+   goals:
+    `${team.goalsFor}:${team.goalsAgainst}`,
+
+   difference:
+    String(team.goalDifference),
+
+   points:
+    String(team.points),
+
+   form:
+    (formMap[club] || []).join(","),
+
+   nextOpponent:
+    nextOpponentMap[club] || ""
+
+  };
+
+ });
+
+ let existing = [];
+
+ try {
+
+  existing = JSON.parse(
+   fs.readFileSync(
     "data/tablelaliga.json",
-    JSON.stringify(finalData, null, 2)
+    "utf8"
+   )
   );
 
-  console.log("Updated " + season);
+ } catch {
+
+  existing = [];
+
+ }
+
+ const historical =
+  existing.filter(
+   row => row.season !== season
+  );
+
+ const finalData =
+  historical.concat(currentRows);
+
+ fs.writeFileSync(
+  "data/tablelaliga.json",
+  JSON.stringify(
+   finalData,
+   null,
+   2
+  )
+ );
+
+ console.log(
+  `Updated ${season}`
+ );
+
 }
 
-run().catch(function(err) {
-  console.error(err);
-  process.exit(1);
-});
+run().catch(err => {
 
+ console.error(err);
+
+ process.exit(1);
+
+});
