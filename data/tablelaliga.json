@@ -19866,6 +19866,46 @@
   {
     "season": "2026/27",
     "position": "5",
+    "club": "Deportivo Alavés",
+    "matches": "15",
+    "wins": "6",
+    "draws": "4",
+    "losses": "5",
+    "goals": "21:19",
+    "difference": "2",
+    "points": "22",
+    "form": [
+      {
+        "result": "W",
+        "opponent": "Real Madrid",
+        "score": "2:1"
+      },
+      {
+        "result": "W",
+        "opponent": "Deportivo La Coruña",
+        "score": "3:1"
+      },
+      {
+        "result": "D",
+        "opponent": "Sevilla",
+        "score": "0:0"
+      },
+      {
+        "result": "L",
+        "opponent": "FC Barcelona",
+        "score": "1:6"
+      },
+      {
+        "result": "D",
+        "opponent": "Málaga",
+        "score": "1:1"
+      }
+    ],
+    "nextOpponent": "Espanyol"
+  },
+  {
+    "season": "2026/27",
+    "position": "6",
     "club": "Sevilla",
     "matches": "14",
     "wins": "6",
@@ -19905,7 +19945,7 @@
   },
   {
     "season": "2026/27",
-    "position": "6",
+    "position": "7",
     "club": "Real Sociedad",
     "matches": "15",
     "wins": "7",
@@ -19945,7 +19985,7 @@
   },
   {
     "season": "2026/27",
-    "position": "7",
+    "position": "8",
     "club": "Racing Santander",
     "matches": "14",
     "wins": "6",
@@ -19985,7 +20025,7 @@
   },
   {
     "season": "2026/27",
-    "position": "8",
+    "position": "9",
     "club": "Athletic Club",
     "matches": "13",
     "wins": "5",
@@ -20022,46 +20062,6 @@
       }
     ],
     "nextOpponent": "Real Madrid"
-  },
-  {
-    "season": "2026/27",
-    "position": "9",
-    "club": "Deportivo Alavés",
-    "matches": "14",
-    "wins": "5",
-    "draws": "4",
-    "losses": "5",
-    "goals": "20:19",
-    "difference": "1",
-    "points": "19",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Real Madrid",
-        "score": "2:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Deportivo La Coruña",
-        "score": "3:1"
-      },
-      {
-        "result": "D",
-        "opponent": "Sevilla",
-        "score": "0:0"
-      },
-      {
-        "result": "L",
-        "opponent": "FC Barcelona",
-        "score": "1:6"
-      },
-      {
-        "result": "D",
-        "opponent": "Málaga",
-        "score": "1:1"
-      }
-    ],
-    "nextOpponent": "Espanyol"
   },
   {
     "season": "2026/27",
@@ -20107,12 +20107,12 @@
     "season": "2026/27",
     "position": "11",
     "club": "Espanyol",
-    "matches": "14",
+    "matches": "15",
     "wins": "4",
     "draws": "4",
-    "losses": "6",
-    "goals": "14:14",
-    "difference": "0",
+    "losses": "7",
+    "goals": "14:15",
+    "difference": "-1",
     "points": "16",
     "form": [
       {
