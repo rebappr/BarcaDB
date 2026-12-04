@@ -1186,16 +1186,20 @@ function getClubLogo(team){
 
 function renderOpponent(team){
 
-    const matches =
- 		getFilteredOpponentMatches();
-
-    if(!matches.length){
-
-        document.getElementById("opponentProfile").innerHTML =
-            "<h2>Opponent not found</h2>";
-
-        return;
-    }
+	 const matches =
+		 getFilteredOpponentMatches();
+	
+	 const playedMatches = matches.filter(
+	 	 m => m.Result && m.Result !== "-:-"
+	 );
+	
+	 if(!matches.length){
+	
+	 	 document.getElementById("opponentProfile").innerHTML =
+		  "<h2>Opponent not found</h2>";
+	
+	 	 return;
+ }
 
     matches.sort((a,b)=>{
 
@@ -1309,10 +1313,10 @@ const goalsAgainst = matches.reduce(
 	
 	 <div class="summary-grid">
 
-        <div class="summary-box matches">
-            <b>${matches.length}</b>
-            Matches
-        </div>
+	<div class="summary-box matches">
+		 <b>${playedMatches.length}</b>
+		 Matches
+	</div>
 
     <div class="summary-box goals">
         <b>${goalsFor}:${goalsAgainst}</b>
