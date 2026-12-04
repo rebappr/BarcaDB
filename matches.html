@@ -16,7 +16,7 @@
 
 <title>FC Barcelona 2026/27 Matches | Fixtures, Results & Schedule | Barça Database</title>
 
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex, nofollow">
 
 <meta name="description"
       content="Follow FC Barcelona's current season with all fixtures, results, competitions, opponents and match statistics.">
@@ -248,6 +248,7 @@ grid-template-columns:
 200px
 200px
 1fr
+150px
 110px
 90px;
 
@@ -271,18 +272,15 @@ grid-template-columns:
 200px
 200px
 1fr
+150px
 110px
 90px;
 
 gap:4px;
 align-items:center;
 font-size:12px;
-}
-
-.matches-line{
 padding:8px;
 border-bottom:1px solid var(--meta-border);
-font-size:12px;
 transition:.2s;
 }
 
@@ -299,6 +297,17 @@ border-bottom:none;
 .matches-line div:last-child{
 display:flex;
 justify-content:center;
+}
+
+.matches-header div:nth-child(5),
+.matches-line div:nth-child(5),
+.matches-header div:nth-child(6),
+.matches-line div:nth-child(6),
+.matches-header div:nth-child(7),
+.matches-line div:nth-child(7){
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .matches-view-switch button{
@@ -597,6 +606,11 @@ display:none;
 
 .matches-header div:nth-child(5),
 .matches-line div:nth-child(5){
+display:none;
+}
+
+.matches-header div:nth-child(6),
+.matches-line div:nth-child(6){
 display:none;
 }
 
@@ -904,6 +918,7 @@ display:none;
                 <div>Competition</div>
 				<div>Matchday</div>
                 <div>Opponent</div>
+                <div>System of play</div>
                 <div>Venue</div>
                 <div>Result</div>
 
@@ -1116,7 +1131,6 @@ function renderMatches(){
  );
 
  updateMatchesNavigation();
-
 }
 
 function renderMatchesFilters(){
@@ -1288,6 +1302,10 @@ return `
 			    }
 			
 			</div>
+
+           <div>
+               ${match["System"] || "&nbsp;"}
+           </div>
 
            <div>
                ${match["Home/Away"]}
