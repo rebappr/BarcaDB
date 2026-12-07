@@ -1602,8 +1602,7 @@ fetch("/data/tablelaliga.json")
 		            <div class="table-played">${row.matches}</div>
 		
 		            <div class="table-goaldiff">
-		                ${Number(row.difference) > 0 ? "+" : ""}
-		                ${row.difference}
+		                ${Number(row.difference) > 0 ? "+" : ""}${row.difference}
 		            </div>
 		
 		            <div class="table-points">
