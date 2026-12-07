@@ -8,7 +8,7 @@
     "draws": 1,
     "losses": 6,
     "goals": "95:36",
-    "difference": "+59",
+    "difference": 59,
     "points": 94
   },
   {
@@ -20,7 +20,7 @@
     "draws": 5,
     "losses": 6,
     "goals": "77:35",
-    "difference": "+42",
+    "difference": 42,
     "points": 86
   },
   {
@@ -32,7 +32,7 @@
     "draws": 6,
     "losses": 10,
     "goals": "72:46",
-    "difference": "+26",
+    "difference": 26,
     "points": 72
   },
   {
@@ -44,7 +44,7 @@
     "draws": 6,
     "losses": 11,
     "goals": "62:44",
-    "difference": "+18",
+    "difference": 18,
     "points": 69
   },
   {
@@ -56,7 +56,7 @@
     "draws": 15,
     "losses": 8,
     "goals": "59:48",
-    "difference": "+11",
+    "difference": 11,
     "points": 60
   },
   {
@@ -68,7 +68,7 @@
     "draws": 12,
     "losses": 12,
     "goals": "53:48",
-    "difference": "+5",
+    "difference": 5,
     "points": 54
   },
   {
@@ -248,7 +248,7 @@
     "draws": 4,
     "losses": 6,
     "goals": "102:39",
-    "difference": "+63",
+    "difference": 63,
     "points": 88
   },
   {
@@ -260,7 +260,7 @@
     "draws": 6,
     "losses": 6,
     "goals": "78:38",
-    "difference": "+40",
+    "difference": 40,
     "points": 84
   },
   {
@@ -272,7 +272,7 @@
     "draws": 10,
     "losses": 6,
     "goals": "68:30",
-    "difference": "+38",
+    "difference": 38,
     "points": 76
   },
   {
@@ -284,7 +284,7 @@
     "draws": 13,
     "losses": 6,
     "goals": "54:29",
-    "difference": "+25",
+    "difference": 25,
     "points": 70
   },
   {
@@ -296,7 +296,7 @@
     "draws": 10,
     "losses": 8,
     "goals": "71:51",
-    "difference": "+20",
+    "difference": 20,
     "points": 70
   },
   {
@@ -308,7 +308,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "57:50",
-    "difference": "+7",
+    "difference": 7,
     "points": 60
   },
   {
@@ -320,7 +320,7 @@
     "draws": 7,
     "losses": 15,
     "goals": "59:57",
-    "difference": "+2",
+    "difference": 2,
     "points": 55
   },
   {
@@ -488,7 +488,7 @@
     "draws": 8,
     "losses": 1,
     "goals": "87:26",
-    "difference": "+61",
+    "difference": 61,
     "points": 95
   },
   {
@@ -500,7 +500,7 @@
     "draws": 7,
     "losses": 5,
     "goals": "79:44",
-    "difference": "+35",
+    "difference": 35,
     "points": 85
   },
   {
@@ -512,7 +512,7 @@
     "draws": 6,
     "losses": 7,
     "goals": "85:46",
-    "difference": "+39",
+    "difference": 39,
     "points": 81
   },
   {
@@ -524,7 +524,7 @@
     "draws": 4,
     "losses": 10,
     "goals": "70:43",
-    "difference": "+27",
+    "difference": 27,
     "points": 76
   },
   {
@@ -536,7 +536,7 @@
     "draws": 11,
     "losses": 8,
     "goals": "61:37",
-    "difference": "+24",
+    "difference": 24,
     "points": 68
   },
   {
@@ -548,7 +548,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "51:39",
-    "difference": "+12",
+    "difference": 12,
     "points": 60
   },
   {
@@ -560,7 +560,7 @@
     "draws": 15,
     "losses": 9,
     "goals": "48:45",
-    "difference": "+3",
+    "difference": 3,
     "points": 57
   },
   {
@@ -728,7 +728,7 @@
     "draws": 4,
     "losses": 6,
     "goals": "70:20",
-    "difference": "+50",
+    "difference": 50,
     "points": 88
   },
   {
@@ -740,7 +740,7 @@
     "draws": 6,
     "losses": 8,
     "goals": "75:36",
-    "difference": "+39",
+    "difference": 39,
     "points": 78
   },
   {
@@ -752,7 +752,7 @@
     "draws": 8,
     "losses": 7,
     "goals": "70:33",
-    "difference": "+37",
+    "difference": 37,
     "points": 77
   },
   {
@@ -764,7 +764,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "51:35",
-    "difference": "+16",
+    "difference": 16,
     "points": 71
   },
   {
@@ -776,7 +776,7 @@
     "draws": 7,
     "losses": 12,
     "goals": "59:40",
-    "difference": "+19",
+    "difference": 19,
     "points": 64
   },
   {
@@ -788,7 +788,7 @@
     "draws": 9,
     "losses": 12,
     "goals": "46:41",
-    "difference": "+5",
+    "difference": 5,
     "points": 60
   },
   {
@@ -812,7 +812,7 @@
     "draws": 9,
     "losses": 15,
     "goals": "47:43",
-    "difference": "+4",
+    "difference": 4,
     "points": 51
   },
   {
@@ -836,7 +836,7 @@
     "draws": 10,
     "losses": 15,
     "goals": "58:55",
-    "difference": "+3",
+    "difference": 3,
     "points": 49
   },
   {
@@ -968,7 +968,7 @@
     "draws": 8,
     "losses": 4,
     "goals": "80:31",
-    "difference": "+49",
+    "difference": 49,
     "points": 86
   },
   {
@@ -980,7 +980,7 @@
     "draws": 10,
     "losses": 7,
     "goals": "68:38",
-    "difference": "+30",
+    "difference": 30,
     "points": 73
   },
   {
@@ -992,7 +992,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "65:43",
-    "difference": "+22",
+    "difference": 22,
     "points": 71
   },
   {
@@ -1004,7 +1004,7 @@
     "draws": 16,
     "losses": 4,
     "goals": "53:30",
-    "difference": "+23",
+    "difference": 23,
     "points": 70
   },
   {
@@ -1016,7 +1016,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "62:40",
-    "difference": "+22",
+    "difference": 22,
     "points": 65
   },
   {
@@ -1028,7 +1028,7 @@
     "draws": 11,
     "losses": 10,
     "goals": "40:37",
-    "difference": "+3",
+    "difference": 3,
     "points": 62
   },
   {
@@ -1040,7 +1040,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "63:37",
-    "difference": "+26",
+    "difference": 26,
     "points": 59
   },
   {
@@ -1052,7 +1052,7 @@
     "draws": 13,
     "losses": 11,
     "goals": "43:36",
-    "difference": "+7",
+    "difference": 7,
     "points": 55
   },
   {
@@ -1208,7 +1208,7 @@
     "draws": 8,
     "losses": 4,
     "goals": "67:25",
-    "difference": "+42",
+    "difference": 42,
     "points": 86
   },
   {
@@ -1220,7 +1220,7 @@
     "draws": 9,
     "losses": 4,
     "goals": "67:28",
-    "difference": "+39",
+    "difference": 39,
     "points": 84
   },
   {
@@ -1232,7 +1232,7 @@
     "draws": 7,
     "losses": 7,
     "goals": "85:38",
-    "difference": "+47",
+    "difference": 47,
     "points": 79
   },
   {
@@ -1244,7 +1244,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "53:33",
-    "difference": "+20",
+    "difference": 20,
     "points": 77
   },
   {
@@ -1256,7 +1256,7 @@
     "draws": 11,
     "losses": 10,
     "goals": "59:38",
-    "difference": "+21",
+    "difference": 21,
     "points": 62
   },
   {
@@ -1280,7 +1280,7 @@
     "draws": 13,
     "losses": 10,
     "goals": "60:44",
-    "difference": "+16",
+    "difference": 16,
     "points": 58
   },
   {
@@ -1316,7 +1316,7 @@
     "draws": 13,
     "losses": 14,
     "goals": "46:42",
-    "difference": "+4",
+    "difference": 4,
     "points": 46
   },
   {
@@ -1448,7 +1448,7 @@
     "draws": 9,
     "losses": 3,
     "goals": "70:25",
-    "difference": "+45",
+    "difference": 45,
     "points": 87
   },
   {
@@ -1460,7 +1460,7 @@
     "draws": 7,
     "losses": 6,
     "goals": "86:38",
-    "difference": "+48",
+    "difference": 48,
     "points": 82
   },
   {
@@ -1472,7 +1472,7 @@
     "draws": 16,
     "losses": 4,
     "goals": "51:27",
-    "difference": "+24",
+    "difference": 24,
     "points": 70
   },
   {
@@ -1484,7 +1484,7 @@
     "draws": 13,
     "losses": 6,
     "goals": "54:34",
-    "difference": "+20",
+    "difference": 20,
     "points": 70
   },
   {
@@ -1496,7 +1496,7 @@
     "draws": 6,
     "losses": 14,
     "goals": "63:49",
-    "difference": "+14",
+    "difference": 14,
     "points": 60
   },
   {
@@ -1508,7 +1508,7 @@
     "draws": 8,
     "losses": 14,
     "goals": "56:48",
-    "difference": "+8",
+    "difference": 8,
     "points": 56
   },
   {
@@ -1520,7 +1520,7 @@
     "draws": 8,
     "losses": 14,
     "goals": "52:45",
-    "difference": "+7",
+    "difference": 7,
     "points": 56
   },
   {
@@ -1532,7 +1532,7 @@
     "draws": 12,
     "losses": 12,
     "goals": "43:37",
-    "difference": "+6",
+    "difference": 6,
     "points": 54
   },
   {
@@ -1568,7 +1568,7 @@
     "draws": 12,
     "losses": 13,
     "goals": "41:38",
-    "difference": "+3",
+    "difference": 3,
     "points": 51
   },
   {
@@ -1688,7 +1688,7 @@
     "draws": 9,
     "losses": 3,
     "goals": "90:36",
-    "difference": "+54",
+    "difference": 54,
     "points": 87
   },
   {
@@ -1700,7 +1700,7 @@
     "draws": 10,
     "losses": 6,
     "goals": "55:29",
-    "difference": "+26",
+    "difference": 26,
     "points": 76
   },
   {
@@ -1712,7 +1712,7 @@
     "draws": 5,
     "losses": 12,
     "goals": "63:46",
-    "difference": "+17",
+    "difference": 17,
     "points": 68
   },
   {
@@ -1724,7 +1724,7 @@
     "draws": 16,
     "losses": 7,
     "goals": "51:35",
-    "difference": "+16",
+    "difference": 16,
     "points": 61
   },
   {
@@ -1736,7 +1736,7 @@
     "draws": 14,
     "losses": 9,
     "goals": "48:35",
-    "difference": "+13",
+    "difference": 13,
     "points": 59
   },
   {
@@ -1748,7 +1748,7 @@
     "draws": 8,
     "losses": 13,
     "goals": "62:47",
-    "difference": "+15",
+    "difference": 15,
     "points": 59
   },
   {
@@ -1928,7 +1928,7 @@
     "draws": 9,
     "losses": 1,
     "goals": "99:29",
-    "difference": "+70",
+    "difference": 70,
     "points": 93
   },
   {
@@ -1940,7 +1940,7 @@
     "draws": 10,
     "losses": 5,
     "goals": "58:22",
-    "difference": "+36",
+    "difference": 36,
     "points": 79
   },
   {
@@ -1952,7 +1952,7 @@
     "draws": 10,
     "losses": 6,
     "goals": "94:44",
-    "difference": "+50",
+    "difference": 50,
     "points": 76
   },
   {
@@ -1964,7 +1964,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "65:38",
-    "difference": "+27",
+    "difference": 27,
     "points": 73
   },
   {
@@ -1976,7 +1976,7 @@
     "draws": 7,
     "losses": 13,
     "goals": "57:50",
-    "difference": "+7",
+    "difference": 7,
     "points": 61
   },
   {
@@ -2012,7 +2012,7 @@
     "draws": 10,
     "losses": 13,
     "goals": "42:33",
-    "difference": "+9",
+    "difference": 9,
     "points": 55
   },
   {
@@ -2060,7 +2060,7 @@
     "draws": 7,
     "losses": 17,
     "goals": "66:59",
-    "difference": "+7",
+    "difference": 7,
     "points": 49
   },
   {
@@ -2168,7 +2168,7 @@
     "draws": 6,
     "losses": 3,
     "goals": "106:41",
-    "difference": "+65",
+    "difference": 65,
     "points": 93
   },
   {
@@ -2180,7 +2180,7 @@
     "draws": 6,
     "losses": 4,
     "goals": "116:37",
-    "difference": "+79",
+    "difference": 79,
     "points": 90
   },
   {
@@ -2192,7 +2192,7 @@
     "draws": 9,
     "losses": 6,
     "goals": "70:27",
-    "difference": "+43",
+    "difference": 43,
     "points": 78
   },
   {
@@ -2204,7 +2204,7 @@
     "draws": 9,
     "losses": 8,
     "goals": "69:49",
-    "difference": "+20",
+    "difference": 20,
     "points": 72
   },
   {
@@ -2216,7 +2216,7 @@
     "draws": 10,
     "losses": 9,
     "goals": "56:33",
-    "difference": "+23",
+    "difference": 23,
     "points": 67
   },
   {
@@ -2228,7 +2228,7 @@
     "draws": 7,
     "losses": 12,
     "goals": "59:53",
-    "difference": "+6",
+    "difference": 6,
     "points": 64
   },
   {
@@ -2240,7 +2240,7 @@
     "draws": 6,
     "losses": 13,
     "goals": "53:43",
-    "difference": "+10",
+    "difference": 10,
     "points": 63
   },
   {
@@ -2276,7 +2276,7 @@
     "draws": 9,
     "losses": 14,
     "goals": "56:51",
-    "difference": "+5",
+    "difference": 5,
     "points": 54
   },
   {
@@ -2408,7 +2408,7 @@
     "draws": 4,
     "losses": 5,
     "goals": "112:29",
-    "difference": "+83",
+    "difference": 83,
     "points": 91
   },
   {
@@ -2420,7 +2420,7 @@
     "draws": 6,
     "losses": 4,
     "goals": "110:34",
-    "difference": "+76",
+    "difference": 76,
     "points": 90
   },
   {
@@ -2432,7 +2432,7 @@
     "draws": 4,
     "losses": 6,
     "goals": "63:18",
-    "difference": "+45",
+    "difference": 45,
     "points": 88
   },
   {
@@ -2444,7 +2444,7 @@
     "draws": 10,
     "losses": 10,
     "goals": "44:35",
-    "difference": "+9",
+    "difference": 9,
     "points": 64
   },
   {
@@ -2456,7 +2456,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "58:45",
-    "difference": "+13",
+    "difference": 13,
     "points": 62
   },
   {
@@ -2480,7 +2480,7 @@
     "draws": 10,
     "losses": 14,
     "goals": "51:50",
-    "difference": "+1",
+    "difference": 1,
     "points": 52
   },
   {
@@ -2492,7 +2492,7 @@
     "draws": 12,
     "losses": 14,
     "goals": "38:35",
-    "difference": "+3",
+    "difference": 3,
     "points": 48
   },
   {
@@ -2648,7 +2648,7 @@
     "draws": 4,
     "losses": 4,
     "goals": "110:21",
-    "difference": "+89",
+    "difference": 89,
     "points": 94
   },
   {
@@ -2660,7 +2660,7 @@
     "draws": 2,
     "losses": 6,
     "goals": "118:38",
-    "difference": "+80",
+    "difference": 80,
     "points": 92
   },
   {
@@ -2672,7 +2672,7 @@
     "draws": 9,
     "losses": 6,
     "goals": "67:29",
-    "difference": "+38",
+    "difference": 38,
     "points": 78
   },
   {
@@ -2684,7 +2684,7 @@
     "draws": 11,
     "losses": 5,
     "goals": "70:32",
-    "difference": "+38",
+    "difference": 38,
     "points": 77
   },
   {
@@ -2696,7 +2696,7 @@
     "draws": 7,
     "losses": 8,
     "goals": "71:45",
-    "difference": "+26",
+    "difference": 26,
     "points": 76
   },
   {
@@ -2708,7 +2708,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "48:37",
-    "difference": "+11",
+    "difference": 11,
     "points": 60
   },
   {
@@ -2720,7 +2720,7 @@
     "draws": 10,
     "losses": 13,
     "goals": "42:41",
-    "difference": "+1",
+    "difference": 1,
     "points": 55
   },
   {
@@ -2732,7 +2732,7 @@
     "draws": 12,
     "losses": 13,
     "goals": "47:44",
-    "difference": "+3",
+    "difference": 3,
     "points": 51
   },
   {
@@ -2888,7 +2888,7 @@
     "draws": 6,
     "losses": 4,
     "goals": "77:26",
-    "difference": "+51",
+    "difference": 51,
     "points": 90
   },
   {
@@ -2900,7 +2900,7 @@
     "draws": 6,
     "losses": 5,
     "goals": "100:33",
-    "difference": "+67",
+    "difference": 67,
     "points": 87
   },
   {
@@ -2912,7 +2912,7 @@
     "draws": 6,
     "losses": 5,
     "goals": "104:38",
-    "difference": "+66",
+    "difference": 66,
     "points": 87
   },
   {
@@ -2924,7 +2924,7 @@
     "draws": 10,
     "losses": 8,
     "goals": "66:39",
-    "difference": "+27",
+    "difference": 27,
     "points": 70
   },
   {
@@ -2936,7 +2936,7 @@
     "draws": 9,
     "losses": 11,
     "goals": "69:52",
-    "difference": "+17",
+    "difference": 17,
     "points": 63
   },
   {
@@ -2948,7 +2948,7 @@
     "draws": 8,
     "losses": 13,
     "goals": "60:44",
-    "difference": "+16",
+    "difference": 16,
     "points": 59
   },
   {
@@ -2960,7 +2960,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "62:55",
-    "difference": "+7",
+    "difference": 7,
     "points": 59
   },
   {
@@ -3128,7 +3128,7 @@
     "draws": 4,
     "losses": 2,
     "goals": "115:40",
-    "difference": "+75",
+    "difference": 75,
     "points": 100
   },
   {
@@ -3140,7 +3140,7 @@
     "draws": 7,
     "losses": 5,
     "goals": "103:42",
-    "difference": "+61",
+    "difference": 61,
     "points": 85
   },
   {
@@ -3152,7 +3152,7 @@
     "draws": 7,
     "losses": 8,
     "goals": "65:31",
-    "difference": "+34",
+    "difference": 34,
     "points": 76
   },
   {
@@ -3164,7 +3164,7 @@
     "draws": 12,
     "losses": 8,
     "goals": "70:49",
-    "difference": "+21",
+    "difference": 21,
     "points": 66
   },
   {
@@ -3176,7 +3176,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "67:54",
-    "difference": "+13",
+    "difference": 13,
     "points": 65
   },
   {
@@ -3188,7 +3188,7 @@
     "draws": 9,
     "losses": 13,
     "goals": "53:50",
-    "difference": "+3",
+    "difference": 3,
     "points": 57
   },
   {
@@ -3200,7 +3200,7 @@
     "draws": 8,
     "losses": 14,
     "goals": "57:56",
-    "difference": "+1",
+    "difference": 1,
     "points": 56
   },
   {
@@ -3224,7 +3224,7 @@
     "draws": 8,
     "losses": 16,
     "goals": "58:54",
-    "difference": "+4",
+    "difference": 4,
     "points": 50
   },
   {
@@ -3368,7 +3368,7 @@
     "draws": 4,
     "losses": 2,
     "goals": "121:32",
-    "difference": "+89",
+    "difference": 89,
     "points": 100
   },
   {
@@ -3380,7 +3380,7 @@
     "draws": 7,
     "losses": 3,
     "goals": "114:29",
-    "difference": "+85",
+    "difference": 85,
     "points": 91
   },
   {
@@ -3392,7 +3392,7 @@
     "draws": 10,
     "losses": 11,
     "goals": "59:44",
-    "difference": "+15",
+    "difference": 15,
     "points": 61
   },
   {
@@ -3404,7 +3404,7 @@
     "draws": 7,
     "losses": 14,
     "goals": "54:53",
-    "difference": "+1",
+    "difference": 1,
     "points": 58
   },
   {
@@ -3416,7 +3416,7 @@
     "draws": 11,
     "losses": 12,
     "goals": "53:46",
-    "difference": "+7",
+    "difference": 7,
     "points": 56
   },
   {
@@ -3428,7 +3428,7 @@
     "draws": 7,
     "losses": 15,
     "goals": "54:50",
-    "difference": "+4",
+    "difference": 4,
     "points": 55
   },
   {
@@ -3464,7 +3464,7 @@
     "draws": 11,
     "losses": 14,
     "goals": "48:47",
-    "difference": "+1",
+    "difference": 1,
     "points": 50
   },
   {
@@ -3608,7 +3608,7 @@
     "draws": 6,
     "losses": 2,
     "goals": "95:21",
-    "difference": "+74",
+    "difference": 74,
     "points": 96
   },
   {
@@ -3620,7 +3620,7 @@
     "draws": 5,
     "losses": 4,
     "goals": "102:33",
-    "difference": "+69",
+    "difference": 69,
     "points": 92
   },
   {
@@ -3632,7 +3632,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "64:44",
-    "difference": "+20",
+    "difference": 20,
     "points": 71
   },
   {
@@ -3644,7 +3644,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "54:44",
-    "difference": "+10",
+    "difference": 10,
     "points": 62
   },
   {
@@ -3656,7 +3656,7 @@
     "draws": 7,
     "losses": 14,
     "goals": "62:61",
-    "difference": "+1",
+    "difference": 1,
     "points": 58
   },
   {
@@ -3668,7 +3668,7 @@
     "draws": 4,
     "losses": 16,
     "goals": "59:55",
-    "difference": "+4",
+    "difference": 4,
     "points": 58
   },
   {
@@ -3680,7 +3680,7 @@
     "draws": 7,
     "losses": 14,
     "goals": "62:53",
-    "difference": "+9",
+    "difference": 9,
     "points": 58
   },
   {
@@ -3848,7 +3848,7 @@
     "draws": 6,
     "losses": 1,
     "goals": "98:24",
-    "difference": "+74",
+    "difference": 74,
     "points": 99
   },
   {
@@ -3860,7 +3860,7 @@
     "draws": 3,
     "losses": 4,
     "goals": "102:35",
-    "difference": "+67",
+    "difference": 67,
     "points": 96
   },
   {
@@ -3872,7 +3872,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "59:40",
-    "difference": "+19",
+    "difference": 19,
     "points": 71
   },
   {
@@ -3884,7 +3884,7 @@
     "draws": 6,
     "losses": 13,
     "goals": "65:49",
-    "difference": "+16",
+    "difference": 16,
     "points": 63
   },
   {
@@ -3896,7 +3896,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "59:44",
-    "difference": "+15",
+    "difference": 15,
     "points": 62
   },
   {
@@ -3908,7 +3908,7 @@
     "draws": 7,
     "losses": 14,
     "goals": "58:48",
-    "difference": "+10",
+    "difference": 10,
     "points": 58
   },
   {
@@ -3920,7 +3920,7 @@
     "draws": 8,
     "losses": 14,
     "goals": "58:57",
-    "difference": "+1",
+    "difference": 1,
     "points": 56
   },
   {
@@ -4088,7 +4088,7 @@
     "draws": 6,
     "losses": 5,
     "goals": "105:35",
-    "difference": "+70",
+    "difference": 70,
     "points": 87
   },
   {
@@ -4100,7 +4100,7 @@
     "draws": 3,
     "losses": 10,
     "goals": "83:52",
-    "difference": "+31",
+    "difference": 31,
     "points": 78
   },
   {
@@ -4112,7 +4112,7 @@
     "draws": 7,
     "losses": 10,
     "goals": "54:39",
-    "difference": "+15",
+    "difference": 15,
     "points": 70
   },
   {
@@ -4124,7 +4124,7 @@
     "draws": 7,
     "losses": 11,
     "goals": "80:57",
-    "difference": "+23",
+    "difference": 23,
     "points": 67
   },
   {
@@ -4136,7 +4136,7 @@
     "draws": 11,
     "losses": 9,
     "goals": "61:54",
-    "difference": "+7",
+    "difference": 7,
     "points": 65
   },
   {
@@ -4148,7 +4148,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "68:54",
-    "difference": "+14",
+    "difference": 14,
     "points": 62
   },
   {
@@ -4160,7 +4160,7 @@
     "draws": 10,
     "losses": 12,
     "goals": "48:47",
-    "difference": "+1",
+    "difference": 1,
     "points": 58
   },
   {
@@ -4220,7 +4220,7 @@
     "draws": 10,
     "losses": 16,
     "goals": "49:48",
-    "difference": "+1",
+    "difference": 1,
     "points": 46
   },
   {
@@ -4328,7 +4328,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "84:36",
-    "difference": "+48",
+    "difference": 48,
     "points": 85
   },
   {
@@ -4340,7 +4340,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "63:40",
-    "difference": "+23",
+    "difference": 23,
     "points": 77
   },
   {
@@ -4352,7 +4352,7 @@
     "draws": 10,
     "losses": 9,
     "goals": "76:43",
-    "difference": "+33",
+    "difference": 33,
     "points": 67
   },
   {
@@ -4364,7 +4364,7 @@
     "draws": 7,
     "losses": 12,
     "goals": "66:47",
-    "difference": "+19",
+    "difference": 19,
     "points": 64
   },
   {
@@ -4376,7 +4376,7 @@
     "draws": 4,
     "losses": 14,
     "goals": "75:49",
-    "difference": "+26",
+    "difference": 26,
     "points": 64
   },
   {
@@ -4388,7 +4388,7 @@
     "draws": 9,
     "losses": 12,
     "goals": "42:41",
-    "difference": "+1",
+    "difference": 1,
     "points": 60
   },
   {
@@ -4400,7 +4400,7 @@
     "draws": 14,
     "losses": 9,
     "goals": "69:54",
-    "difference": "+15",
+    "difference": 15,
     "points": 59
   },
   {
@@ -4568,7 +4568,7 @@
     "draws": 7,
     "losses": 8,
     "goals": "66:40",
-    "difference": "+26",
+    "difference": 26,
     "points": 76
   },
   {
@@ -4580,7 +4580,7 @@
     "draws": 10,
     "losses": 6,
     "goals": "78:33",
-    "difference": "+45",
+    "difference": 45,
     "points": 76
   },
   {
@@ -4592,7 +4592,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "64:35",
-    "difference": "+29",
+    "difference": 29,
     "points": 71
   },
   {
@@ -4604,7 +4604,7 @@
     "draws": 6,
     "losses": 12,
     "goals": "57:42",
-    "difference": "+15",
+    "difference": 15,
     "points": 66
   },
   {
@@ -4616,7 +4616,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "48:44",
-    "difference": "+4",
+    "difference": 4,
     "points": 62
   },
   {
@@ -4628,7 +4628,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "55:43",
-    "difference": "+12",
+    "difference": 12,
     "points": 60
   },
   {
@@ -4640,7 +4640,7 @@
     "draws": 9,
     "losses": 12,
     "goals": "46:39",
-    "difference": "+7",
+    "difference": 7,
     "points": 60
   },
   {
@@ -4652,7 +4652,7 @@
     "draws": 9,
     "losses": 14,
     "goals": "54:52",
-    "difference": "+2",
+    "difference": 2,
     "points": 54
   },
   {
@@ -4664,7 +4664,7 @@
     "draws": 10,
     "losses": 14,
     "goals": "39:33",
-    "difference": "+6",
+    "difference": 6,
     "points": 52
   },
   {
@@ -4724,7 +4724,7 @@
     "draws": 7,
     "losses": 18,
     "goals": "51:49",
-    "difference": "+2",
+    "difference": 2,
     "points": 46
   },
   {
@@ -4808,7 +4808,7 @@
     "draws": 7,
     "losses": 6,
     "goals": "80:35",
-    "difference": "+45",
+    "difference": 45,
     "points": 82
   },
   {
@@ -4820,7 +4820,7 @@
     "draws": 10,
     "losses": 8,
     "goals": "70:40",
-    "difference": "+30",
+    "difference": 30,
     "points": 70
   },
   {
@@ -4832,7 +4832,7 @@
     "draws": 12,
     "losses": 7,
     "goals": "58:33",
-    "difference": "+25",
+    "difference": 25,
     "points": 69
   },
   {
@@ -4844,7 +4844,7 @@
     "draws": 5,
     "losses": 12,
     "goals": "49:43",
-    "difference": "+6",
+    "difference": 6,
     "points": 68
   },
   {
@@ -4856,7 +4856,7 @@
     "draws": 8,
     "losses": 10,
     "goals": "54:39",
-    "difference": "+15",
+    "difference": 15,
     "points": 68
   },
   {
@@ -4868,7 +4868,7 @@
     "draws": 4,
     "losses": 14,
     "goals": "45:33",
-    "difference": "+12",
+    "difference": 12,
     "points": 64
   },
   {
@@ -4880,7 +4880,7 @@
     "draws": 15,
     "losses": 9,
     "goals": "50:39",
-    "difference": "+11",
+    "difference": 11,
     "points": 57
   },
   {
@@ -4892,7 +4892,7 @@
     "draws": 10,
     "losses": 13,
     "goals": "47:45",
-    "difference": "+2",
+    "difference": 2,
     "points": 55
   },
   {
@@ -4904,7 +4904,7 @@
     "draws": 9,
     "losses": 14,
     "goals": "54:49",
-    "difference": "+5",
+    "difference": 5,
     "points": 54
   },
   {
@@ -4916,7 +4916,7 @@
     "draws": 13,
     "losses": 12,
     "goals": "45:37",
-    "difference": "+8",
+    "difference": 8,
     "points": 52
   },
   {
@@ -5048,7 +5048,7 @@
     "draws": 9,
     "losses": 4,
     "goals": "73:29",
-    "difference": "+44",
+    "difference": 44,
     "points": 84
   },
   {
@@ -5060,7 +5060,7 @@
     "draws": 5,
     "losses": 8,
     "goals": "72:37",
-    "difference": "+35",
+    "difference": 35,
     "points": 80
   },
   {
@@ -5072,7 +5072,7 @@
     "draws": 10,
     "losses": 8,
     "goals": "69:37",
-    "difference": "+32",
+    "difference": 32,
     "points": 70
   },
   {
@@ -5084,7 +5084,7 @@
     "draws": 11,
     "losses": 9,
     "goals": "62:50",
-    "difference": "+12",
+    "difference": 12,
     "points": 65
   },
   {
@@ -5096,7 +5096,7 @@
     "draws": 9,
     "losses": 12,
     "goals": "54:48",
-    "difference": "+6",
+    "difference": 6,
     "points": 60
   },
   {
@@ -5108,7 +5108,7 @@
     "draws": 8,
     "losses": 13,
     "goals": "47:45",
-    "difference": "+2",
+    "difference": 2,
     "points": 59
   },
   {
@@ -5120,7 +5120,7 @@
     "draws": 16,
     "losses": 7,
     "goals": "54:39",
-    "difference": "+15",
+    "difference": 15,
     "points": 61
   },
   {
@@ -5132,7 +5132,7 @@
     "draws": 15,
     "losses": 9,
     "goals": "60:47",
-    "difference": "+13",
+    "difference": 13,
     "points": 57
   },
   {
@@ -5144,7 +5144,7 @@
     "draws": 12,
     "losses": 13,
     "goals": "40:34",
-    "difference": "+6",
+    "difference": 6,
     "points": 51
   },
   {
@@ -5180,7 +5180,7 @@
     "draws": 7,
     "losses": 17,
     "goals": "56:55",
-    "difference": "+1",
+    "difference": 1,
     "points": 49
   },
   {
@@ -5288,7 +5288,7 @@
     "draws": 8,
     "losses": 7,
     "goals": "71:27",
-    "difference": "+44",
+    "difference": 44,
     "points": 77
   },
   {
@@ -5300,7 +5300,7 @@
     "draws": 9,
     "losses": 8,
     "goals": "63:39",
-    "difference": "+24",
+    "difference": 24,
     "points": 72
   },
   {
@@ -5312,7 +5312,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "60:34",
-    "difference": "+26",
+    "difference": 26,
     "points": 71
   },
   {
@@ -5324,7 +5324,7 @@
     "draws": 7,
     "losses": 10,
     "goals": "72:54",
-    "difference": "+18",
+    "difference": 18,
     "points": 70
   },
   {
@@ -5336,7 +5336,7 @@
     "draws": 11,
     "losses": 12,
     "goals": "53:49",
-    "difference": "+4",
+    "difference": 4,
     "points": 56
   },
   {
@@ -5348,7 +5348,7 @@
     "draws": 10,
     "losses": 13,
     "goals": "56:45",
-    "difference": "+11",
+    "difference": 11,
     "points": 55
   },
   {
@@ -5384,7 +5384,7 @@
     "draws": 13,
     "losses": 12,
     "goals": "46:43",
-    "difference": "+3",
+    "difference": 3,
     "points": 52
   },
   {
@@ -5432,7 +5432,7 @@
     "draws": 15,
     "losses": 12,
     "goals": "38:37",
-    "difference": "+1",
+    "difference": 1,
     "points": 48
   },
   {
@@ -5528,7 +5528,7 @@
     "draws": 12,
     "losses": 4,
     "goals": "86:42",
-    "difference": "+44",
+    "difference": 44,
     "points": 78
   },
   {
@@ -5540,7 +5540,7 @@
     "draws": 10,
     "losses": 6,
     "goals": "71:45",
-    "difference": "+26",
+    "difference": 26,
     "points": 76
   },
   {
@@ -5552,7 +5552,7 @@
     "draws": 6,
     "losses": 10,
     "goals": "67:47",
-    "difference": "+20",
+    "difference": 20,
     "points": 72
   },
   {
@@ -5564,7 +5564,7 @@
     "draws": 10,
     "losses": 11,
     "goals": "45:36",
-    "difference": "+9",
+    "difference": 9,
     "points": 61
   },
   {
@@ -5576,7 +5576,7 @@
     "draws": 9,
     "losses": 12,
     "goals": "56:35",
-    "difference": "+21",
+    "difference": 21,
     "points": 60
   },
   {
@@ -5588,7 +5588,7 @@
     "draws": 11,
     "losses": 12,
     "goals": "63:47",
-    "difference": "+16",
+    "difference": 16,
     "points": 56
   },
   {
@@ -5600,7 +5600,7 @@
     "draws": 10,
     "losses": 13,
     "goals": "63:61",
-    "difference": "+2",
+    "difference": 2,
     "points": 55
   },
   {
@@ -5612,7 +5612,7 @@
     "draws": 12,
     "losses": 12,
     "goals": "56:53",
-    "difference": "+3",
+    "difference": 3,
     "points": 54
   },
   {
@@ -5768,7 +5768,7 @@
     "draws": 12,
     "losses": 5,
     "goals": "51:27",
-    "difference": "+24",
+    "difference": 24,
     "points": 75
   },
   {
@@ -5780,7 +5780,7 @@
     "draws": 8,
     "losses": 10,
     "goals": "65:41",
-    "difference": "+24",
+    "difference": 24,
     "points": 68
   },
   {
@@ -5792,7 +5792,7 @@
     "draws": 9,
     "losses": 10,
     "goals": "69:44",
-    "difference": "+25",
+    "difference": 25,
     "points": 66
   },
   {
@@ -5804,7 +5804,7 @@
     "draws": 10,
     "losses": 10,
     "goals": "65:37",
-    "difference": "+28",
+    "difference": 28,
     "points": 64
   },
   {
@@ -5816,7 +5816,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "64:46",
-    "difference": "+18",
+    "difference": 18,
     "points": 60
   },
   {
@@ -5828,7 +5828,7 @@
     "draws": 14,
     "losses": 9,
     "goals": "42:34",
-    "difference": "+8",
+    "difference": 8,
     "points": 59
   },
   {
@@ -5864,7 +5864,7 @@
     "draws": 11,
     "losses": 13,
     "goals": "51:40",
-    "difference": "+11",
+    "difference": 11,
     "points": 53
   },
   {
@@ -6008,7 +6008,7 @@
     "draws": 8,
     "losses": 6,
     "goals": "81:40",
-    "difference": "+41",
+    "difference": 41,
     "points": 80
   },
   {
@@ -6020,7 +6020,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "73:44",
-    "difference": "+29",
+    "difference": 29,
     "points": 73
   },
   {
@@ -6032,7 +6032,7 @@
     "draws": 11,
     "losses": 7,
     "goals": "61:43",
-    "difference": "+18",
+    "difference": 18,
     "points": 71
   },
   {
@@ -6044,7 +6044,7 @@
     "draws": 12,
     "losses": 9,
     "goals": "80:57",
-    "difference": "+23",
+    "difference": 23,
     "points": 63
   },
   {
@@ -6056,7 +6056,7 @@
     "draws": 9,
     "losses": 11,
     "goals": "55:34",
-    "difference": "+21",
+    "difference": 21,
     "points": 63
   },
   {
@@ -6068,7 +6068,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "51:49",
-    "difference": "+2",
+    "difference": 2,
     "points": 59
   },
   {
@@ -6080,7 +6080,7 @@
     "draws": 9,
     "losses": 13,
     "goals": "58:52",
-    "difference": "+6",
+    "difference": 6,
     "points": 57
   },
   {
@@ -6104,7 +6104,7 @@
     "draws": 8,
     "losses": 16,
     "goals": "46:44",
-    "difference": "+2",
+    "difference": 2,
     "points": 50
   },
   {
@@ -6248,7 +6248,7 @@
     "draws": 6,
     "losses": 11,
     "goals": "69:44",
-    "difference": "+25",
+    "difference": 25,
     "points": 69
   },
   {
@@ -6260,7 +6260,7 @@
     "draws": 7,
     "losses": 11,
     "goals": "62:42",
-    "difference": "+20",
+    "difference": 20,
     "points": 67
   },
   {
@@ -6272,7 +6272,7 @@
     "draws": 10,
     "losses": 10,
     "goals": "59:44",
-    "difference": "+15",
+    "difference": 15,
     "points": 64
   },
   {
@@ -6284,7 +6284,7 @@
     "draws": 9,
     "losses": 11,
     "goals": "58:45",
-    "difference": "+13",
+    "difference": 13,
     "points": 63
   },
   {
@@ -6296,7 +6296,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "61:51",
-    "difference": "+10",
+    "difference": 10,
     "points": 62
   },
   {
@@ -6308,7 +6308,7 @@
     "draws": 10,
     "losses": 12,
     "goals": "52:43",
-    "difference": "+9",
+    "difference": 9,
     "points": 58
   },
   {
@@ -6320,7 +6320,7 @@
     "draws": 11,
     "losses": 12,
     "goals": "51:42",
-    "difference": "+9",
+    "difference": 9,
     "points": 56
   },
   {
@@ -6332,7 +6332,7 @@
     "draws": 8,
     "losses": 14,
     "goals": "56:55",
-    "difference": "+1",
+    "difference": 1,
     "points": 56
   },
   {
@@ -6356,7 +6356,7 @@
     "draws": 11,
     "losses": 13,
     "goals": "52:44",
-    "difference": "+8",
+    "difference": 8,
     "points": 53
   },
   {
@@ -6488,7 +6488,7 @@
     "draws": 7,
     "losses": 7,
     "goals": "87:43",
-    "difference": "+44",
+    "difference": 44,
     "points": 79
   },
   {
@@ -6500,7 +6500,7 @@
     "draws": 5,
     "losses": 12,
     "goals": "77:62",
-    "difference": "+15",
+    "difference": 15,
     "points": 68
   },
   {
@@ -6512,7 +6512,7 @@
     "draws": 6,
     "losses": 12,
     "goals": "48:31",
-    "difference": "+17",
+    "difference": 17,
     "points": 66
   },
   {
@@ -6524,7 +6524,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "63:39",
-    "difference": "+24",
+    "difference": 24,
     "points": 65
   },
   {
@@ -6536,7 +6536,7 @@
     "draws": 13,
     "losses": 8,
     "goals": "69:41",
-    "difference": "+28",
+    "difference": 28,
     "points": 64
   },
   {
@@ -6548,7 +6548,7 @@
     "draws": 12,
     "losses": 9,
     "goals": "55:43",
-    "difference": "+12",
+    "difference": 12,
     "points": 63
   },
   {
@@ -6560,7 +6560,7 @@
     "draws": 13,
     "losses": 9,
     "goals": "49:38",
-    "difference": "+11",
+    "difference": 11,
     "points": 61
   },
   {
@@ -6572,7 +6572,7 @@
     "draws": 9,
     "losses": 12,
     "goals": "53:47",
-    "difference": "+6",
+    "difference": 6,
     "points": 60
   },
   {
@@ -6584,7 +6584,7 @@
     "draws": 9,
     "losses": 13,
     "goals": "57:46",
-    "difference": "+11",
+    "difference": 11,
     "points": 57
   },
   {
@@ -6596,7 +6596,7 @@
     "draws": 12,
     "losses": 12,
     "goals": "47:43",
-    "difference": "+4",
+    "difference": 4,
     "points": 54
   },
   {
@@ -6632,7 +6632,7 @@
     "draws": 10,
     "losses": 16,
     "goals": "54:50",
-    "difference": "+4",
+    "difference": 4,
     "points": 46
   },
   {
@@ -6728,7 +6728,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "78:56",
-    "difference": "+22",
+    "difference": 22,
     "points": 74
   },
   {
@@ -6740,7 +6740,7 @@
     "draws": 14,
     "losses": 7,
     "goals": "52:42",
-    "difference": "+10",
+    "difference": 10,
     "points": 65
   },
   {
@@ -6752,7 +6752,7 @@
     "draws": 15,
     "losses": 7,
     "goals": "60:37",
-    "difference": "+23",
+    "difference": 23,
     "points": 63
   },
   {
@@ -6764,7 +6764,7 @@
     "draws": 12,
     "losses": 9,
     "goals": "63:45",
-    "difference": "+18",
+    "difference": 18,
     "points": 63
   },
   {
@@ -6776,7 +6776,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "55:39",
-    "difference": "+16",
+    "difference": 16,
     "points": 60
   },
   {
@@ -6788,7 +6788,7 @@
     "draws": 9,
     "losses": 12,
     "goals": "54:47",
-    "difference": "+7",
+    "difference": 7,
     "points": 60
   },
   {
@@ -6800,7 +6800,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "79:56",
-    "difference": "+23",
+    "difference": 23,
     "points": 60
   },
   {
@@ -6824,7 +6824,7 @@
     "draws": 7,
     "losses": 15,
     "goals": "58:52",
-    "difference": "+6",
+    "difference": 6,
     "points": 55
   },
   {
@@ -6836,7 +6836,7 @@
     "draws": 17,
     "losses": 9,
     "goals": "44:31",
-    "difference": "+13",
+    "difference": 13,
     "points": 53
   },
   {
@@ -6968,7 +6968,7 @@
     "draws": 11,
     "losses": 4,
     "goals": "85:36",
-    "difference": "+49",
+    "difference": 49,
     "points": 92
   },
   {
@@ -6980,7 +6980,7 @@
     "draws": 6,
     "losses": 8,
     "goals": "102:48",
-    "difference": "+54",
+    "difference": 54,
     "points": 90
   },
   {
@@ -6992,7 +6992,7 @@
     "draws": 14,
     "losses": 7,
     "goals": "57:30",
-    "difference": "+27",
+    "difference": 27,
     "points": 77
   },
   {
@@ -7004,7 +7004,7 @@
     "draws": 14,
     "losses": 7,
     "goals": "81:46",
-    "difference": "+35",
+    "difference": 35,
     "points": 77
   },
   {
@@ -7016,7 +7016,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "76:64",
-    "difference": "+12",
+    "difference": 12,
     "points": 71
   },
   {
@@ -7028,7 +7028,7 @@
     "draws": 16,
     "losses": 10,
     "goals": "72:57",
-    "difference": "+15",
+    "difference": 15,
     "points": 64
   },
   {
@@ -7040,7 +7040,7 @@
     "draws": 10,
     "losses": 14,
     "goals": "57:46",
-    "difference": "+11",
+    "difference": 11,
     "points": 64
   },
   {
@@ -7052,7 +7052,7 @@
     "draws": 9,
     "losses": 15,
     "goals": "50:47",
-    "difference": "+3",
+    "difference": 3,
     "points": 63
   },
   {
@@ -7064,7 +7064,7 @@
     "draws": 11,
     "losses": 16,
     "goals": "69:57",
-    "difference": "+12",
+    "difference": 12,
     "points": 56
   },
   {
@@ -7076,7 +7076,7 @@
     "draws": 11,
     "losses": 16,
     "goals": "63:59",
-    "difference": "+4",
+    "difference": 4,
     "points": 56
   },
   {
@@ -7232,7 +7232,7 @@
     "draws": 9,
     "losses": 7,
     "goals": "75:32",
-    "difference": "+43",
+    "difference": 43,
     "points": 87
   },
   {
@@ -7244,7 +7244,7 @@
     "draws": 5,
     "losses": 11,
     "goals": "77:51",
-    "difference": "+26",
+    "difference": 26,
     "points": 83
   },
   {
@@ -7256,7 +7256,7 @@
     "draws": 14,
     "losses": 6,
     "goals": "72:39",
-    "difference": "+33",
+    "difference": 33,
     "points": 80
   },
   {
@@ -7268,7 +7268,7 @@
     "draws": 14,
     "losses": 8,
     "goals": "63:36",
-    "difference": "+27",
+    "difference": 27,
     "points": 74
   },
   {
@@ -7280,7 +7280,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "69:54",
-    "difference": "+15",
+    "difference": 15,
     "points": 72
   },
   {
@@ -7292,7 +7292,7 @@
     "draws": 10,
     "losses": 12,
     "goals": "75:51",
-    "difference": "+24",
+    "difference": 24,
     "points": 70
   },
   {
@@ -7304,7 +7304,7 @@
     "draws": 12,
     "losses": 13,
     "goals": "62:53",
-    "difference": "+9",
+    "difference": 9,
     "points": 63
   },
   {
@@ -7316,7 +7316,7 @@
     "draws": 14,
     "losses": 12,
     "goals": "61:54",
-    "difference": "+7",
+    "difference": 7,
     "points": 62
   },
   {
@@ -7328,7 +7328,7 @@
     "draws": 13,
     "losses": 13,
     "goals": "63:44",
-    "difference": "+19",
+    "difference": 19,
     "points": 61
   },
   {
@@ -7496,7 +7496,7 @@
     "draws": 9,
     "losses": 6,
     "goals": "76:29",
-    "difference": "+47",
+    "difference": 47,
     "points": 55
   },
   {
@@ -7508,7 +7508,7 @@
     "draws": 11,
     "losses": 7,
     "goals": "68:32",
-    "difference": "+36",
+    "difference": 36,
     "points": 51
   },
   {
@@ -7520,7 +7520,7 @@
     "draws": 16,
     "losses": 7,
     "goals": "46:25",
-    "difference": "+21",
+    "difference": 21,
     "points": 46
   },
   {
@@ -7532,7 +7532,7 @@
     "draws": 10,
     "losses": 10,
     "goals": "60:45",
-    "difference": "+15",
+    "difference": 15,
     "points": 46
   },
   {
@@ -7544,7 +7544,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "55:41",
-    "difference": "+14",
+    "difference": 14,
     "points": 43
   },
   {
@@ -7556,7 +7556,7 @@
     "draws": 15,
     "losses": 9,
     "goals": "51:35",
-    "difference": "+16",
+    "difference": 16,
     "points": 43
   },
   {
@@ -7568,7 +7568,7 @@
     "draws": 7,
     "losses": 13,
     "goals": "56:51",
-    "difference": "+5",
+    "difference": 5,
     "points": 43
   },
   {
@@ -7592,7 +7592,7 @@
     "draws": 13,
     "losses": 12,
     "goals": "45:42",
-    "difference": "+3",
+    "difference": 3,
     "points": 39
   },
   {
@@ -7604,7 +7604,7 @@
     "draws": 12,
     "losses": 13,
     "goals": "53:48",
-    "difference": "+5",
+    "difference": 5,
     "points": 38
   },
   {
@@ -7616,7 +7616,7 @@
     "draws": 14,
     "losses": 12,
     "goals": "56:44",
-    "difference": "+12",
+    "difference": 12,
     "points": 38
   },
   {
@@ -7652,7 +7652,7 @@
     "draws": 9,
     "losses": 16,
     "goals": "56:54",
-    "difference": "+2",
+    "difference": 2,
     "points": 35
   },
   {
@@ -7736,7 +7736,7 @@
     "draws": 6,
     "losses": 7,
     "goals": "91:42",
-    "difference": "+49",
+    "difference": 49,
     "points": 56
   },
   {
@@ -7748,7 +7748,7 @@
     "draws": 12,
     "losses": 4,
     "goals": "54:18",
-    "difference": "+36",
+    "difference": 36,
     "points": 56
   },
   {
@@ -7760,7 +7760,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "71:47",
-    "difference": "+24",
+    "difference": 24,
     "points": 46
   },
   {
@@ -7772,7 +7772,7 @@
     "draws": 7,
     "losses": 12,
     "goals": "61:50",
-    "difference": "+11",
+    "difference": 11,
     "points": 45
   },
   {
@@ -7784,7 +7784,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "61:47",
-    "difference": "+14",
+    "difference": 14,
     "points": 43
   },
   {
@@ -7796,7 +7796,7 @@
     "draws": 12,
     "losses": 11,
     "goals": "56:42",
-    "difference": "+14",
+    "difference": 14,
     "points": 42
   },
   {
@@ -7808,7 +7808,7 @@
     "draws": 12,
     "losses": 12,
     "goals": "55:50",
-    "difference": "+5",
+    "difference": 5,
     "points": 40
   },
   {
@@ -7820,7 +7820,7 @@
     "draws": 8,
     "losses": 15,
     "goals": "44:42",
-    "difference": "+2",
+    "difference": 2,
     "points": 38
   },
   {
@@ -7976,7 +7976,7 @@
     "draws": 8,
     "losses": 5,
     "goals": "87:34",
-    "difference": "+53",
+    "difference": 53,
     "points": 58
   },
   {
@@ -7988,7 +7988,7 @@
     "draws": 9,
     "losses": 5,
     "goals": "75:28",
-    "difference": "+47",
+    "difference": 47,
     "points": 57
   },
   {
@@ -8000,7 +8000,7 @@
     "draws": 10,
     "losses": 6,
     "goals": "67:33",
-    "difference": "+34",
+    "difference": 34,
     "points": 54
   },
   {
@@ -8012,7 +8012,7 @@
     "draws": 10,
     "losses": 9,
     "goals": "60:33",
-    "difference": "+27",
+    "difference": 27,
     "points": 48
   },
   {
@@ -8024,7 +8024,7 @@
     "draws": 14,
     "losses": 9,
     "goals": "59:47",
-    "difference": "+12",
+    "difference": 12,
     "points": 44
   },
   {
@@ -8036,7 +8036,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "52:42",
-    "difference": "+10",
+    "difference": 10,
     "points": 43
   },
   {
@@ -8048,7 +8048,7 @@
     "draws": 9,
     "losses": 12,
     "goals": "46:44",
-    "difference": "+2",
+    "difference": 2,
     "points": 43
   },
   {
@@ -8060,7 +8060,7 @@
     "draws": 6,
     "losses": 15,
     "goals": "53:49",
-    "difference": "+4",
+    "difference": 4,
     "points": 40
   },
   {
@@ -8084,7 +8084,7 @@
     "draws": 10,
     "losses": 16,
     "goals": "42:41",
-    "difference": "+1",
+    "difference": 1,
     "points": 34
   },
   {
@@ -8216,7 +8216,7 @@
     "draws": 9,
     "losses": 6,
     "goals": "87:37",
-    "difference": "+50",
+    "difference": 50,
     "points": 55
   },
   {
@@ -8228,7 +8228,7 @@
     "draws": 8,
     "losses": 7,
     "goals": "78:32",
-    "difference": "+46",
+    "difference": 46,
     "points": 54
   },
   {
@@ -8240,7 +8240,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "67:35",
-    "difference": "+32",
+    "difference": 32,
     "points": 53
   },
   {
@@ -8252,7 +8252,7 @@
     "draws": 7,
     "losses": 11,
     "goals": "63:42",
-    "difference": "+21",
+    "difference": 21,
     "points": 47
   },
   {
@@ -8264,7 +8264,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "44:38",
-    "difference": "+6",
+    "difference": 6,
     "points": 44
   },
   {
@@ -8348,7 +8348,7 @@
     "draws": 8,
     "losses": 17,
     "goals": "48:45",
-    "difference": "+3",
+    "difference": 3,
     "points": 34
   },
   {
@@ -8456,7 +8456,7 @@
     "draws": 7,
     "losses": 6,
     "goals": "74:33",
-    "difference": "+41",
+    "difference": 41,
     "points": 57
   },
   {
@@ -8468,7 +8468,7 @@
     "draws": 13,
     "losses": 8,
     "goals": "52:28",
-    "difference": "+24",
+    "difference": 24,
     "points": 47
   },
   {
@@ -8480,7 +8480,7 @@
     "draws": 6,
     "losses": 12,
     "goals": "63:37",
-    "difference": "+26",
+    "difference": 26,
     "points": 46
   },
   {
@@ -8492,7 +8492,7 @@
     "draws": 15,
     "losses": 8,
     "goals": "43:34",
-    "difference": "+9",
+    "difference": 9,
     "points": 45
   },
   {
@@ -8504,7 +8504,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "50:37",
-    "difference": "+13",
+    "difference": 13,
     "points": 44
   },
   {
@@ -8516,7 +8516,7 @@
     "draws": 16,
     "losses": 9,
     "goals": "36:35",
-    "difference": "+1",
+    "difference": 1,
     "points": 42
   },
   {
@@ -8528,7 +8528,7 @@
     "draws": 10,
     "losses": 13,
     "goals": "44:40",
-    "difference": "+4",
+    "difference": 4,
     "points": 40
   },
   {
@@ -8576,7 +8576,7 @@
     "draws": 17,
     "losses": 11,
     "goals": "32:27",
-    "difference": "+5",
+    "difference": 5,
     "points": 37
   },
   {
@@ -8696,7 +8696,7 @@
     "draws": 10,
     "losses": 2,
     "goals": "107:38",
-    "difference": "+69",
+    "difference": 69,
     "points": 62
   },
   {
@@ -8708,7 +8708,7 @@
     "draws": 13,
     "losses": 5,
     "goals": "67:42",
-    "difference": "+25",
+    "difference": 25,
     "points": 53
   },
   {
@@ -8720,7 +8720,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "83:39",
-    "difference": "+44",
+    "difference": 44,
     "points": 51
   },
   {
@@ -8732,7 +8732,7 @@
     "draws": 10,
     "losses": 8,
     "goals": "55:35",
-    "difference": "+20",
+    "difference": 20,
     "points": 50
   },
   {
@@ -8744,7 +8744,7 @@
     "draws": 14,
     "losses": 9,
     "goals": "43:35",
-    "difference": "+8",
+    "difference": 8,
     "points": 44
   },
   {
@@ -8756,7 +8756,7 @@
     "draws": 7,
     "losses": 13,
     "goals": "64:46",
-    "difference": "+18",
+    "difference": 18,
     "points": 43
   },
   {
@@ -8804,7 +8804,7 @@
     "draws": 17,
     "losses": 10,
     "goals": "36:34",
-    "difference": "+2",
+    "difference": 2,
     "points": 39
   },
   {
@@ -8840,7 +8840,7 @@
     "draws": 10,
     "losses": 16,
     "goals": "37:34",
-    "difference": "+3",
+    "difference": 3,
     "points": 34
   },
   {
@@ -8936,7 +8936,7 @@
     "draws": 12,
     "losses": 1,
     "goals": "91:37",
-    "difference": "+54",
+    "difference": 54,
     "points": 62
   },
   {
@@ -8948,7 +8948,7 @@
     "draws": 11,
     "losses": 4,
     "goals": "80:26",
-    "difference": "+54",
+    "difference": 54,
     "points": 57
   },
   {
@@ -8960,7 +8960,7 @@
     "draws": 13,
     "losses": 7,
     "goals": "39:26",
-    "difference": "+13",
+    "difference": 13,
     "points": 49
   },
   {
@@ -8972,7 +8972,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "69:45",
-    "difference": "+24",
+    "difference": 24,
     "points": 46
   },
   {
@@ -8984,7 +8984,7 @@
     "draws": 13,
     "losses": 10,
     "goals": "48:42",
-    "difference": "+6",
+    "difference": 6,
     "points": 43
   },
   {
@@ -8996,7 +8996,7 @@
     "draws": 7,
     "losses": 13,
     "goals": "40:31",
-    "difference": "+9",
+    "difference": 9,
     "points": 43
   },
   {
@@ -9008,7 +9008,7 @@
     "draws": 12,
     "losses": 11,
     "goals": "45:35",
-    "difference": "+10",
+    "difference": 10,
     "points": 42
   },
   {
@@ -9176,7 +9176,7 @@
     "draws": 6,
     "losses": 4,
     "goals": "95:26",
-    "difference": "+69",
+    "difference": 69,
     "points": 62
   },
   {
@@ -9188,7 +9188,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "61:33",
-    "difference": "+28",
+    "difference": 28,
     "points": 51
   },
   {
@@ -9200,7 +9200,7 @@
     "draws": 10,
     "losses": 9,
     "goals": "60:38",
-    "difference": "+22",
+    "difference": 22,
     "points": 48
   },
   {
@@ -9212,7 +9212,7 @@
     "draws": 12,
     "losses": 9,
     "goals": "50:43",
-    "difference": "+7",
+    "difference": 7,
     "points": 46
   },
   {
@@ -9224,7 +9224,7 @@
     "draws": 10,
     "losses": 13,
     "goals": "40:34",
-    "difference": "+6",
+    "difference": 6,
     "points": 40
   },
   {
@@ -9236,7 +9236,7 @@
     "draws": 9,
     "losses": 14,
     "goals": "49:44",
-    "difference": "+5",
+    "difference": 5,
     "points": 39
   },
   {
@@ -9248,7 +9248,7 @@
     "draws": 11,
     "losses": 13,
     "goals": "43:40",
-    "difference": "+3",
+    "difference": 3,
     "points": 39
   },
   {
@@ -9416,7 +9416,7 @@
     "draws": 12,
     "losses": 5,
     "goals": "84:37",
-    "difference": "+47",
+    "difference": 47,
     "points": 66
   },
   {
@@ -9428,7 +9428,7 @@
     "draws": 15,
     "losses": 5,
     "goals": "63:29",
-    "difference": "+34",
+    "difference": 34,
     "points": 63
   },
   {
@@ -9440,7 +9440,7 @@
     "draws": 11,
     "losses": 13,
     "goals": "66:46",
-    "difference": "+20",
+    "difference": 20,
     "points": 51
   },
   {
@@ -9452,7 +9452,7 @@
     "draws": 11,
     "losses": 15,
     "goals": "58:54",
-    "difference": "+4",
+    "difference": 4,
     "points": 47
   },
   {
@@ -9464,7 +9464,7 @@
     "draws": 9,
     "losses": 16,
     "goals": "59:54",
-    "difference": "+5",
+    "difference": 5,
     "points": 47
   },
   {
@@ -9476,7 +9476,7 @@
     "draws": 13,
     "losses": 15,
     "goals": "58:50",
-    "difference": "+8",
+    "difference": 8,
     "points": 45
   },
   {
@@ -9488,7 +9488,7 @@
     "draws": 9,
     "losses": 17,
     "goals": "61:59",
-    "difference": "+2",
+    "difference": 2,
     "points": 45
   },
   {
@@ -9512,7 +9512,7 @@
     "draws": 12,
     "losses": 17,
     "goals": "51:50",
-    "difference": "+1",
+    "difference": 1,
     "points": 42
   },
   {
@@ -9632,7 +9632,7 @@
     "draws": 4,
     "losses": 4,
     "goals": "83:33",
-    "difference": "+50",
+    "difference": 50,
     "points": 56
   },
   {
@@ -9644,7 +9644,7 @@
     "draws": 9,
     "losses": 7,
     "goals": "61:36",
-    "difference": "+25",
+    "difference": 25,
     "points": 45
   },
   {
@@ -9656,7 +9656,7 @@
     "draws": 9,
     "losses": 8,
     "goals": "44:31",
-    "difference": "+13",
+    "difference": 13,
     "points": 43
   },
   {
@@ -9668,7 +9668,7 @@
     "draws": 12,
     "losses": 7,
     "goals": "51:34",
-    "difference": "+17",
+    "difference": 17,
     "points": 42
   },
   {
@@ -9680,7 +9680,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "53:38",
-    "difference": "+15",
+    "difference": 15,
     "points": 42
   },
   {
@@ -9692,7 +9692,7 @@
     "draws": 15,
     "losses": 6,
     "goals": "37:27",
-    "difference": "+10",
+    "difference": 10,
     "points": 41
   },
   {
@@ -9704,7 +9704,7 @@
     "draws": 5,
     "losses": 12,
     "goals": "64:51",
-    "difference": "+13",
+    "difference": 13,
     "points": 39
   },
   {
@@ -9728,7 +9728,7 @@
     "draws": 10,
     "losses": 12,
     "goals": "39:34",
-    "difference": "+5",
+    "difference": 5,
     "points": 34
   },
   {
@@ -9740,7 +9740,7 @@
     "draws": 6,
     "losses": 15,
     "goals": "54:48",
-    "difference": "+6",
+    "difference": 6,
     "points": 32
   },
   {
@@ -9752,7 +9752,7 @@
     "draws": 9,
     "losses": 14,
     "goals": "43:40",
-    "difference": "+3",
+    "difference": 3,
     "points": 31
   },
   {
@@ -9848,7 +9848,7 @@
     "draws": 11,
     "losses": 2,
     "goals": "69:25",
-    "difference": "+44",
+    "difference": 44,
     "points": 53
   },
   {
@@ -9860,7 +9860,7 @@
     "draws": 11,
     "losses": 7,
     "goals": "51:28",
-    "difference": "+23",
+    "difference": 23,
     "points": 43
   },
   {
@@ -9872,7 +9872,7 @@
     "draws": 15,
     "losses": 6,
     "goals": "39:26",
-    "difference": "+13",
+    "difference": 13,
     "points": 41
   },
   {
@@ -9884,7 +9884,7 @@
     "draws": 15,
     "losses": 6,
     "goals": "34:23",
-    "difference": "+11",
+    "difference": 11,
     "points": 41
   },
   {
@@ -9896,7 +9896,7 @@
     "draws": 10,
     "losses": 11,
     "goals": "46:36",
-    "difference": "+10",
+    "difference": 10,
     "points": 36
   },
   {
@@ -9920,7 +9920,7 @@
     "draws": 12,
     "losses": 11,
     "goals": "41:33",
-    "difference": "+8",
+    "difference": 8,
     "points": 34
   },
   {
@@ -9944,7 +9944,7 @@
     "draws": 15,
     "losses": 10,
     "goals": "40:37",
-    "difference": "+3",
+    "difference": 3,
     "points": 33
   },
   {
@@ -10064,7 +10064,7 @@
     "draws": 9,
     "losses": 5,
     "goals": "53:30",
-    "difference": "+23",
+    "difference": 23,
     "points": 49
   },
   {
@@ -10076,7 +10076,7 @@
     "draws": 5,
     "losses": 7,
     "goals": "59:37",
-    "difference": "+22",
+    "difference": 22,
     "points": 49
   },
   {
@@ -10088,7 +10088,7 @@
     "draws": 8,
     "losses": 6,
     "goals": "62:28",
-    "difference": "+34",
+    "difference": 34,
     "points": 48
   },
   {
@@ -10100,7 +10100,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "53:47",
-    "difference": "+6",
+    "difference": 6,
     "points": 42
   },
   {
@@ -10112,7 +10112,7 @@
     "draws": 4,
     "losses": 13,
     "goals": "45:40",
-    "difference": "+5",
+    "difference": 5,
     "points": 38
   },
   {
@@ -10124,7 +10124,7 @@
     "draws": 9,
     "losses": 11,
     "goals": "43:35",
-    "difference": "+8",
+    "difference": 8,
     "points": 37
   },
   {
@@ -10136,7 +10136,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "50:41",
-    "difference": "+9",
+    "difference": 9,
     "points": 35
   },
   {
@@ -10160,7 +10160,7 @@
     "draws": 11,
     "losses": 12,
     "goals": "41:35",
-    "difference": "+6",
+    "difference": 6,
     "points": 33
   },
   {
@@ -10184,7 +10184,7 @@
     "draws": 12,
     "losses": 12,
     "goals": "42:38",
-    "difference": "+4",
+    "difference": 4,
     "points": 32
   },
   {
@@ -10280,7 +10280,7 @@
     "draws": 6,
     "losses": 6,
     "goals": "71:36",
-    "difference": "+35",
+    "difference": 35,
     "points": 50
   },
   {
@@ -10292,7 +10292,7 @@
     "draws": 9,
     "losses": 5,
     "goals": "57:25",
-    "difference": "+32",
+    "difference": 32,
     "points": 49
   },
   {
@@ -10304,7 +10304,7 @@
     "draws": 6,
     "losses": 8,
     "goals": "56:38",
-    "difference": "+18",
+    "difference": 18,
     "points": 46
   },
   {
@@ -10316,7 +10316,7 @@
     "draws": 10,
     "losses": 7,
     "goals": "60:29",
-    "difference": "+31",
+    "difference": 31,
     "points": 44
   },
   {
@@ -10328,7 +10328,7 @@
     "draws": 12,
     "losses": 7,
     "goals": "44:31",
-    "difference": "+13",
+    "difference": 13,
     "points": 42
   },
   {
@@ -10340,7 +10340,7 @@
     "draws": 6,
     "losses": 11,
     "goals": "59:39",
-    "difference": "+20",
+    "difference": 20,
     "points": 40
   },
   {
@@ -10352,7 +10352,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "29:27",
-    "difference": "+2",
+    "difference": 2,
     "points": 36
   },
   {
@@ -10496,7 +10496,7 @@
     "draws": 7,
     "losses": 7,
     "goals": "58:33",
-    "difference": "+25",
+    "difference": 25,
     "points": 47
   },
   {
@@ -10508,7 +10508,7 @@
     "draws": 7,
     "losses": 8,
     "goals": "75:40",
-    "difference": "+35",
+    "difference": 35,
     "points": 45
   },
   {
@@ -10520,7 +10520,7 @@
     "draws": 8,
     "losses": 8,
     "goals": "57:34",
-    "difference": "+23",
+    "difference": 23,
     "points": 44
   },
   {
@@ -10532,7 +10532,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "63:41",
-    "difference": "+22",
+    "difference": 22,
     "points": 40
   },
   {
@@ -10544,7 +10544,7 @@
     "draws": 5,
     "losses": 12,
     "goals": "54:46",
-    "difference": "+8",
+    "difference": 8,
     "points": 39
   },
   {
@@ -10556,7 +10556,7 @@
     "draws": 6,
     "losses": 13,
     "goals": "53:44",
-    "difference": "+9",
+    "difference": 9,
     "points": 36
   },
   {
@@ -10568,7 +10568,7 @@
     "draws": 5,
     "losses": 14,
     "goals": "52:39",
-    "difference": "+13",
+    "difference": 13,
     "points": 35
   },
   {
@@ -10580,7 +10580,7 @@
     "draws": 4,
     "losses": 15,
     "goals": "38:37",
-    "difference": "+1",
+    "difference": 1,
     "points": 34
   },
   {
@@ -10712,7 +10712,7 @@
     "draws": 7,
     "losses": 8,
     "goals": "52:29",
-    "difference": "+23",
+    "difference": 23,
     "points": 45
   },
   {
@@ -10724,7 +10724,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "66:37",
-    "difference": "+29",
+    "difference": 29,
     "points": 45
   },
   {
@@ -10736,7 +10736,7 @@
     "draws": 10,
     "losses": 8,
     "goals": "46:39",
-    "difference": "+7",
+    "difference": 7,
     "points": 42
   },
   {
@@ -10748,7 +10748,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "59:41",
-    "difference": "+18",
+    "difference": 18,
     "points": 42
   },
   {
@@ -10760,7 +10760,7 @@
     "draws": 5,
     "losses": 11,
     "goals": "66:41",
-    "difference": "+25",
+    "difference": 25,
     "points": 41
   },
   {
@@ -10772,7 +10772,7 @@
     "draws": 6,
     "losses": 11,
     "goals": "55:38",
-    "difference": "+17",
+    "difference": 17,
     "points": 40
   },
   {
@@ -10784,7 +10784,7 @@
     "draws": 10,
     "losses": 10,
     "goals": "58:40",
-    "difference": "+18",
+    "difference": 18,
     "points": 38
   },
   {
@@ -10808,7 +10808,7 @@
     "draws": 7,
     "losses": 13,
     "goals": "64:53",
-    "difference": "+11",
+    "difference": 11,
     "points": 35
   },
   {
@@ -10928,7 +10928,7 @@
     "draws": 9,
     "losses": 3,
     "goals": "70:33",
-    "difference": "+37",
+    "difference": 37,
     "points": 53
   },
   {
@@ -10940,7 +10940,7 @@
     "draws": 14,
     "losses": 1,
     "goals": "54:20",
-    "difference": "+34",
+    "difference": 34,
     "points": 52
   },
   {
@@ -10952,7 +10952,7 @@
     "draws": 7,
     "losses": 11,
     "goals": "47:34",
-    "difference": "+13",
+    "difference": 13,
     "points": 39
   },
   {
@@ -10964,7 +10964,7 @@
     "draws": 12,
     "losses": 9,
     "goals": "42:33",
-    "difference": "+9",
+    "difference": 9,
     "points": 38
   },
   {
@@ -10976,7 +10976,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "42:40",
-    "difference": "+2",
+    "difference": 2,
     "points": 36
   },
   {
@@ -10988,7 +10988,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "50:42",
-    "difference": "+8",
+    "difference": 8,
     "points": 36
   },
   {
@@ -11000,7 +11000,7 @@
     "draws": 5,
     "losses": 14,
     "goals": "52:44",
-    "difference": "+8",
+    "difference": 8,
     "points": 35
   },
   {
@@ -11012,7 +11012,7 @@
     "draws": 6,
     "losses": 14,
     "goals": "50:47",
-    "difference": "+3",
+    "difference": 3,
     "points": 34
   },
   {
@@ -11048,7 +11048,7 @@
     "draws": 7,
     "losses": 14,
     "goals": "43:40",
-    "difference": "+3",
+    "difference": 3,
     "points": 33
   },
   {
@@ -11144,7 +11144,7 @@
     "draws": 15,
     "losses": 3,
     "goals": "61:36",
-    "difference": "+25",
+    "difference": 25,
     "points": 47
   },
   {
@@ -11156,7 +11156,7 @@
     "draws": 9,
     "losses": 8,
     "goals": "50:35",
-    "difference": "+15",
+    "difference": 15,
     "points": 43
   },
   {
@@ -11168,7 +11168,7 @@
     "draws": 13,
     "losses": 7,
     "goals": "55:37",
-    "difference": "+18",
+    "difference": 18,
     "points": 41
   },
   {
@@ -11180,7 +11180,7 @@
     "draws": 5,
     "losses": 11,
     "goals": "53:36",
-    "difference": "+17",
+    "difference": 17,
     "points": 41
   },
   {
@@ -11192,7 +11192,7 @@
     "draws": 6,
     "losses": 12,
     "goals": "69:37",
-    "difference": "+32",
+    "difference": 32,
     "points": 38
   },
   {
@@ -11204,7 +11204,7 @@
     "draws": 9,
     "losses": 11,
     "goals": "49:43",
-    "difference": "+6",
+    "difference": 6,
     "points": 37
   },
   {
@@ -11216,7 +11216,7 @@
     "draws": 7,
     "losses": 13,
     "goals": "44:39",
-    "difference": "+5",
+    "difference": 5,
     "points": 35
   },
   {
@@ -11240,7 +11240,7 @@
     "draws": 10,
     "losses": 12,
     "goals": "56:46",
-    "difference": "+10",
+    "difference": 10,
     "points": 34
   },
   {
@@ -11360,7 +11360,7 @@
     "draws": 3,
     "losses": 9,
     "goals": "77:40",
-    "difference": "+37",
+    "difference": 37,
     "points": 47
   },
   {
@@ -11372,7 +11372,7 @@
     "draws": 9,
     "losses": 9,
     "goals": "49:29",
-    "difference": "+20",
+    "difference": 20,
     "points": 41
   },
   {
@@ -11384,7 +11384,7 @@
     "draws": 8,
     "losses": 10,
     "goals": "62:36",
-    "difference": "+26",
+    "difference": 26,
     "points": 40
   },
   {
@@ -11396,7 +11396,7 @@
     "draws": 7,
     "losses": 11,
     "goals": "54:33",
-    "difference": "+21",
+    "difference": 21,
     "points": 39
   },
   {
@@ -11408,7 +11408,7 @@
     "draws": 9,
     "losses": 10,
     "goals": "53:43",
-    "difference": "+10",
+    "difference": 10,
     "points": 39
   },
   {
@@ -11420,7 +11420,7 @@
     "draws": 4,
     "losses": 14,
     "goals": "61:52",
-    "difference": "+9",
+    "difference": 9,
     "points": 36
   },
   {
@@ -11432,7 +11432,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "43:41",
-    "difference": "+2",
+    "difference": 2,
     "points": 35
   },
   {
@@ -11480,7 +11480,7 @@
     "draws": 9,
     "losses": 13,
     "goals": "52:46",
-    "difference": "+6",
+    "difference": 6,
     "points": 33
   },
   {
@@ -11576,7 +11576,7 @@
     "draws": 8,
     "losses": 7,
     "goals": "62:33",
-    "difference": "+29",
+    "difference": 29,
     "points": 46
   },
   {
@@ -11588,7 +11588,7 @@
     "draws": 9,
     "losses": 7,
     "goals": "69:34",
-    "difference": "+35",
+    "difference": 35,
     "points": 45
   },
   {
@@ -11600,7 +11600,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "55:45",
-    "difference": "+10",
+    "difference": 10,
     "points": 38
   },
   {
@@ -11612,7 +11612,7 @@
     "draws": 6,
     "losses": 13,
     "goals": "56:51",
-    "difference": "+5",
+    "difference": 5,
     "points": 36
   },
   {
@@ -11636,7 +11636,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "61:59",
-    "difference": "+2",
+    "difference": 2,
     "points": 36
   },
   {
@@ -11648,7 +11648,7 @@
     "draws": 10,
     "losses": 11,
     "goals": "53:47",
-    "difference": "+6",
+    "difference": 6,
     "points": 36
   },
   {
@@ -11660,7 +11660,7 @@
     "draws": 8,
     "losses": 13,
     "goals": "54:41",
-    "difference": "+13",
+    "difference": 13,
     "points": 34
   },
   {
@@ -11672,7 +11672,7 @@
     "draws": 10,
     "losses": 12,
     "goals": "57:53",
-    "difference": "+4",
+    "difference": 4,
     "points": 34
   },
   {
@@ -11792,7 +11792,7 @@
     "draws": 8,
     "losses": 6,
     "goals": "54:26",
-    "difference": "+28",
+    "difference": 28,
     "points": 48
   },
   {
@@ -11804,7 +11804,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "61:41",
-    "difference": "+20",
+    "difference": 20,
     "points": 43
   },
   {
@@ -11816,7 +11816,7 @@
     "draws": 6,
     "losses": 10,
     "goals": "60:38",
-    "difference": "+22",
+    "difference": 22,
     "points": 42
   },
   {
@@ -11828,7 +11828,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "48:45",
-    "difference": "+3",
+    "difference": 3,
     "points": 40
   },
   {
@@ -11840,7 +11840,7 @@
     "draws": 11,
     "losses": 9,
     "goals": "43:38",
-    "difference": "+5",
+    "difference": 5,
     "points": 39
   },
   {
@@ -11900,7 +11900,7 @@
     "draws": 8,
     "losses": 14,
     "goals": "43:41",
-    "difference": "+2",
+    "difference": 2,
     "points": 32
   },
   {
@@ -11948,7 +11948,7 @@
     "draws": 8,
     "losses": 15,
     "goals": "45:43",
-    "difference": "+2",
+    "difference": 2,
     "points": 30
   },
   {
@@ -12008,7 +12008,7 @@
     "draws": 10,
     "losses": 4,
     "goals": "66:34",
-    "difference": "+32",
+    "difference": 32,
     "points": 50
   },
   {
@@ -12020,7 +12020,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "58:47",
-    "difference": "+11",
+    "difference": 11,
     "points": 38
   },
   {
@@ -12032,7 +12032,7 @@
     "draws": 7,
     "losses": 12,
     "goals": "57:36",
-    "difference": "+21",
+    "difference": 21,
     "points": 37
   },
   {
@@ -12044,7 +12044,7 @@
     "draws": 12,
     "losses": 10,
     "goals": "37:32",
-    "difference": "+5",
+    "difference": 5,
     "points": 36
   },
   {
@@ -12056,7 +12056,7 @@
     "draws": 14,
     "losses": 9,
     "goals": "37:36",
-    "difference": "+1",
+    "difference": 1,
     "points": 36
   },
   {
@@ -12068,7 +12068,7 @@
     "draws": 13,
     "losses": 10,
     "goals": "46:34",
-    "difference": "+12",
+    "difference": 12,
     "points": 35
   },
   {
@@ -12080,7 +12080,7 @@
     "draws": 15,
     "losses": 9,
     "goals": "33:29",
-    "difference": "+4",
+    "difference": 4,
     "points": 35
   },
   {
@@ -12140,7 +12140,7 @@
     "draws": 8,
     "losses": 14,
     "goals": "53:48",
-    "difference": "+5",
+    "difference": 5,
     "points": 32
   },
   {
@@ -12152,7 +12152,7 @@
     "draws": 8,
     "losses": 14,
     "goals": "41:39",
-    "difference": "+2",
+    "difference": 2,
     "points": 32
   },
   {
@@ -12224,7 +12224,7 @@
     "draws": 8,
     "losses": 5,
     "goals": "75:24",
-    "difference": "+51",
+    "difference": 51,
     "points": 50
   },
   {
@@ -12236,7 +12236,7 @@
     "draws": 8,
     "losses": 10,
     "goals": "50:31",
-    "difference": "+19",
+    "difference": 19,
     "points": 40
   },
   {
@@ -12248,7 +12248,7 @@
     "draws": 7,
     "losses": 11,
     "goals": "51:38",
-    "difference": "+13",
+    "difference": 13,
     "points": 39
   },
   {
@@ -12260,7 +12260,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "46:45",
-    "difference": "+1",
+    "difference": 1,
     "points": 38
   },
   {
@@ -12272,7 +12272,7 @@
     "draws": 7,
     "losses": 12,
     "goals": "35:31",
-    "difference": "+4",
+    "difference": 4,
     "points": 37
   },
   {
@@ -12308,7 +12308,7 @@
     "draws": 8,
     "losses": 13,
     "goals": "48:38",
-    "difference": "+10",
+    "difference": 10,
     "points": 34
   },
   {
@@ -12332,7 +12332,7 @@
     "draws": 7,
     "losses": 14,
     "goals": "41:33",
-    "difference": "+8",
+    "difference": 8,
     "points": 33
   },
   {
@@ -12440,7 +12440,7 @@
     "draws": 10,
     "losses": 5,
     "goals": "48:27",
-    "difference": "+21",
+    "difference": 21,
     "points": 48
   },
   {
@@ -12452,7 +12452,7 @@
     "draws": 8,
     "losses": 8,
     "goals": "54:33",
-    "difference": "+21",
+    "difference": 21,
     "points": 44
   },
   {
@@ -12464,7 +12464,7 @@
     "draws": 10,
     "losses": 8,
     "goals": "53:39",
-    "difference": "+14",
+    "difference": 14,
     "points": 42
   },
   {
@@ -12476,7 +12476,7 @@
     "draws": 13,
     "losses": 7,
     "goals": "55:30",
-    "difference": "+25",
+    "difference": 25,
     "points": 41
   },
   {
@@ -12488,7 +12488,7 @@
     "draws": 11,
     "losses": 8,
     "goals": "44:33",
-    "difference": "+11",
+    "difference": 11,
     "points": 41
   },
   {
@@ -12500,7 +12500,7 @@
     "draws": 8,
     "losses": 10,
     "goals": "45:38",
-    "difference": "+7",
+    "difference": 7,
     "points": 40
   },
   {
@@ -12512,7 +12512,7 @@
     "draws": 9,
     "losses": 11,
     "goals": "42:35",
-    "difference": "+7",
+    "difference": 7,
     "points": 37
   },
   {
@@ -12524,7 +12524,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "43:42",
-    "difference": "+1",
+    "difference": 1,
     "points": 36
   },
   {
@@ -12536,7 +12536,7 @@
     "draws": 11,
     "losses": 11,
     "goals": "37:34",
-    "difference": "+3",
+    "difference": 3,
     "points": 35
   },
   {
@@ -12656,7 +12656,7 @@
     "draws": 9,
     "losses": 6,
     "goals": "51:27",
-    "difference": "+24",
+    "difference": 24,
     "points": 47
   },
   {
@@ -12668,7 +12668,7 @@
     "draws": 7,
     "losses": 8,
     "goals": "53:30",
-    "difference": "+23",
+    "difference": 23,
     "points": 45
   },
   {
@@ -12680,7 +12680,7 @@
     "draws": 9,
     "losses": 8,
     "goals": "40:26",
-    "difference": "+14",
+    "difference": 14,
     "points": 43
   },
   {
@@ -12692,7 +12692,7 @@
     "draws": 11,
     "losses": 9,
     "goals": "45:28",
-    "difference": "+17",
+    "difference": 17,
     "points": 39
   },
   {
@@ -12704,7 +12704,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "40:36",
-    "difference": "+4",
+    "difference": 4,
     "points": 38
   },
   {
@@ -12716,7 +12716,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "40:34",
-    "difference": "+6",
+    "difference": 6,
     "points": 36
   },
   {
@@ -12740,7 +12740,7 @@
     "draws": 6,
     "losses": 14,
     "goals": "38:36",
-    "difference": "+2",
+    "difference": 2,
     "points": 34
   },
   {
@@ -12752,7 +12752,7 @@
     "draws": 4,
     "losses": 15,
     "goals": "39:32",
-    "difference": "+7",
+    "difference": 7,
     "points": 34
   },
   {
@@ -12776,7 +12776,7 @@
     "draws": 8,
     "losses": 14,
     "goals": "41:37",
-    "difference": "+4",
+    "difference": 4,
     "points": 32
   },
   {
@@ -12872,7 +12872,7 @@
     "draws": 7,
     "losses": 5,
     "goals": "41:19",
-    "difference": "+22",
+    "difference": 22,
     "points": 43
   },
   {
@@ -12884,7 +12884,7 @@
     "draws": 5,
     "losses": 6,
     "goals": "50:22",
-    "difference": "+28",
+    "difference": 28,
     "points": 43
   },
   {
@@ -12896,7 +12896,7 @@
     "draws": 8,
     "losses": 5,
     "goals": "51:20",
-    "difference": "+31",
+    "difference": 31,
     "points": 42
   },
   {
@@ -12908,7 +12908,7 @@
     "draws": 7,
     "losses": 6,
     "goals": "46:24",
-    "difference": "+22",
+    "difference": 22,
     "points": 41
   },
   {
@@ -12920,7 +12920,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "37:32",
-    "difference": "+5",
+    "difference": 5,
     "points": 35
   },
   {
@@ -12932,7 +12932,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "40:31",
-    "difference": "+9",
+    "difference": 9,
     "points": 35
   },
   {
@@ -13064,7 +13064,7 @@
     "draws": 6,
     "losses": 6,
     "goals": "53:22",
-    "difference": "+31",
+    "difference": 31,
     "points": 42
   },
   {
@@ -13076,7 +13076,7 @@
     "draws": 7,
     "losses": 6,
     "goals": "44:20",
-    "difference": "+24",
+    "difference": 24,
     "points": 41
   },
   {
@@ -13088,7 +13088,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "39:32",
-    "difference": "+7",
+    "difference": 7,
     "points": 35
   },
   {
@@ -13100,7 +13100,7 @@
     "draws": 9,
     "losses": 8,
     "goals": "40:31",
-    "difference": "+9",
+    "difference": 9,
     "points": 35
   },
   {
@@ -13112,7 +13112,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "35:23",
-    "difference": "+12",
+    "difference": 12,
     "points": 35
   },
   {
@@ -13124,7 +13124,7 @@
     "draws": 9,
     "losses": 8,
     "goals": "50:42",
-    "difference": "+8",
+    "difference": 8,
     "points": 35
   },
   {
@@ -13136,7 +13136,7 @@
     "draws": 3,
     "losses": 12,
     "goals": "47:37",
-    "difference": "+10",
+    "difference": 10,
     "points": 33
   },
   {
@@ -13256,7 +13256,7 @@
     "draws": 11,
     "losses": 1,
     "goals": "46:21",
-    "difference": "+25",
+    "difference": 25,
     "points": 47
   },
   {
@@ -13268,7 +13268,7 @@
     "draws": 8,
     "losses": 7,
     "goals": "45:34",
-    "difference": "+11",
+    "difference": 11,
     "points": 38
   },
   {
@@ -13280,7 +13280,7 @@
     "draws": 10,
     "losses": 7,
     "goals": "40:18",
-    "difference": "+22",
+    "difference": 22,
     "points": 36
   },
   {
@@ -13316,7 +13316,7 @@
     "draws": 10,
     "losses": 10,
     "goals": "40:37",
-    "difference": "+3",
+    "difference": 3,
     "points": 30
   },
   {
@@ -13328,7 +13328,7 @@
     "draws": 9,
     "losses": 11,
     "goals": "36:33",
-    "difference": "+3",
+    "difference": 3,
     "points": 29
   },
   {
@@ -13352,7 +13352,7 @@
     "draws": 15,
     "losses": 8,
     "goals": "25:23",
-    "difference": "+2",
+    "difference": 2,
     "points": 29
   },
   {
@@ -13448,7 +13448,7 @@
     "draws": 8,
     "losses": 4,
     "goals": "54:24",
-    "difference": "+30",
+    "difference": 30,
     "points": 44
   },
   {
@@ -13460,7 +13460,7 @@
     "draws": 8,
     "losses": 6,
     "goals": "58:25",
-    "difference": "+33",
+    "difference": 33,
     "points": 40
   },
   {
@@ -13472,7 +13472,7 @@
     "draws": 8,
     "losses": 8,
     "goals": "47:29",
-    "difference": "+18",
+    "difference": 18,
     "points": 36
   },
   {
@@ -13484,7 +13484,7 @@
     "draws": 8,
     "losses": 8,
     "goals": "41:30",
-    "difference": "+11",
+    "difference": 11,
     "points": 36
   },
   {
@@ -13496,7 +13496,7 @@
     "draws": 10,
     "losses": 7,
     "goals": "39:29",
-    "difference": "+10",
+    "difference": 10,
     "points": 36
   },
   {
@@ -13508,7 +13508,7 @@
     "draws": 9,
     "losses": 9,
     "goals": "40:32",
-    "difference": "+8",
+    "difference": 8,
     "points": 33
   },
   {
@@ -13520,7 +13520,7 @@
     "draws": 8,
     "losses": 10,
     "goals": "43:34",
-    "difference": "+9",
+    "difference": 9,
     "points": 32
   },
   {
@@ -13532,7 +13532,7 @@
     "draws": 10,
     "losses": 9,
     "goals": "38:35",
-    "difference": "+3",
+    "difference": 3,
     "points": 32
   },
   {
@@ -13544,7 +13544,7 @@
     "draws": 10,
     "losses": 9,
     "goals": "32:29",
-    "difference": "+3",
+    "difference": 3,
     "points": 32
   },
   {
@@ -13640,7 +13640,7 @@
     "draws": 9,
     "losses": 2,
     "goals": "58:22",
-    "difference": "+36",
+    "difference": 36,
     "points": 47
   },
   {
@@ -13652,7 +13652,7 @@
     "draws": 2,
     "losses": 8,
     "goals": "58:29",
-    "difference": "+29",
+    "difference": 29,
     "points": 42
   },
   {
@@ -13664,7 +13664,7 @@
     "draws": 7,
     "losses": 8,
     "goals": "50:40",
-    "difference": "+10",
+    "difference": 10,
     "points": 37
   },
   {
@@ -13676,7 +13676,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "57:30",
-    "difference": "+27",
+    "difference": 27,
     "points": 35
   },
   {
@@ -13688,7 +13688,7 @@
     "draws": 6,
     "losses": 10,
     "goals": "51:50",
-    "difference": "+1",
+    "difference": 1,
     "points": 34
   },
   {
@@ -13700,7 +13700,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "58:37",
-    "difference": "+21",
+    "difference": 21,
     "points": 32
   },
   {
@@ -13712,7 +13712,7 @@
     "draws": 9,
     "losses": 10,
     "goals": "43:36",
-    "difference": "+7",
+    "difference": 7,
     "points": 31
   },
   {
@@ -13832,7 +13832,7 @@
     "draws": 8,
     "losses": 4,
     "goals": "54:20",
-    "difference": "+34",
+    "difference": 34,
     "points": 44
   },
   {
@@ -13844,7 +13844,7 @@
     "draws": 5,
     "losses": 6,
     "goals": "53:30",
-    "difference": "+23",
+    "difference": 23,
     "points": 43
   },
   {
@@ -13856,7 +13856,7 @@
     "draws": 6,
     "losses": 8,
     "goals": "51:27",
-    "difference": "+24",
+    "difference": 24,
     "points": 38
   },
   {
@@ -13868,7 +13868,7 @@
     "draws": 8,
     "losses": 8,
     "goals": "47:29",
-    "difference": "+18",
+    "difference": 18,
     "points": 36
   },
   {
@@ -13880,7 +13880,7 @@
     "draws": 6,
     "losses": 10,
     "goals": "43:32",
-    "difference": "+11",
+    "difference": 11,
     "points": 34
   },
   {
@@ -13928,7 +13928,7 @@
     "draws": 5,
     "losses": 14,
     "goals": "40:35",
-    "difference": "+5",
+    "difference": 5,
     "points": 27
   },
   {
@@ -14024,7 +14024,7 @@
     "draws": 5,
     "losses": 4,
     "goals": "64:18",
-    "difference": "+46",
+    "difference": 46,
     "points": 47
   },
   {
@@ -14036,7 +14036,7 @@
     "draws": 3,
     "losses": 7,
     "goals": "58:27",
-    "difference": "+31",
+    "difference": 31,
     "points": 43
   },
   {
@@ -14048,7 +14048,7 @@
     "draws": 2,
     "losses": 9,
     "goals": "60:37",
-    "difference": "+23",
+    "difference": 23,
     "points": 40
   },
   {
@@ -14060,7 +14060,7 @@
     "draws": 4,
     "losses": 9,
     "goals": "59:37",
-    "difference": "+22",
+    "difference": 22,
     "points": 38
   },
   {
@@ -14072,7 +14072,7 @@
     "draws": 3,
     "losses": 11,
     "goals": "36:34",
-    "difference": "+2",
+    "difference": 2,
     "points": 35
   },
   {
@@ -14084,7 +14084,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "59:41",
-    "difference": "+18",
+    "difference": 18,
     "points": 32
   },
   {
@@ -14216,7 +14216,7 @@
     "draws": 2,
     "losses": 6,
     "goals": "61:23",
-    "difference": "+38",
+    "difference": 38,
     "points": 46
   },
   {
@@ -14228,7 +14228,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "74:38",
-    "difference": "+36",
+    "difference": 36,
     "points": 42
   },
   {
@@ -14240,7 +14240,7 @@
     "draws": 7,
     "losses": 8,
     "goals": "47:36",
-    "difference": "+11",
+    "difference": 11,
     "points": 37
   },
   {
@@ -14252,7 +14252,7 @@
     "draws": 6,
     "losses": 10,
     "goals": "52:42",
-    "difference": "+10",
+    "difference": 10,
     "points": 34
   },
   {
@@ -14264,7 +14264,7 @@
     "draws": 7,
     "losses": 10,
     "goals": "35:31",
-    "difference": "+4",
+    "difference": 4,
     "points": 33
   },
   {
@@ -14276,7 +14276,7 @@
     "draws": 0,
     "losses": 14,
     "goals": "53:47",
-    "difference": "+6",
+    "difference": 6,
     "points": 32
   },
   {
@@ -14288,7 +14288,7 @@
     "draws": 9,
     "losses": 11,
     "goals": "37:34",
-    "difference": "+3",
+    "difference": 3,
     "points": 29
   },
   {
@@ -14300,7 +14300,7 @@
     "draws": 5,
     "losses": 13,
     "goals": "43:40",
-    "difference": "+3",
+    "difference": 3,
     "points": 29
   },
   {
@@ -14408,7 +14408,7 @@
     "draws": 3,
     "losses": 4,
     "goals": "83:33",
-    "difference": "+50",
+    "difference": 50,
     "points": 49
   },
   {
@@ -14420,7 +14420,7 @@
     "draws": 9,
     "losses": 7,
     "goals": "61:36",
-    "difference": "+25",
+    "difference": 25,
     "points": 37
   },
   {
@@ -14432,7 +14432,7 @@
     "draws": 3,
     "losses": 12,
     "goals": "52:46",
-    "difference": "+6",
+    "difference": 6,
     "points": 33
   },
   {
@@ -14456,7 +14456,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "54:39",
-    "difference": "+15",
+    "difference": 15,
     "points": 32
   },
   {
@@ -14468,7 +14468,7 @@
     "draws": 9,
     "losses": 10,
     "goals": "45:36",
-    "difference": "+9",
+    "difference": 9,
     "points": 31
   },
   {
@@ -14480,7 +14480,7 @@
     "draws": 3,
     "losses": 13,
     "goals": "49:36",
-    "difference": "+13",
+    "difference": 13,
     "points": 31
   },
   {
@@ -14516,7 +14516,7 @@
     "draws": 8,
     "losses": 12,
     "goals": "41:40",
-    "difference": "+1",
+    "difference": 1,
     "points": 28
   },
   {
@@ -14600,7 +14600,7 @@
     "draws": 5,
     "losses": 6,
     "goals": "58:24",
-    "difference": "+34",
+    "difference": 34,
     "points": 43
   },
   {
@@ -14612,7 +14612,7 @@
     "draws": 4,
     "losses": 8,
     "goals": "81:46",
-    "difference": "+35",
+    "difference": 35,
     "points": 40
   },
   {
@@ -14624,7 +14624,7 @@
     "draws": 6,
     "losses": 9,
     "goals": "50:36",
-    "difference": "+14",
+    "difference": 14,
     "points": 36
   },
   {
@@ -14636,7 +14636,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "70:51",
-    "difference": "+19",
+    "difference": 19,
     "points": 35
   },
   {
@@ -14648,7 +14648,7 @@
     "draws": 8,
     "losses": 10,
     "goals": "52:38",
-    "difference": "+14",
+    "difference": 14,
     "points": 32
   },
   {
@@ -14660,7 +14660,7 @@
     "draws": 7,
     "losses": 11,
     "goals": "48:45",
-    "difference": "+3",
+    "difference": 3,
     "points": 31
   },
   {
@@ -14792,7 +14792,7 @@
     "draws": 4,
     "losses": 2,
     "goals": "89:25",
-    "difference": "+64",
+    "difference": 64,
     "points": 52
   },
   {
@@ -14804,7 +14804,7 @@
     "draws": 6,
     "losses": 7,
     "goals": "57:35",
-    "difference": "+22",
+    "difference": 22,
     "points": 40
   },
   {
@@ -14816,7 +14816,7 @@
     "draws": 9,
     "losses": 9,
     "goals": "54:53",
-    "difference": "+1",
+    "difference": 1,
     "points": 33
   },
   {
@@ -14828,7 +14828,7 @@
     "draws": 6,
     "losses": 11,
     "goals": "62:47",
-    "difference": "+15",
+    "difference": 15,
     "points": 32
   },
   {
@@ -14840,7 +14840,7 @@
     "draws": 10,
     "losses": 9,
     "goals": "46:42",
-    "difference": "+4",
+    "difference": 4,
     "points": 32
   },
   {
@@ -14864,7 +14864,7 @@
     "draws": 6,
     "losses": 12,
     "goals": "42:41",
-    "difference": "+1",
+    "difference": 1,
     "points": 30
   },
   {
@@ -14984,7 +14984,7 @@
     "draws": 2,
     "losses": 6,
     "goals": "86:28",
-    "difference": "+58",
+    "difference": 58,
     "points": 46
   },
   {
@@ -14996,7 +14996,7 @@
     "draws": 4,
     "losses": 5,
     "goals": "92:36",
-    "difference": "+56",
+    "difference": 56,
     "points": 46
   },
   {
@@ -15008,7 +15008,7 @@
     "draws": 1,
     "losses": 10,
     "goals": "74:45",
-    "difference": "+29",
+    "difference": 29,
     "points": 39
   },
   {
@@ -15020,7 +15020,7 @@
     "draws": 4,
     "losses": 10,
     "goals": "63:44",
-    "difference": "+19",
+    "difference": 19,
     "points": 36
   },
   {
@@ -15032,7 +15032,7 @@
     "draws": 3,
     "losses": 12,
     "goals": "59:40",
-    "difference": "+19",
+    "difference": 19,
     "points": 33
   },
   {
@@ -15068,7 +15068,7 @@
     "draws": 8,
     "losses": 11,
     "goals": "33:29",
-    "difference": "+4",
+    "difference": 4,
     "points": 30
   },
   {
@@ -15080,7 +15080,7 @@
     "draws": 6,
     "losses": 13,
     "goals": "37:33",
-    "difference": "+4",
+    "difference": 4,
     "points": 28
   },
   {
@@ -15176,7 +15176,7 @@
     "draws": 3,
     "losses": 3,
     "goals": "96:26",
-    "difference": "+70",
+    "difference": 70,
     "points": 51
   },
   {
@@ -15188,7 +15188,7 @@
     "draws": 2,
     "losses": 7,
     "goals": "79:38",
-    "difference": "+41",
+    "difference": 41,
     "points": 44
   },
   {
@@ -15200,7 +15200,7 @@
     "draws": 4,
     "losses": 10,
     "goals": "57:45",
-    "difference": "+12",
+    "difference": 12,
     "points": 36
   },
   {
@@ -15212,7 +15212,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "58:45",
-    "difference": "+13",
+    "difference": 13,
     "points": 35
   },
   {
@@ -15224,7 +15224,7 @@
     "draws": 7,
     "losses": 10,
     "goals": "58:51",
-    "difference": "+7",
+    "difference": 7,
     "points": 33
   },
   {
@@ -15236,7 +15236,7 @@
     "draws": 7,
     "losses": 10,
     "goals": "50:44",
-    "difference": "+6",
+    "difference": 6,
     "points": 33
   },
   {
@@ -15248,7 +15248,7 @@
     "draws": 8,
     "losses": 10,
     "goals": "51:49",
-    "difference": "+2",
+    "difference": 2,
     "points": 32
   },
   {
@@ -15272,7 +15272,7 @@
     "draws": 7,
     "losses": 12,
     "goals": "49:48",
-    "difference": "+1",
+    "difference": 1,
     "points": 29
   },
   {
@@ -15368,7 +15368,7 @@
     "draws": 5,
     "losses": 5,
     "goals": "71:26",
-    "difference": "+45",
+    "difference": 45,
     "points": 45
   },
   {
@@ -15380,7 +15380,7 @@
     "draws": 10,
     "losses": 4,
     "goals": "78:43",
-    "difference": "+35",
+    "difference": 35,
     "points": 42
   },
   {
@@ -15392,7 +15392,7 @@
     "draws": 4,
     "losses": 9,
     "goals": "69:38",
-    "difference": "+31",
+    "difference": 31,
     "points": 38
   },
   {
@@ -15404,7 +15404,7 @@
     "draws": 10,
     "losses": 7,
     "goals": "56:40",
-    "difference": "+16",
+    "difference": 16,
     "points": 36
   },
   {
@@ -15416,7 +15416,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "53:43",
-    "difference": "+10",
+    "difference": 10,
     "points": 35
   },
   {
@@ -15428,7 +15428,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "56:48",
-    "difference": "+8",
+    "difference": 8,
     "points": 32
   },
   {
@@ -15452,7 +15452,7 @@
     "draws": 6,
     "losses": 13,
     "goals": "48:46",
-    "difference": "+2",
+    "difference": 2,
     "points": 28
   },
   {
@@ -15560,7 +15560,7 @@
     "draws": 4,
     "losses": 6,
     "goals": "74:35",
-    "difference": "+39",
+    "difference": 39,
     "points": 44
   },
   {
@@ -15572,7 +15572,7 @@
     "draws": 5,
     "losses": 8,
     "goals": "64:49",
-    "difference": "+15",
+    "difference": 15,
     "points": 39
   },
   {
@@ -15584,7 +15584,7 @@
     "draws": 7,
     "losses": 7,
     "goals": "70:37",
-    "difference": "+33",
+    "difference": 33,
     "points": 39
   },
   {
@@ -15596,7 +15596,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "59:45",
-    "difference": "+14",
+    "difference": 14,
     "points": 37
   },
   {
@@ -15608,7 +15608,7 @@
     "draws": 4,
     "losses": 11,
     "goals": "65:45",
-    "difference": "+20",
+    "difference": 20,
     "points": 34
   },
   {
@@ -15620,7 +15620,7 @@
     "draws": 7,
     "losses": 11,
     "goals": "40:38",
-    "difference": "+2",
+    "difference": 2,
     "points": 31
   },
   {
@@ -15752,7 +15752,7 @@
     "draws": 4,
     "losses": 4,
     "goals": "79:31",
-    "difference": "+48",
+    "difference": 48,
     "points": 48
   },
   {
@@ -15764,7 +15764,7 @@
     "draws": 3,
     "losses": 5,
     "goals": "67:26",
-    "difference": "+41",
+    "difference": 41,
     "points": 47
   },
   {
@@ -15776,7 +15776,7 @@
     "draws": 2,
     "losses": 10,
     "goals": "81:39",
-    "difference": "+42",
+    "difference": 42,
     "points": 38
   },
   {
@@ -15788,7 +15788,7 @@
     "draws": 2,
     "losses": 11,
     "goals": "75:44",
-    "difference": "+31",
+    "difference": 31,
     "points": 36
   },
   {
@@ -15800,7 +15800,7 @@
     "draws": 5,
     "losses": 11,
     "goals": "75:49",
-    "difference": "+26",
+    "difference": 26,
     "points": 33
   },
   {
@@ -15812,7 +15812,7 @@
     "draws": 6,
     "losses": 11,
     "goals": "58:50",
-    "difference": "+8",
+    "difference": 8,
     "points": 32
   },
   {
@@ -15944,7 +15944,7 @@
     "draws": 6,
     "losses": 4,
     "goals": "80:31",
-    "difference": "+49",
+    "difference": 49,
     "points": 46
   },
   {
@@ -15956,7 +15956,7 @@
     "draws": 7,
     "losses": 6,
     "goals": "75:39",
-    "difference": "+36",
+    "difference": 36,
     "points": 41
   },
   {
@@ -15968,7 +15968,7 @@
     "draws": 9,
     "losses": 6,
     "goals": "78:39",
-    "difference": "+39",
+    "difference": 39,
     "points": 39
   },
   {
@@ -15980,7 +15980,7 @@
     "draws": 4,
     "losses": 11,
     "goals": "74:58",
-    "difference": "+16",
+    "difference": 16,
     "points": 34
   },
   {
@@ -15992,7 +15992,7 @@
     "draws": 3,
     "losses": 12,
     "goals": "71:60",
-    "difference": "+11",
+    "difference": 11,
     "points": 33
   },
   {
@@ -16136,7 +16136,7 @@
     "draws": 8,
     "losses": 4,
     "goals": "72:31",
-    "difference": "+41",
+    "difference": 41,
     "points": 44
   },
   {
@@ -16148,7 +16148,7 @@
     "draws": 7,
     "losses": 6,
     "goals": "74:35",
-    "difference": "+39",
+    "difference": 39,
     "points": 41
   },
   {
@@ -16160,7 +16160,7 @@
     "draws": 8,
     "losses": 9,
     "goals": "56:42",
-    "difference": "+14",
+    "difference": 14,
     "points": 34
   },
   {
@@ -16172,7 +16172,7 @@
     "draws": 5,
     "losses": 11,
     "goals": "59:47",
-    "difference": "+12",
+    "difference": 12,
     "points": 33
   },
   {
@@ -16184,7 +16184,7 @@
     "draws": 7,
     "losses": 10,
     "goals": "61:50",
-    "difference": "+11",
+    "difference": 11,
     "points": 33
   },
   {
@@ -16196,7 +16196,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "62:60",
-    "difference": "+2",
+    "difference": 2,
     "points": 32
   },
   {
@@ -16208,7 +16208,7 @@
     "draws": 5,
     "losses": 12,
     "goals": "61:53",
-    "difference": "+8",
+    "difference": 8,
     "points": 31
   },
   {
@@ -16220,7 +16220,7 @@
     "draws": 7,
     "losses": 11,
     "goals": "57:55",
-    "difference": "+2",
+    "difference": 2,
     "points": 31
   },
   {
@@ -16328,7 +16328,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "82:43",
-    "difference": "+39",
+    "difference": 39,
     "points": 42
   },
   {
@@ -16340,7 +16340,7 @@
     "draws": 8,
     "losses": 6,
     "goals": "66:42",
-    "difference": "+24",
+    "difference": 24,
     "points": 40
   },
   {
@@ -16352,7 +16352,7 @@
     "draws": 3,
     "losses": 9,
     "goals": "67:49",
-    "difference": "+18",
+    "difference": 18,
     "points": 39
   },
   {
@@ -16364,7 +16364,7 @@
     "draws": 4,
     "losses": 10,
     "goals": "64:40",
-    "difference": "+24",
+    "difference": 24,
     "points": 36
   },
   {
@@ -16376,7 +16376,7 @@
     "draws": 2,
     "losses": 12,
     "goals": "70:57",
-    "difference": "+13",
+    "difference": 13,
     "points": 34
   },
   {
@@ -16388,7 +16388,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "83:52",
-    "difference": "+31",
+    "difference": 31,
     "points": 32
   },
   {
@@ -16424,7 +16424,7 @@
     "draws": 5,
     "losses": 13,
     "goals": "63:62",
-    "difference": "+1",
+    "difference": 1,
     "points": 29
   },
   {
@@ -16520,7 +16520,7 @@
     "draws": 5,
     "losses": 6,
     "goals": "92:43",
-    "difference": "+49",
+    "difference": 49,
     "points": 43
   },
   {
@@ -16532,7 +16532,7 @@
     "draws": 6,
     "losses": 7,
     "goals": "78:46",
-    "difference": "+32",
+    "difference": 32,
     "points": 40
   },
   {
@@ -16544,7 +16544,7 @@
     "draws": 6,
     "losses": 8,
     "goals": "79:50",
-    "difference": "+29",
+    "difference": 29,
     "points": 38
   },
   {
@@ -16556,7 +16556,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "80:57",
-    "difference": "+23",
+    "difference": 23,
     "points": 37
   },
   {
@@ -16568,7 +16568,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "68:51",
-    "difference": "+17",
+    "difference": 17,
     "points": 35
   },
   {
@@ -16580,7 +16580,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "69:57",
-    "difference": "+12",
+    "difference": 12,
     "points": 32
   },
   {
@@ -16592,7 +16592,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "69:62",
-    "difference": "+7",
+    "difference": 7,
     "points": 32
   },
   {
@@ -16604,7 +16604,7 @@
     "draws": 11,
     "losses": 10,
     "goals": "47:43",
-    "difference": "+4",
+    "difference": 4,
     "points": 29
   },
   {
@@ -16628,7 +16628,7 @@
     "draws": 4,
     "losses": 15,
     "goals": "60:59",
-    "difference": "+1",
+    "difference": 1,
     "points": 26
   },
   {
@@ -16712,7 +16712,7 @@
     "draws": 6,
     "losses": 7,
     "goals": "87:50",
-    "difference": "+37",
+    "difference": 37,
     "points": 40
   },
   {
@@ -16724,7 +16724,7 @@
     "draws": 4,
     "losses": 9,
     "goals": "79:46",
-    "difference": "+33",
+    "difference": 33,
     "points": 38
   },
   {
@@ -16736,7 +16736,7 @@
     "draws": 3,
     "losses": 10,
     "goals": "64:48",
-    "difference": "+16",
+    "difference": 16,
     "points": 37
   },
   {
@@ -16748,7 +16748,7 @@
     "draws": 3,
     "losses": 11,
     "goals": "83:61",
-    "difference": "+22",
+    "difference": 22,
     "points": 35
   },
   {
@@ -16760,7 +16760,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "77:56",
-    "difference": "+21",
+    "difference": 21,
     "points": 35
   },
   {
@@ -16784,7 +16784,7 @@
     "draws": 3,
     "losses": 12,
     "goals": "88:56",
-    "difference": "+32",
+    "difference": 32,
     "points": 33
   },
   {
@@ -16796,7 +16796,7 @@
     "draws": 3,
     "losses": 12,
     "goals": "62:56",
-    "difference": "+6",
+    "difference": 6,
     "points": 33
   },
   {
@@ -16808,7 +16808,7 @@
     "draws": 5,
     "losses": 12,
     "goals": "80:71",
-    "difference": "+9",
+    "difference": 9,
     "points": 31
   },
   {
@@ -16832,7 +16832,7 @@
     "draws": 4,
     "losses": 13,
     "goals": "82:72",
-    "difference": "+10",
+    "difference": 10,
     "points": 30
   },
   {
@@ -16844,7 +16844,7 @@
     "draws": 4,
     "losses": 13,
     "goals": "64:47",
-    "difference": "+17",
+    "difference": 17,
     "points": 30
   },
   {
@@ -16856,7 +16856,7 @@
     "draws": 5,
     "losses": 13,
     "goals": "55:52",
-    "difference": "+3",
+    "difference": 3,
     "points": 29
   },
   {
@@ -16904,7 +16904,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "68:36",
-    "difference": "+32",
+    "difference": 32,
     "points": 34
   },
   {
@@ -16916,7 +16916,7 @@
     "draws": 4,
     "losses": 8,
     "goals": "64:44",
-    "difference": "+20",
+    "difference": 20,
     "points": 32
   },
   {
@@ -16928,7 +16928,7 @@
     "draws": 5,
     "losses": 8,
     "goals": "69:51",
-    "difference": "+18",
+    "difference": 18,
     "points": 31
   },
   {
@@ -16940,7 +16940,7 @@
     "draws": 6,
     "losses": 8,
     "goals": "51:43",
-    "difference": "+8",
+    "difference": 8,
     "points": 30
   },
   {
@@ -16952,7 +16952,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "62:47",
-    "difference": "+15",
+    "difference": 15,
     "points": 29
   },
   {
@@ -16964,7 +16964,7 @@
     "draws": 6,
     "losses": 9,
     "goals": "58:54",
-    "difference": "+4",
+    "difference": 4,
     "points": 28
   },
   {
@@ -16976,7 +16976,7 @@
     "draws": 3,
     "losses": 11,
     "goals": "59:58",
-    "difference": "+1",
+    "difference": 1,
     "points": 27
   },
   {
@@ -16988,7 +16988,7 @@
     "draws": 6,
     "losses": 10,
     "goals": "56:55",
-    "difference": "+1",
+    "difference": 1,
     "points": 26
   },
   {
@@ -17072,7 +17072,7 @@
     "draws": 5,
     "losses": 5,
     "goals": "66:36",
-    "difference": "+30",
+    "difference": 30,
     "points": 37
   },
   {
@@ -17084,7 +17084,7 @@
     "draws": 3,
     "losses": 7,
     "goals": "78:47",
-    "difference": "+31",
+    "difference": 31,
     "points": 35
   },
   {
@@ -17096,7 +17096,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "67:42",
-    "difference": "+25",
+    "difference": 25,
     "points": 34
   },
   {
@@ -17108,7 +17108,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "54:32",
-    "difference": "+22",
+    "difference": 22,
     "points": 34
   },
   {
@@ -17120,7 +17120,7 @@
     "draws": 4,
     "losses": 9,
     "goals": "50:43",
-    "difference": "+7",
+    "difference": 7,
     "points": 30
   },
   {
@@ -17144,7 +17144,7 @@
     "draws": 4,
     "losses": 12,
     "goals": "51:46",
-    "difference": "+5",
+    "difference": 5,
     "points": 24
   },
   {
@@ -17240,7 +17240,7 @@
     "draws": 7,
     "losses": 4,
     "goals": "65:31",
-    "difference": "+34",
+    "difference": 34,
     "points": 37
   },
   {
@@ -17252,7 +17252,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "59:34",
-    "difference": "+25",
+    "difference": 25,
     "points": 34
   },
   {
@@ -17264,7 +17264,7 @@
     "draws": 7,
     "losses": 6,
     "goals": "73:45",
-    "difference": "+28",
+    "difference": 28,
     "points": 33
   },
   {
@@ -17276,7 +17276,7 @@
     "draws": 3,
     "losses": 9,
     "goals": "59:48",
-    "difference": "+11",
+    "difference": 11,
     "points": 31
   },
   {
@@ -17288,7 +17288,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "50:40",
-    "difference": "+10",
+    "difference": 10,
     "points": 29
   },
   {
@@ -17300,7 +17300,7 @@
     "draws": 4,
     "losses": 10,
     "goals": "56:44",
-    "difference": "+12",
+    "difference": 12,
     "points": 28
   },
   {
@@ -17408,7 +17408,7 @@
     "draws": 2,
     "losses": 8,
     "goals": "54:34",
-    "difference": "+20",
+    "difference": 20,
     "points": 34
   },
   {
@@ -17420,7 +17420,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "72:38",
-    "difference": "+34",
+    "difference": 34,
     "points": 34
   },
   {
@@ -17432,7 +17432,7 @@
     "draws": 6,
     "losses": 7,
     "goals": "58:44",
-    "difference": "+14",
+    "difference": 14,
     "points": 32
   },
   {
@@ -17444,7 +17444,7 @@
     "draws": 3,
     "losses": 9,
     "goals": "59:42",
-    "difference": "+17",
+    "difference": 17,
     "points": 31
   },
   {
@@ -17456,7 +17456,7 @@
     "draws": 8,
     "losses": 7,
     "goals": "42:36",
-    "difference": "+6",
+    "difference": 6,
     "points": 30
   },
   {
@@ -17468,7 +17468,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "54:48",
-    "difference": "+6",
+    "difference": 6,
     "points": 29
   },
   {
@@ -17480,7 +17480,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "62:56",
-    "difference": "+6",
+    "difference": 6,
     "points": 27
   },
   {
@@ -17492,7 +17492,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "52:42",
-    "difference": "+10",
+    "difference": 10,
     "points": 27
   },
   {
@@ -17504,7 +17504,7 @@
     "draws": 4,
     "losses": 11,
     "goals": "53:48",
-    "difference": "+5",
+    "difference": 5,
     "points": 26
   },
   {
@@ -17576,7 +17576,7 @@
     "draws": 8,
     "losses": 4,
     "goals": "53:37",
-    "difference": "+16",
+    "difference": 16,
     "points": 36
   },
   {
@@ -17588,7 +17588,7 @@
     "draws": 7,
     "losses": 5,
     "goals": "48:31",
-    "difference": "+17",
+    "difference": 17,
     "points": 35
   },
   {
@@ -17600,7 +17600,7 @@
     "draws": 5,
     "losses": 7,
     "goals": "63:38",
-    "difference": "+25",
+    "difference": 25,
     "points": 33
   },
   {
@@ -17612,7 +17612,7 @@
     "draws": 9,
     "losses": 6,
     "goals": "46:30",
-    "difference": "+16",
+    "difference": 16,
     "points": 31
   },
   {
@@ -17624,7 +17624,7 @@
     "draws": 10,
     "losses": 6,
     "goals": "44:37",
-    "difference": "+7",
+    "difference": 7,
     "points": 30
   },
   {
@@ -17636,7 +17636,7 @@
     "draws": 10,
     "losses": 7,
     "goals": "44:36",
-    "difference": "+8",
+    "difference": 8,
     "points": 28
   },
   {
@@ -17648,7 +17648,7 @@
     "draws": 6,
     "losses": 10,
     "goals": "50:48",
-    "difference": "+2",
+    "difference": 2,
     "points": 26
   },
   {
@@ -17684,7 +17684,7 @@
     "draws": 3,
     "losses": 14,
     "goals": "57:56",
-    "difference": "+1",
+    "difference": 1,
     "points": 21
   },
   {
@@ -17744,7 +17744,7 @@
     "draws": 5,
     "losses": 4,
     "goals": "50:30",
-    "difference": "+20",
+    "difference": 20,
     "points": 39
   },
   {
@@ -17756,7 +17756,7 @@
     "draws": 2,
     "losses": 6,
     "goals": "68:35",
-    "difference": "+33",
+    "difference": 33,
     "points": 38
   },
   {
@@ -17768,7 +17768,7 @@
     "draws": 5,
     "losses": 8,
     "goals": "46:41",
-    "difference": "+5",
+    "difference": 5,
     "points": 31
   },
   {
@@ -17780,7 +17780,7 @@
     "draws": 5,
     "losses": 8,
     "goals": "50:48",
-    "difference": "+2",
+    "difference": 2,
     "points": 31
   },
   {
@@ -17792,7 +17792,7 @@
     "draws": 6,
     "losses": 8,
     "goals": "61:35",
-    "difference": "+26",
+    "difference": 26,
     "points": 30
   },
   {
@@ -17804,7 +17804,7 @@
     "draws": 2,
     "losses": 10,
     "goals": "54:41",
-    "difference": "+13",
+    "difference": 13,
     "points": 30
   },
   {
@@ -17840,7 +17840,7 @@
     "draws": 3,
     "losses": 13,
     "goals": "44:39",
-    "difference": "+5",
+    "difference": 5,
     "points": 23
   },
   {
@@ -17852,7 +17852,7 @@
     "draws": 4,
     "losses": 13,
     "goals": "52:49",
-    "difference": "+3",
+    "difference": 3,
     "points": 22
   },
   {
@@ -17912,7 +17912,7 @@
     "draws": 4,
     "losses": 4,
     "goals": "73:32",
-    "difference": "+41",
+    "difference": 41,
     "points": 40
   },
   {
@@ -17924,7 +17924,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "66:49",
-    "difference": "+17",
+    "difference": 17,
     "points": 34
   },
   {
@@ -17936,7 +17936,7 @@
     "draws": 8,
     "losses": 6,
     "goals": "60:46",
-    "difference": "+14",
+    "difference": 14,
     "points": 32
   },
   {
@@ -17948,7 +17948,7 @@
     "draws": 5,
     "losses": 9,
     "goals": "71:47",
-    "difference": "+24",
+    "difference": 24,
     "points": 29
   },
   {
@@ -17960,7 +17960,7 @@
     "draws": 3,
     "losses": 10,
     "goals": "42:36",
-    "difference": "+6",
+    "difference": 6,
     "points": 29
   },
   {
@@ -17972,7 +17972,7 @@
     "draws": 8,
     "losses": 8,
     "goals": "59:46",
-    "difference": "+13",
+    "difference": 13,
     "points": 28
   },
   {
@@ -17984,7 +17984,7 @@
     "draws": 6,
     "losses": 9,
     "goals": "48:38",
-    "difference": "+10",
+    "difference": 10,
     "points": 28
   },
   {
@@ -18080,7 +18080,7 @@
     "draws": 4,
     "losses": 6,
     "goals": "73:38",
-    "difference": "+35",
+    "difference": 35,
     "points": 36
   },
   {
@@ -18092,7 +18092,7 @@
     "draws": 3,
     "losses": 8,
     "goals": "63:47",
-    "difference": "+16",
+    "difference": 16,
     "points": 33
   },
   {
@@ -18104,7 +18104,7 @@
     "draws": 4,
     "losses": 8,
     "goals": "77:50",
-    "difference": "+27",
+    "difference": 27,
     "points": 32
   },
   {
@@ -18128,7 +18128,7 @@
     "draws": 2,
     "losses": 10,
     "goals": "52:50",
-    "difference": "+2",
+    "difference": 2,
     "points": 30
   },
   {
@@ -18152,7 +18152,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "58:45",
-    "difference": "+13",
+    "difference": 13,
     "points": 27
   },
   {
@@ -18164,7 +18164,7 @@
     "draws": 5,
     "losses": 10,
     "goals": "54:44",
-    "difference": "+10",
+    "difference": 10,
     "points": 27
   },
   {
@@ -18176,7 +18176,7 @@
     "draws": 12,
     "losses": 7,
     "goals": "35:32",
-    "difference": "+3",
+    "difference": 3,
     "points": 26
   },
   {
@@ -18188,7 +18188,7 @@
     "draws": 5,
     "losses": 11,
     "goals": "52:50",
-    "difference": "+2",
+    "difference": 2,
     "points": 25
   },
   {
@@ -18248,7 +18248,7 @@
     "draws": 4,
     "losses": 4,
     "goals": "85:39",
-    "difference": "+46",
+    "difference": 46,
     "points": 40
   },
   {
@@ -18260,7 +18260,7 @@
     "draws": 5,
     "losses": 7,
     "goals": "65:43",
-    "difference": "+22",
+    "difference": 22,
     "points": 33
   },
   {
@@ -18272,7 +18272,7 @@
     "draws": 5,
     "losses": 7,
     "goals": "50:44",
-    "difference": "+6",
+    "difference": 6,
     "points": 33
   },
   {
@@ -18308,7 +18308,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "58:45",
-    "difference": "+13",
+    "difference": 13,
     "points": 27
   },
   {
@@ -18320,7 +18320,7 @@
     "draws": 7,
     "losses": 9,
     "goals": "55:41",
-    "difference": "+14",
+    "difference": 14,
     "points": 27
   },
   {
@@ -18344,7 +18344,7 @@
     "draws": 6,
     "losses": 10,
     "goals": "49:42",
-    "difference": "+7",
+    "difference": 7,
     "points": 26
   },
   {
@@ -18356,7 +18356,7 @@
     "draws": 5,
     "losses": 11,
     "goals": "64:52",
-    "difference": "+12",
+    "difference": 12,
     "points": 25
   },
   {
@@ -18416,7 +18416,7 @@
     "draws": 7,
     "losses": 2,
     "goals": "70:36",
-    "difference": "+34",
+    "difference": 34,
     "points": 33
   },
   {
@@ -18428,7 +18428,7 @@
     "draws": 5,
     "losses": 4,
     "goals": "49:24",
-    "difference": "+25",
+    "difference": 25,
     "points": 31
   },
   {
@@ -18440,7 +18440,7 @@
     "draws": 5,
     "losses": 6,
     "goals": "60:52",
-    "difference": "+8",
+    "difference": 8,
     "points": 27
   },
   {
@@ -18452,7 +18452,7 @@
     "draws": 1,
     "losses": 8,
     "goals": "55:45",
-    "difference": "+10",
+    "difference": 10,
     "points": 27
   },
   {
@@ -18464,7 +18464,7 @@
     "draws": 2,
     "losses": 8,
     "goals": "70:43",
-    "difference": "+27",
+    "difference": 27,
     "points": 26
   },
   {
@@ -18476,7 +18476,7 @@
     "draws": 2,
     "losses": 9,
     "goals": "51:38",
-    "difference": "+13",
+    "difference": 13,
     "points": 24
   },
   {
@@ -18560,7 +18560,7 @@
     "draws": 1,
     "losses": 7,
     "goals": "43:29",
-    "difference": "+14",
+    "difference": 14,
     "points": 29
   },
   {
@@ -18572,7 +18572,7 @@
     "draws": 6,
     "losses": 5,
     "goals": "60:44",
-    "difference": "+16",
+    "difference": 16,
     "points": 28
   },
   {
@@ -18584,7 +18584,7 @@
     "draws": 4,
     "losses": 7,
     "goals": "57:44",
-    "difference": "+13",
+    "difference": 13,
     "points": 26
   },
   {
@@ -18596,7 +18596,7 @@
     "draws": 1,
     "losses": 9,
     "goals": "47:35",
-    "difference": "+12",
+    "difference": 12,
     "points": 25
   },
   {
@@ -18620,7 +18620,7 @@
     "draws": 5,
     "losses": 8,
     "goals": "41:34",
-    "difference": "+7",
+    "difference": 7,
     "points": 23
   },
   {
@@ -18644,7 +18644,7 @@
     "draws": 3,
     "losses": 10,
     "goals": "40:36",
-    "difference": "+4",
+    "difference": 4,
     "points": 21
   },
   {
@@ -18704,7 +18704,7 @@
     "draws": 3,
     "losses": 5,
     "goals": "60:31",
-    "difference": "+29",
+    "difference": 29,
     "points": 31
   },
   {
@@ -18716,7 +18716,7 @@
     "draws": 4,
     "losses": 5,
     "goals": "67:33",
-    "difference": "+34",
+    "difference": 34,
     "points": 30
   },
   {
@@ -18728,7 +18728,7 @@
     "draws": 3,
     "losses": 6,
     "goals": "57:39",
-    "difference": "+18",
+    "difference": 18,
     "points": 29
   },
   {
@@ -18740,7 +18740,7 @@
     "draws": 5,
     "losses": 7,
     "goals": "63:43",
-    "difference": "+20",
+    "difference": 20,
     "points": 25
   },
   {
@@ -18752,7 +18752,7 @@
     "draws": 4,
     "losses": 8,
     "goals": "42:41",
-    "difference": "+1",
+    "difference": 1,
     "points": 24
   },
   {
@@ -18764,7 +18764,7 @@
     "draws": 5,
     "losses": 8,
     "goals": "44:41",
-    "difference": "+3",
+    "difference": 3,
     "points": 23
   },
   {
@@ -18848,7 +18848,7 @@
     "draws": 4,
     "losses": 3,
     "goals": "43:19",
-    "difference": "+24",
+    "difference": 24,
     "points": 34
   },
   {
@@ -18860,7 +18860,7 @@
     "draws": 1,
     "losses": 5,
     "goals": "61:34",
-    "difference": "+27",
+    "difference": 27,
     "points": 33
   },
   {
@@ -18872,7 +18872,7 @@
     "draws": 2,
     "losses": 8,
     "goals": "60:47",
-    "difference": "+13",
+    "difference": 13,
     "points": 26
   },
   {
@@ -18884,7 +18884,7 @@
     "draws": 3,
     "losses": 8,
     "goals": "60:37",
-    "difference": "+23",
+    "difference": 23,
     "points": 25
   },
   {
@@ -18896,7 +18896,7 @@
     "draws": 2,
     "losses": 9,
     "goals": "53:38",
-    "difference": "+15",
+    "difference": 15,
     "points": 24
   },
   {
@@ -18908,7 +18908,7 @@
     "draws": 6,
     "losses": 7,
     "goals": "55:44",
-    "difference": "+11",
+    "difference": 11,
     "points": 24
   },
   {
@@ -18992,7 +18992,7 @@
     "draws": 2,
     "losses": 5,
     "goals": "61:27",
-    "difference": "+34",
+    "difference": 34,
     "points": 24
   },
   {
@@ -19004,7 +19004,7 @@
     "draws": 2,
     "losses": 6,
     "goals": "41:29",
-    "difference": "+12",
+    "difference": 12,
     "points": 22
   },
   {
@@ -19052,7 +19052,7 @@
     "draws": 2,
     "losses": 8,
     "goals": "51:45",
-    "difference": "+6",
+    "difference": 6,
     "points": 18
   },
   {
@@ -19088,7 +19088,7 @@
     "draws": 0,
     "losses": 10,
     "goals": "42:40",
-    "difference": "+2",
+    "difference": 2,
     "points": 16
   },
   {
@@ -19112,7 +19112,7 @@
     "draws": 5,
     "losses": 1,
     "goals": "43:17",
-    "difference": "+26",
+    "difference": 26,
     "points": 29
   },
   {
@@ -19124,7 +19124,7 @@
     "draws": 4,
     "losses": 2,
     "goals": "55:24",
-    "difference": "+31",
+    "difference": 31,
     "points": 28
   },
   {
@@ -19136,7 +19136,7 @@
     "draws": 3,
     "losses": 5,
     "goals": "52:28",
-    "difference": "+24",
+    "difference": 24,
     "points": 23
   },
   {
@@ -19148,7 +19148,7 @@
     "draws": 3,
     "losses": 6,
     "goals": "44:29",
-    "difference": "+15",
+    "difference": 15,
     "points": 21
   },
   {
@@ -19160,7 +19160,7 @@
     "draws": 4,
     "losses": 6,
     "goals": "53:29",
-    "difference": "+24",
+    "difference": 24,
     "points": 20
   },
   {
@@ -19172,7 +19172,7 @@
     "draws": 5,
     "losses": 6,
     "goals": "31:28",
-    "difference": "+3",
+    "difference": 3,
     "points": 19
   },
   {
@@ -19232,7 +19232,7 @@
     "draws": 8,
     "losses": 0,
     "goals": "37:15",
-    "difference": "+22",
+    "difference": 22,
     "points": 28
   },
   {
@@ -19244,7 +19244,7 @@
     "draws": 3,
     "losses": 4,
     "goals": "47:23",
-    "difference": "+24",
+    "difference": 24,
     "points": 25
   },
   {
@@ -19256,7 +19256,7 @@
     "draws": 4,
     "losses": 4,
     "goals": "40:26",
-    "difference": "+14",
+    "difference": 14,
     "points": 24
   },
   {
@@ -19268,7 +19268,7 @@
     "draws": 6,
     "losses": 5,
     "goals": "36:35",
-    "difference": "+1",
+    "difference": 1,
     "points": 20
   },
   {
@@ -19316,7 +19316,7 @@
     "draws": 0,
     "losses": 11,
     "goals": "38:35",
-    "difference": "+3",
+    "difference": 3,
     "points": 14
   },
   {
@@ -19352,7 +19352,7 @@
     "draws": 0,
     "losses": 7,
     "goals": "73:33",
-    "difference": "+40",
+    "difference": 40,
     "points": 22
   },
   {
@@ -19364,7 +19364,7 @@
     "draws": 2,
     "losses": 6,
     "goals": "49:37",
-    "difference": "+12",
+    "difference": 12,
     "points": 22
   },
   {
@@ -19376,7 +19376,7 @@
     "draws": 2,
     "losses": 6,
     "goals": "42:39",
-    "difference": "+3",
+    "difference": 3,
     "points": 22
   },
   {
@@ -19472,7 +19472,7 @@
     "draws": 5,
     "losses": 1,
     "goals": "63:19",
-    "difference": "+44",
+    "difference": 44,
     "points": 29
   },
   {
@@ -19484,7 +19484,7 @@
     "draws": 5,
     "losses": 3,
     "goals": "37:23",
-    "difference": "+14",
+    "difference": 14,
     "points": 25
   },
   {
@@ -19496,7 +19496,7 @@
     "draws": 5,
     "losses": 5,
     "goals": "35:30",
-    "difference": "+5",
+    "difference": 5,
     "points": 21
   },
   {
@@ -19508,7 +19508,7 @@
     "draws": 4,
     "losses": 6,
     "goals": "33:27",
-    "difference": "+6",
+    "difference": 6,
     "points": 20
   },
   {
@@ -19520,7 +19520,7 @@
     "draws": 3,
     "losses": 7,
     "goals": "43:36",
-    "difference": "+7",
+    "difference": 7,
     "points": 19
   },
   {
@@ -19532,7 +19532,7 @@
     "draws": 3,
     "losses": 7,
     "goals": "31:30",
-    "difference": "+1",
+    "difference": 1,
     "points": 19
   },
   {
@@ -19592,7 +19592,7 @@
     "draws": 3,
     "losses": 4,
     "goals": "37:23",
-    "difference": "+14",
+    "difference": 14,
     "points": 25
   },
   {
@@ -19604,7 +19604,7 @@
     "draws": 1,
     "losses": 6,
     "goals": "40:27",
-    "difference": "+13",
+    "difference": 13,
     "points": 23
   },
   {
@@ -19616,7 +19616,7 @@
     "draws": 4,
     "losses": 6,
     "goals": "43:33",
-    "difference": "+10",
+    "difference": 10,
     "points": 20
   },
   {
@@ -19628,7 +19628,7 @@
     "draws": 4,
     "losses": 6,
     "goals": "46:41",
-    "difference": "+5",
+    "difference": 5,
     "points": 20
   },
   {
@@ -19652,7 +19652,7 @@
     "draws": 2,
     "losses": 8,
     "goals": "43:41",
-    "difference": "+2",
+    "difference": 2,
     "points": 18
   },
   {
@@ -19702,805 +19702,5 @@
     "goals": "25:50",
     "difference": -25,
     "points": 9
-  },
-  {
-    "season": "2026/27",
-    "position": "1",
-    "club": "FC Barcelona",
-    "matches": "16",
-    "wins": "15",
-    "draws": "0",
-    "losses": "1",
-    "goals": "62:18",
-    "difference": "44",
-    "points": "45",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Celta Vigo",
-        "score": "4:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Atlético Madrid",
-        "score": "2:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Deportivo La Coruña",
-        "score": "5:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Villarreal",
-        "score": "3:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Atlético Madrid",
-        "score": "2:1"
-      }
-    ],
-    "nextOpponent": "Málaga"
-  },
-  {
-    "season": "2026/27",
-    "position": "2",
-    "club": "Real Madrid",
-    "matches": "16",
-    "wins": "12",
-    "draws": "1",
-    "losses": "3",
-    "goals": "39:14",
-    "difference": "25",
-    "points": "37",
-    "form": [
-      {
-        "result": "D",
-        "opponent": "Athletic Club",
-        "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Real Sociedad",
-        "score": "4:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Deportivo Alavés",
-        "score": "1:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Celta Vigo",
-        "score": "2:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Valencia",
-        "score": "3:0"
-      }
-    ],
-    "nextOpponent": "Osasuna"
-  },
-  {
-    "season": "2026/27",
-    "position": "3",
-    "club": "Atlético Madrid",
-    "matches": "16",
-    "wins": "11",
-    "draws": "1",
-    "losses": "4",
-    "goals": "35:20",
-    "difference": "15",
-    "points": "34",
-    "form": [
-      {
-        "result": "L",
-        "opponent": "Real Betis",
-        "score": "5:6"
-      },
-      {
-        "result": "L",
-        "opponent": "FC Barcelona",
-        "score": "1:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Elche",
-        "score": "3:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Getafe",
-        "score": "3:0"
-      },
-      {
-        "result": "L",
-        "opponent": "FC Barcelona",
-        "score": "1:2"
-      }
-    ],
-    "nextOpponent": "Valencia"
-  },
-  {
-    "season": "2026/27",
-    "position": "4",
-    "club": "Real Betis",
-    "matches": "15",
-    "wins": "9",
-    "draws": "3",
-    "losses": "3",
-    "goals": "27:22",
-    "difference": "5",
-    "points": "30",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Atlético Madrid",
-        "score": "6:5"
-      },
-      {
-        "result": "L",
-        "opponent": "Rayo Vallecano",
-        "score": "0:1"
-      },
-      {
-        "result": "D",
-        "opponent": "Sevilla",
-        "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Elche",
-        "score": "2:0"
-      },
-      {
-        "result": "W",
-        "opponent": "Málaga",
-        "score": "2:1"
-      }
-    ],
-    "nextOpponent": "Racing Santander"
-  },
-  {
-    "season": "2026/27",
-    "position": "5",
-    "club": "Sevilla",
-    "matches": "14",
-    "wins": "6",
-    "draws": "4",
-    "losses": "4",
-    "goals": "22:22",
-    "difference": "0",
-    "points": "22",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Real Sociedad",
-        "score": "4:2"
-      },
-      {
-        "result": "D",
-        "opponent": "Real Betis",
-        "score": "1:1"
-      },
-      {
-        "result": "D",
-        "opponent": "Deportivo Alavés",
-        "score": "0:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Getafe",
-        "score": "1:3"
-      },
-      {
-        "result": "W",
-        "opponent": "Osasuna",
-        "score": "2:0"
-      }
-    ],
-    "nextOpponent": "Málaga"
-  },
-  {
-    "season": "2026/27",
-    "position": "6",
-    "club": "Real Sociedad",
-    "matches": "16",
-    "wins": "7",
-    "draws": "1",
-    "losses": "8",
-    "goals": "26:34",
-    "difference": "-8",
-    "points": "22",
-    "form": [
-      {
-        "result": "L",
-        "opponent": "Villarreal",
-        "score": "1:3"
-      },
-      {
-        "result": "L",
-        "opponent": "Real Madrid",
-        "score": "0:4"
-      },
-      {
-        "result": "L",
-        "opponent": "Sevilla",
-        "score": "2:4"
-      },
-      {
-        "result": "L",
-        "opponent": "Racing Santander",
-        "score": "2:3"
-      },
-      {
-        "result": "W",
-        "opponent": "Rayo Vallecano",
-        "score": "1:0"
-      }
-    ],
-    "nextOpponent": "Getafe"
-  },
-  {
-    "season": "2026/27",
-    "position": "7",
-    "club": "Villarreal",
-    "matches": "15",
-    "wins": "6",
-    "draws": "3",
-    "losses": "6",
-    "goals": "24:20",
-    "difference": "4",
-    "points": "21",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Real Sociedad",
-        "score": "3:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Celta Vigo",
-        "score": "2:1"
-      },
-      {
-        "result": "L",
-        "opponent": "FC Barcelona",
-        "score": "2:3"
-      },
-      {
-        "result": "W",
-        "opponent": "Getafe",
-        "score": "2:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Espanyol",
-        "score": "0:1"
-      }
-    ],
-    "nextOpponent": "Rayo Vallecano"
-  },
-  {
-    "season": "2026/27",
-    "position": "8",
-    "club": "Athletic Club",
-    "matches": "14",
-    "wins": "5",
-    "draws": "5",
-    "losses": "4",
-    "goals": "20:16",
-    "difference": "4",
-    "points": "20",
-    "form": [
-      {
-        "result": "D",
-        "opponent": "Real Madrid",
-        "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Málaga",
-        "score": "4:3"
-      },
-      {
-        "result": "L",
-        "opponent": "Espanyol",
-        "score": "0:1"
-      },
-      {
-        "result": "D",
-        "opponent": "Osasuna",
-        "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Real Sociedad",
-        "score": "2:1"
-      }
-    ],
-    "nextOpponent": "Rayo Vallecano"
-  },
-  {
-    "season": "2026/27",
-    "position": "9",
-    "club": "Deportivo Alavés",
-    "matches": "15",
-    "wins": "5",
-    "draws": "5",
-    "losses": "5",
-    "goals": "22:21",
-    "difference": "1",
-    "points": "20",
-    "form": [
-      {
-        "result": "D",
-        "opponent": "Espanyol",
-        "score": "2:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Real Madrid",
-        "score": "2:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Deportivo La Coruña",
-        "score": "3:1"
-      },
-      {
-        "result": "D",
-        "opponent": "Sevilla",
-        "score": "0:0"
-      },
-      {
-        "result": "L",
-        "opponent": "FC Barcelona",
-        "score": "1:6"
-      }
-    ],
-    "nextOpponent": "Levante"
-  },
-  {
-    "season": "2026/27",
-    "position": "10",
-    "club": "Racing Santander",
-    "matches": "15",
-    "wins": "6",
-    "draws": "2",
-    "losses": "7",
-    "goals": "24:35",
-    "difference": "-11",
-    "points": "20",
-    "form": [
-      {
-        "result": "L",
-        "opponent": "Deportivo La Coruña",
-        "score": "1:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Levante",
-        "score": "3:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Real Sociedad",
-        "score": "3:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Málaga",
-        "score": "2:1"
-      },
-      {
-        "result": "L",
-        "opponent": "Real Madrid",
-        "score": "0:3"
-      }
-    ],
-    "nextOpponent": "Real Betis"
-  },
-  {
-    "season": "2026/27",
-    "position": "11",
-    "club": "Osasuna",
-    "matches": "15",
-    "wins": "5",
-    "draws": "4",
-    "losses": "6",
-    "goals": "16:24",
-    "difference": "-8",
-    "points": "19",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Elche",
-        "score": "2:0"
-      },
-      {
-        "result": "D",
-        "opponent": "Valencia",
-        "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Málaga",
-        "score": "1:0"
-      },
-      {
-        "result": "D",
-        "opponent": "Athletic Club",
-        "score": "1:1"
-      },
-      {
-        "result": "L",
-        "opponent": "Deportivo La Coruña",
-        "score": "1:2"
-      }
-    ],
-    "nextOpponent": "Real Madrid"
-  },
-  {
-    "season": "2026/27",
-    "position": "12",
-    "club": "Deportivo La Coruña",
-    "matches": "15",
-    "wins": "4",
-    "draws": "6",
-    "losses": "5",
-    "goals": "19:23",
-    "difference": "-4",
-    "points": "18",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Racing Santander",
-        "score": "2:1"
-      },
-      {
-        "result": "L",
-        "opponent": "FC Barcelona",
-        "score": "1:5"
-      },
-      {
-        "result": "L",
-        "opponent": "Deportivo Alavés",
-        "score": "1:3"
-      },
-      {
-        "result": "D",
-        "opponent": "Espanyol",
-        "score": "0:0"
-      },
-      {
-        "result": "W",
-        "opponent": "Osasuna",
-        "score": "2:1"
-      }
-    ],
-    "nextOpponent": "Athletic Club"
-  },
-  {
-    "season": "2026/27",
-    "position": "13",
-    "club": "Rayo Vallecano",
-    "matches": "14",
-    "wins": "5",
-    "draws": "3",
-    "losses": "6",
-    "goals": "18:23",
-    "difference": "-5",
-    "points": "18",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Levante",
-        "score": "2:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Real Betis",
-        "score": "1:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Valencia",
-        "score": "0:1"
-      },
-      {
-        "result": "L",
-        "opponent": "Real Sociedad",
-        "score": "0:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Celta Vigo",
-        "score": "3:0"
-      }
-    ],
-    "nextOpponent": "Athletic Club"
-  },
-  {
-    "season": "2026/27",
-    "position": "14",
-    "club": "Espanyol",
-    "matches": "15",
-    "wins": "4",
-    "draws": "5",
-    "losses": "6",
-    "goals": "16:16",
-    "difference": "0",
-    "points": "17",
-    "form": [
-      {
-        "result": "D",
-        "opponent": "Deportivo Alavés",
-        "score": "2:2"
-      },
-      {
-        "result": "D",
-        "opponent": "Getafe",
-        "score": "0:0"
-      },
-      {
-        "result": "W",
-        "opponent": "Athletic Club",
-        "score": "1:0"
-      },
-      {
-        "result": "D",
-        "opponent": "Deportivo La Coruña",
-        "score": "0:0"
-      },
-      {
-        "result": "W",
-        "opponent": "Villarreal",
-        "score": "1:0"
-      }
-    ],
-    "nextOpponent": "Celta Vigo"
-  },
-  {
-    "season": "2026/27",
-    "position": "15",
-    "club": "Valencia",
-    "matches": "15",
-    "wins": "4",
-    "draws": "4",
-    "losses": "7",
-    "goals": "13:21",
-    "difference": "-8",
-    "points": "16",
-    "form": [
-      {
-        "result": "W",
-        "opponent": "Getafe",
-        "score": "3:0"
-      },
-      {
-        "result": "D",
-        "opponent": "Osasuna",
-        "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Rayo Vallecano",
-        "score": "1:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Real Madrid",
-        "score": "0:3"
-      },
-      {
-        "result": "W",
-        "opponent": "Elche",
-        "score": "1:0"
-      }
-    ],
-    "nextOpponent": "Atlético Madrid"
-  },
-  {
-    "season": "2026/27",
-    "position": "16",
-    "club": "Celta Vigo",
-    "matches": "15",
-    "wins": "2",
-    "draws": "7",
-    "losses": "6",
-    "goals": "13:18",
-    "difference": "-5",
-    "points": "13",
-    "form": [
-      {
-        "result": "L",
-        "opponent": "FC Barcelona",
-        "score": "1:4"
-      },
-      {
-        "result": "L",
-        "opponent": "Villarreal",
-        "score": "1:2"
-      },
-      {
-        "result": "L",
-        "opponent": "Real Madrid",
-        "score": "1:2"
-      },
-      {
-        "result": "D",
-        "opponent": "Levante",
-        "score": "0:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Rayo Vallecano",
-        "score": "0:3"
-      }
-    ],
-    "nextOpponent": "Espanyol"
-  },
-  {
-    "season": "2026/27",
-    "position": "17",
-    "club": "Getafe",
-    "matches": "15",
-    "wins": "3",
-    "draws": "4",
-    "losses": "8",
-    "goals": "8:24",
-    "difference": "-16",
-    "points": "13",
-    "form": [
-      {
-        "result": "L",
-        "opponent": "Valencia",
-        "score": "0:3"
-      },
-      {
-        "result": "D",
-        "opponent": "Espanyol",
-        "score": "0:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Atlético Madrid",
-        "score": "0:3"
-      },
-      {
-        "result": "L",
-        "opponent": "Villarreal",
-        "score": "0:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Sevilla",
-        "score": "3:1"
-      }
-    ],
-    "nextOpponent": "Real Sociedad"
-  },
-  {
-    "season": "2026/27",
-    "position": "18",
-    "club": "Levante",
-    "matches": "15",
-    "wins": "2",
-    "draws": "6",
-    "losses": "7",
-    "goals": "19:27",
-    "difference": "-8",
-    "points": "12",
-    "form": [
-      {
-        "result": "L",
-        "opponent": "Rayo Vallecano",
-        "score": "1:2"
-      },
-      {
-        "result": "L",
-        "opponent": "Racing Santander",
-        "score": "1:3"
-      },
-      {
-        "result": "D",
-        "opponent": "Elche",
-        "score": "1:1"
-      },
-      {
-        "result": "D",
-        "opponent": "Celta Vigo",
-        "score": "0:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Atlético Madrid",
-        "score": "0:2"
-      }
-    ],
-    "nextOpponent": "Deportivo Alavés"
-  },
-  {
-    "season": "2026/27",
-    "position": "19",
-    "club": "Elche",
-    "matches": "15",
-    "wins": "2",
-    "draws": "5",
-    "losses": "8",
-    "goals": "17:26",
-    "difference": "-9",
-    "points": "11",
-    "form": [
-      {
-        "result": "L",
-        "opponent": "Osasuna",
-        "score": "0:2"
-      },
-      {
-        "result": "L",
-        "opponent": "Atlético Madrid",
-        "score": "2:3"
-      },
-      {
-        "result": "D",
-        "opponent": "Levante",
-        "score": "1:1"
-      },
-      {
-        "result": "L",
-        "opponent": "Real Betis",
-        "score": "0:2"
-      },
-      {
-        "result": "L",
-        "opponent": "Valencia",
-        "score": "0:1"
-      }
-    ],
-    "nextOpponent": "Sevilla"
-  },
-  {
-    "season": "2026/27",
-    "position": "20",
-    "club": "Málaga",
-    "matches": "14",
-    "wins": "0",
-    "draws": "5",
-    "losses": "9",
-    "goals": "12:28",
-    "difference": "-16",
-    "points": "5",
-    "form": [
-      {
-        "result": "L",
-        "opponent": "Athletic Club",
-        "score": "3:4"
-      },
-      {
-        "result": "L",
-        "opponent": "Osasuna",
-        "score": "0:1"
-      },
-      {
-        "result": "L",
-        "opponent": "Racing Santander",
-        "score": "1:2"
-      },
-      {
-        "result": "L",
-        "opponent": "Real Betis",
-        "score": "1:2"
-      },
-      {
-        "result": "D",
-        "opponent": "Deportivo Alavés",
-        "score": "1:1"
-      }
-    ],
-    "nextOpponent": "Sevilla"
   }
 ]
