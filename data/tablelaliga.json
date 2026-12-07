@@ -19789,12 +19789,17 @@
     "club": "Atlético Madrid",
     "matches": "16",
     "wins": "11",
-    "draws": "2",
-    "losses": "3",
-    "goals": "30:14",
-    "difference": "16",
-    "points": "35",
+    "draws": "1",
+    "losses": "4",
+    "goals": "35:20",
+    "difference": "15",
+    "points": "34",
     "form": [
+      {
+        "result": "L",
+        "opponent": "Real Betis",
+        "score": "5:6"
+      },
       {
         "result": "L",
         "opponent": "FC Barcelona",
@@ -19814,27 +19819,27 @@
         "result": "L",
         "opponent": "FC Barcelona",
         "score": "1:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Levante",
-        "score": "2:0"
       }
     ],
-    "nextOpponent": "Real Betis"
+    "nextOpponent": "Valencia"
   },
   {
     "season": "2026/27",
     "position": "4",
     "club": "Real Betis",
     "matches": "15",
-    "wins": "8",
-    "draws": "4",
+    "wins": "9",
+    "draws": "3",
     "losses": "3",
-    "goals": "21:17",
-    "difference": "4",
-    "points": "28",
+    "goals": "27:22",
+    "difference": "5",
+    "points": "30",
     "form": [
+      {
+        "result": "W",
+        "opponent": "Atlético Madrid",
+        "score": "6:5"
+      },
       {
         "result": "L",
         "opponent": "Rayo Vallecano",
@@ -19854,14 +19859,9 @@
         "result": "W",
         "opponent": "Málaga",
         "score": "2:1"
-      },
-      {
-        "result": "D",
-        "opponent": "Celta Vigo",
-        "score": "0:0"
       }
     ],
-    "nextOpponent": "Atlético Madrid"
+    "nextOpponent": "Racing Santander"
   },
   {
     "season": "2026/27",
