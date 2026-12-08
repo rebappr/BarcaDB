@@ -19867,14 +19867,19 @@
     "season": "2026/27",
     "position": "5",
     "club": "Sevilla",
-    "matches": "14",
-    "wins": "6",
+    "matches": "15",
+    "wins": "7",
     "draws": "4",
     "losses": "4",
-    "goals": "22:22",
-    "difference": "0",
-    "points": "22",
+    "goals": "28:23",
+    "difference": "5",
+    "points": "25",
     "form": [
+      {
+        "result": "W",
+        "opponent": "Málaga",
+        "score": "6:1"
+      },
       {
         "result": "W",
         "opponent": "Real Sociedad",
@@ -19894,14 +19899,9 @@
         "result": "L",
         "opponent": "Getafe",
         "score": "1:3"
-      },
-      {
-        "result": "W",
-        "opponent": "Osasuna",
-        "score": "2:0"
       }
     ],
-    "nextOpponent": "Málaga"
+    "nextOpponent": "Elche"
   },
   {
     "season": "2026/27",
@@ -20467,14 +20467,19 @@
     "season": "2026/27",
     "position": "20",
     "club": "Málaga",
-    "matches": "14",
+    "matches": "15",
     "wins": "0",
     "draws": "5",
-    "losses": "9",
-    "goals": "12:28",
-    "difference": "-16",
+    "losses": "10",
+    "goals": "13:34",
+    "difference": "-21",
     "points": "5",
     "form": [
+      {
+        "result": "L",
+        "opponent": "Sevilla",
+        "score": "1:6"
+      },
       {
         "result": "L",
         "opponent": "Athletic Club",
@@ -20494,13 +20499,8 @@
         "result": "L",
         "opponent": "Real Betis",
         "score": "1:2"
-      },
-      {
-        "result": "D",
-        "opponent": "Deportivo Alavés",
-        "score": "1:1"
       }
     ],
-    "nextOpponent": "Sevilla"
+    "nextOpponent": "FC Barcelona"
   }
 ]
