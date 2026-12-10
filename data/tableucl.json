@@ -53,6 +53,11 @@
     "form": [
       {
         "result": "W",
+        "opponent": "Arsenal",
+        "score": "4:2"
+      },
+      {
+        "result": "W",
         "opponent": "PSV Eindhoven",
         "score": "5:1"
       },
@@ -70,14 +75,9 @@
         "result": "W",
         "opponent": "Roma",
         "score": "4:3"
-      },
-      {
-        "result": "W",
-        "opponent": "Inter Milan",
-        "score": "2:1"
       }
     ],
-    "nextOpponent": "Arsenal"
+    "nextOpponent": "Linz"
   },
   {
     "season": "2026/27",
@@ -132,6 +132,11 @@
     "points": "12",
     "form": [
       {
+        "result": "D",
+        "opponent": "Real Betis",
+        "score": "0:0"
+      },
+      {
         "result": "W",
         "opponent": "AEK Athens",
         "score": "1:0"
@@ -150,14 +155,9 @@
         "result": "L",
         "opponent": "Feyenoord",
         "score": "2:3"
-      },
-      {
-        "result": "W",
-        "opponent": "Leipzig",
-        "score": "4:1"
       }
     ],
-    "nextOpponent": "Real Betis"
+    "nextOpponent": "PSG"
   },
   {
     "season": "2026/27",
@@ -171,6 +171,11 @@
     "difference": "7",
     "points": "12",
     "form": [
+      {
+        "result": "L",
+        "opponent": "Porto",
+        "score": "1:2"
+      },
       {
         "result": "W",
         "opponent": "Club Brugge",
@@ -190,14 +195,9 @@
         "result": "W",
         "opponent": "Linz",
         "score": "6:3"
-      },
-      {
-        "result": "W",
-        "opponent": "Atlético Madrid",
-        "score": "2:1"
       }
     ],
-    "nextOpponent": "Porto"
+    "nextOpponent": "Inter Milan"
   },
   {
     "season": "2026/27",
@@ -211,6 +211,11 @@
     "difference": "4",
     "points": "12",
     "form": [
+      {
+        "result": "D",
+        "opponent": "Como",
+        "score": "0:0"
+      },
       {
         "result": "W",
         "opponent": "Slovan Bratislava",
@@ -230,14 +235,9 @@
         "result": "W",
         "opponent": "Porto",
         "score": "3:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Lille",
-        "score": "3:2"
       }
     ],
-    "nextOpponent": "Como"
+    "nextOpponent": "Arsenal"
   },
   {
     "season": "2026/27",
@@ -251,6 +251,11 @@
     "difference": "5",
     "points": "11",
     "form": [
+      {
+        "result": "L",
+        "opponent": "Real Madrid",
+        "score": "2:4"
+      },
       {
         "result": "D",
         "opponent": "Borussia Dortmund",
@@ -270,14 +275,9 @@
         "result": "W",
         "opponent": "Lille",
         "score": "3:0"
-      },
-      {
-        "result": "W",
-        "opponent": "Napoli",
-        "score": "1:0"
       }
     ],
-    "nextOpponent": "Real Madrid"
+    "nextOpponent": "Real Betis"
   },
   {
     "season": "2026/27",
@@ -412,6 +412,11 @@
     "points": "10",
     "form": [
       {
+        "result": "W",
+        "opponent": "Inter Milan",
+        "score": "2:1"
+      },
+      {
         "result": "D",
         "opponent": "Arsenal",
         "score": "1:1"
@@ -430,14 +435,9 @@
         "result": "L",
         "opponent": "Bodø/Glimt",
         "score": "0:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Villarreal",
-        "score": "3:2"
       }
     ],
-    "nextOpponent": "Inter Milan"
+    "nextOpponent": "Aston Villa"
   },
   {
     "season": "2026/27",
@@ -492,6 +492,11 @@
     "points": "9",
     "form": [
       {
+        "result": "L",
+        "opponent": "Borussia Dortmund",
+        "score": "1:2"
+      },
+      {
         "result": "W",
         "opponent": "Stuttgart",
         "score": "2:0"
@@ -510,14 +515,9 @@
         "result": "L",
         "opponent": "Club Brugge",
         "score": "3:4"
-      },
-      {
-        "result": "L",
-        "opponent": "Real Madrid",
-        "score": "1:2"
       }
     ],
-    "nextOpponent": "Borussia Dortmund"
+    "nextOpponent": "Liverpool"
   },
   {
     "season": "2026/27",
@@ -692,6 +692,11 @@
     "points": "8",
     "form": [
       {
+        "result": "D",
+        "opponent": "Linz",
+        "score": "2:2"
+      },
+      {
         "result": "W",
         "opponent": "Shakhtar",
         "score": "1:0"
@@ -710,14 +715,9 @@
         "result": "L",
         "opponent": "Aston Villa",
         "score": "0:6"
-      },
-      {
-        "result": "D",
-        "opponent": "Roma",
-        "score": "1:1"
       }
     ],
-    "nextOpponent": "Linz"
+    "nextOpponent": "Villarreal"
   },
   {
     "season": "2026/27",
@@ -731,6 +731,11 @@
     "difference": "1",
     "points": "7",
     "form": [
+      {
+        "result": "L",
+        "opponent": "Lille",
+        "score": "0:1"
+      },
       {
         "result": "L",
         "opponent": "Inter Milan",
@@ -750,14 +755,9 @@
         "result": "W",
         "opponent": "Slovan Bratislava",
         "score": "3:0"
-      },
-      {
-        "result": "W",
-        "opponent": "Viking",
-        "score": "3:1"
       }
     ],
-    "nextOpponent": "Lille"
+    "nextOpponent": "Club Brugge"
   },
   {
     "season": "2026/27",
@@ -771,6 +771,11 @@
     "difference": "1",
     "points": "7",
     "form": [
+      {
+        "result": "D",
+        "opponent": "PSV Eindhoven",
+        "score": "1:1"
+      },
       {
         "result": "W",
         "opponent": "Viking",
@@ -790,14 +795,9 @@
         "result": "W",
         "opponent": "Manchester United",
         "score": "2:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Liverpool",
-        "score": "1:2"
       }
     ],
-    "nextOpponent": "PSV Eindhoven"
+    "nextOpponent": "Bodø/Glimt"
   },
   {
     "season": "2026/27",
@@ -932,6 +932,11 @@
     "points": "7",
     "form": [
       {
+        "result": "L",
+        "opponent": "Lens",
+        "score": "0:4"
+      },
+      {
         "result": "W",
         "opponent": "Linz",
         "score": "1:0"
@@ -950,14 +955,9 @@
         "result": "W",
         "opponent": "Borussia Dortmund",
         "score": "1:0"
-      },
-      {
-        "result": "L",
-        "opponent": "Bayern München",
-        "score": "0:5"
       }
     ],
-    "nextOpponent": "Lens"
+    "nextOpponent": "Atlético Madrid"
   },
   {
     "season": "2026/27",
@@ -1012,6 +1012,11 @@
     "points": "6",
     "form": [
       {
+        "result": "D",
+        "opponent": "Fenerbahce",
+        "score": "2:2"
+      },
+      {
         "result": "L",
         "opponent": "Bodø/Glimt",
         "score": "0:1"
@@ -1030,14 +1035,9 @@
         "result": "L",
         "opponent": "Liverpool",
         "score": "3:6"
-      },
-      {
-        "result": "L",
-        "opponent": "AEK Athens",
-        "score": "0:1"
       }
     ],
-    "nextOpponent": "Fenerbahce"
+    "nextOpponent": "Real Madrid"
   },
   {
     "season": "2026/27",
@@ -1051,6 +1051,11 @@
     "difference": "0",
     "points": "6",
     "form": [
+      {
+        "result": "W",
+        "opponent": "Liverpool",
+        "score": "2:1"
+      },
       {
         "result": "W",
         "opponent": "Feyenoord",
@@ -1070,14 +1075,9 @@
         "result": "L",
         "opponent": "Real Betis",
         "score": "2:3"
-      },
-      {
-        "result": "L",
-        "opponent": "Manchester City",
-        "score": "0:2"
       }
     ],
-    "nextOpponent": "Liverpool"
+    "nextOpponent": "Slávia Praha"
   },
   {
     "season": "2026/27",
@@ -1091,6 +1091,11 @@
     "difference": "-1",
     "points": "4",
     "form": [
+      {
+        "result": "W",
+        "opponent": "Slovan Bratislava",
+        "score": "3:0"
+      },
       {
         "result": "L",
         "opponent": "Fenerbahce",
@@ -1110,14 +1115,9 @@
         "result": "W",
         "opponent": "AEK Athens",
         "score": "3:1"
-      },
-      {
-        "result": "D",
-        "opponent": "PSV Eindhoven",
-        "score": "1:1"
       }
     ],
-    "nextOpponent": "Slovan Bratislava"
+    "nextOpponent": "Leipzig"
   },
   {
     "season": "2026/27",
@@ -1173,6 +1173,11 @@
     "form": [
       {
         "result": "W",
+        "opponent": "Stuttgart",
+        "score": "1:0"
+      },
+      {
+        "result": "W",
         "opponent": "Bayern München",
         "score": "2:1"
       },
@@ -1190,14 +1195,9 @@
         "result": "L",
         "opponent": "Arsenal",
         "score": "0:3"
-      },
-      {
-        "result": "L",
-        "opponent": "Real Betis",
-        "score": "2:3"
       }
     ],
-    "nextOpponent": "Stuttgart"
+    "nextOpponent": "Slovan Bratislava"
   },
   {
     "season": "2026/27",
@@ -1211,6 +1211,11 @@
     "difference": "-5",
     "points": "4",
     "form": [
+      {
+        "result": "D",
+        "opponent": "Atlético Madrid",
+        "score": "1:1"
+      },
       {
         "result": "L",
         "opponent": "Real Madrid",
@@ -1230,14 +1235,9 @@
         "result": "L",
         "opponent": "Leipzig",
         "score": "0:1"
-      },
-      {
-        "result": "D",
-        "opponent": "Shakhtar",
-        "score": "1:1"
       }
     ],
-    "nextOpponent": "Atlético Madrid"
+    "nextOpponent": "Viking"
   },
   {
     "season": "2026/27",
@@ -1372,6 +1372,11 @@
     "points": "3",
     "form": [
       {
+        "result": "W",
+        "opponent": "Bodø/Glimt",
+        "score": "4:0"
+      },
+      {
         "result": "L",
         "opponent": "Leipzig",
         "score": "1:3"
@@ -1390,14 +1395,9 @@
         "result": "L",
         "opponent": "Sporting CP",
         "score": "0:2"
-      },
-      {
-        "result": "W",
-        "opponent": "Slávia Praha",
-        "score": "3:2"
       }
     ],
-    "nextOpponent": "Bodø/Glimt"
+    "nextOpponent": "Manchester City"
   },
   {
     "season": "2026/27",
@@ -1411,6 +1411,11 @@
     "difference": "-18",
     "points": "0",
     "form": [
+      {
+        "result": "L",
+        "opponent": "Shakhtar",
+        "score": "0:3"
+      },
       {
         "result": "L",
         "opponent": "Real Betis",
@@ -1430,13 +1435,8 @@
         "result": "L",
         "opponent": "Stuttgart",
         "score": "0:3"
-      },
-      {
-        "result": "L",
-        "opponent": "PSG",
-        "score": "1:6"
       }
     ],
-    "nextOpponent": "Shakhtar"
+    "nextOpponent": "Lille"
   }
 ]
