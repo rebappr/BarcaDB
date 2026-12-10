@@ -19911,10 +19911,15 @@
     "wins": "6",
     "draws": "5",
     "losses": "4",
-    "goals": "23:16",
-    "difference": "7",
+    "goals": "25:16",
+    "difference": "9",
     "points": "23",
     "form": [
+      {
+        "result": "W",
+        "opponent": "Rayo Vallecano",
+        "score": "5:0"
+      },
       {
         "result": "D",
         "opponent": "Real Madrid",
@@ -19934,11 +19939,6 @@
         "result": "D",
         "opponent": "Osasuna",
         "score": "1:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Real Sociedad",
-        "score": "2:1"
       }
     ],
     "nextOpponent": "Deportivo La Coruña"
@@ -20191,10 +20191,15 @@
     "wins": "5",
     "draws": "3",
     "losses": "7",
-    "goals": "18:26",
-    "difference": "-8",
+    "goals": "18:28",
+    "difference": "-10",
     "points": "18",
     "form": [
+      {
+        "result": "L",
+        "opponent": "Athletic Club",
+        "score": "0:5"
+      },
       {
         "result": "W",
         "opponent": "Levante",
@@ -20214,11 +20219,6 @@
         "result": "L",
         "opponent": "Real Sociedad",
         "score": "0:1"
-      },
-      {
-        "result": "W",
-        "opponent": "Celta Vigo",
-        "score": "3:0"
       }
     ],
     "nextOpponent": "Villarreal"
